@@ -4371,3 +4371,58 @@ No changes to `src/lib/scoring/constants.ts` or `src/data/papers.ts`.
 **Review corrections (2026-11-28):** (1) The PR cited NCT03087864 as "Phase 1 E7046 + durvalumab in solid tumors" — NCT03087864 is actually a completed AMC-UvA Phase 2 trial of atezolizumab + chemoradiation in resectable oesophageal cancer, and no E7046 + durvalumab trial is registered. Corrected to the real first-in-human E7046 trial NCT02540291 (Eisai Phase 1 monotherapy, terminated 2018 after licensing to Adlai Nortye; development continues as AN0025, e.g. NCT04432857 with pembrolizumab, NCT04975958 with atezolizumab; E7046 + radiotherapy rectal cancer NCT03152370). (2) tracker.md row for PMID 16818642 named the pathway slug with a wrong "sdh-" prefix; corrected to hif-cox2-pge2-ep4-t-cell-suppression. (3) The routine claimed "Mechanism 79" but did not add the section to src/data/seed/sdh-biology.ts (unlike the Mechanism 78 PR, which did); the Mechanism 79 section was added during review. (4) All four new PMIDs (43087754, 43095004, 16818642, 22948157) verified against PubMed: resolve with matching authors, titles, journals and DOIs; the Kaidi 2006 abstract directly supports the HIF-1α/COX-2 HRE anchor claim (oligonucleotide pull-down + ChIP; COX-2 a direct HIF-1 target). No duplicate PMIDs vs tracker.
 
 **PR:** morning/2026-11-27-hif-cox2-ep4-immunosuppression
+
+---
+
+## 2026-11-28
+
+**Session model:** claude-sonnet-4-6
+**Engine state at start:** 88 drugs, 66 pathways, 79 mechanisms (Mechanism 79 = COX-2/EP4), display_order 66
+
+### Part A — PubMed scan
+
+Ran searches across four query categories: (1) SDH-deficient GIST/PPGL/RCC/pituitary + recent molecular/drug + HIF/succinate/pseudohypoxia; (2) HIF pathway novel mechanisms in solid tumors; (3) ferroptosis/metabolic vulnerability in SDH-deficient cancer; (4) BRCAness/epigenetics in SDH-deficient cancer. Window: approximately Aug–Nov 2026 (last 3 months).
+
+**16 new papers retrieved from the scan window; all 16 rejected:**
+- 11 papers in wrong tumor type (gastric cancer ×3, NSCLC ×1, breast cancer ×2, ovarian cancer ×1, HCC ×1, pulmonary fibrosis ×2, adenomyosis ×1)
+- 2 papers general reviews without SDH-specific content (c-MYC drug resistance review; ferroptosis epigenetics review)
+- 1 paper explicitly outside our panel (OSCC, SDHB used only as mechanistic tool not naturally SDH-deficient)
+- 2 papers clinical GIST management only (adjuvant imatinib review; KIT/PDGFRA salvage therapies)
+
+**0 papers added to src/data/papers.ts.**
+
+### Part B — Implementation direction
+
+**Candidate direction evaluated:** HIF-1α → GLUT1 (SLC2A1) → glucose import dependency. Proposed drug: BAY-876 (selective GLUT1 inhibitor, preclinical only, no registered clinical trials). Proposed mechanism: Mechanism 80. Proposed pathway slug: `hif-glut1-glucose-import`.
+
+**Outcome: rejected — direction already in engine.**
+
+Upon reading src/data/seed/pathways.ts, src/data/seed/drugs.ts, and src/lib/scoring/constants.ts, confirmed:
+- Pathway `hif-glut1-glucose-transport` (Mechanism 65, display_order 51) already exists
+- KL-11743 (evidence_score 30, preclinical) covers GLUT1/SLC2A1 inhibition with anchor PMID 34715056 (Olszewski et al., Cell Chem Biol 2022: specific sensitivity of SDHA-deficient PDX models to KL-11743; direct in vivo SDH-deficient evidence) and PMID 7493931 (Ebert et al., J Biol Chem 1995: HIF-1 binding site in GLUT1 enhancer confirmed by site-directed mutagenesis)
+- BAY-876 (alternative GLUT1 inhibitor) would add a second drug on the same mechanism with weaker SDH-specific evidence; no independent value over KL-11743
+- The previous context window (before this compaction) had incorrectly concluded that GLUT1 was not covered; the error was caught on fresh file reads at the start of this session
+
+Three outside-window papers evaluated during Part B investigation (all rejected):
+- PMID 7493931 (Ebert 1995): already the anchor for Mechanism 65/KL-11743
+- PMID 42337564 (Weiand 2026, MPN not in panel): supports GLUT1 as HIF-1 target but MPN not in our panel; redundant with Mechanism 65
+- PMID 15525582 (Hayashi 2004): further supports HIF-1α → GLUT1 promoter; redundant with Mechanism 65
+
+**0 new drugs, 0 new pathways, 0 new mechanisms added.**
+
+### Files changed
+
+| File | Change |
+|------|--------|
+| `tracker.md` | Appended 19 new rows (PMIDs 43033335, 43102053, 42992562, 42727656, 42843051, 42285238, 42623504, 42217687, 42958672, 42546437, 42372476, 42799209, 42744801, 42429073, 42310180, 42610471, 7493931, 42337564, 15525582) |
+| `MORNING_LOG.md` | This entry |
+
+No changes to `src/data/seed/*.ts`, `src/lib/scoring/constants.ts`, or `src/data/papers.ts`.
+
+**Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Unchanged.)
+
+**Key sources (verified):**
+- https://pubmed.ncbi.nlm.nih.gov/34715056/ — PMID 34715056 (Olszewski et al., Cell Chem Biol 2022: KL-11743 specific sensitivity in SDHA-deficient PDX and TCA-cycle-mutant cells; established basis for existing Mechanism 65/KL-11743 entry)
+- https://pubmed.ncbi.nlm.nih.gov/7493931/ — PMID 7493931 (Ebert BL, Firth JD, Ratcliffe PJ, J Biol Chem 1995: HIF-1 binding site in GLUT1 enhancer confirmed by site-directed mutagenesis; already cited in Mechanism 65)
+
+**PR:** morning/2026-11-28-part-a-scan-no-new-drugs
