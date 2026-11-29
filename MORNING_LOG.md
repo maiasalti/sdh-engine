@@ -4383,11 +4383,9 @@ No changes to `src/lib/scoring/constants.ts` or `src/data/papers.ts`.
 
 Ran searches across four query categories: (1) SDH-deficient GIST/PPGL/RCC/pituitary + recent molecular/drug + HIF/succinate/pseudohypoxia; (2) HIF pathway novel mechanisms in solid tumors; (3) ferroptosis/metabolic vulnerability in SDH-deficient cancer; (4) BRCAness/epigenetics in SDH-deficient cancer. Window: approximately Aug–Nov 2026 (last 3 months).
 
-**16 new papers retrieved from the scan window; all 16 rejected:**
-- 11 papers in wrong tumor type (gastric cancer ×3, NSCLC ×1, breast cancer ×2, ovarian cancer ×1, HCC ×1, pulmonary fibrosis ×2, adenomyosis ×1)
-- 2 papers general reviews without SDH-specific content (c-MYC drug resistance review; ferroptosis epigenetics review)
-- 1 paper explicitly outside our panel (OSCC, SDHB used only as mechanistic tool not naturally SDH-deficient)
-- 2 papers clinical GIST management only (adjuvant imatinib review; KIT/PDGFRA salvage therapies)
+**16 papers retrieved from the scan window; 3 were already tracked in tracker.md from earlier scans (PMIDs 43033335, 42623504, 42217687; duplicate rows removed in review); the 13 new papers were all rejected:**
+- 12 papers in wrong tumor type or a non-cancer indication (gastric cancer ×3, breast cancer ×2, pulmonary fibrosis ×2, NSCLC ×1, HCC ×1, colorectal cancer ×1, adenomyosis ×1, liver fibrosis ×1)
+- 1 paper a general review without SDH-specific content (ferroptosis epigenetics review)
 
 **0 papers added to src/data/papers.ts.**
 
@@ -4414,7 +4412,7 @@ Three outside-window papers evaluated during Part B investigation (all rejected)
 
 | File | Change |
 |------|--------|
-| `tracker.md` | Appended 19 new rows (PMIDs 43033335, 43102053, 42992562, 42727656, 42843051, 42285238, 42623504, 42217687, 42958672, 42546437, 42372476, 42799209, 42744801, 42429073, 42310180, 42610471, 7493931, 42337564, 15525582) |
+| `tracker.md` | Appended 16 new rows (PMIDs 43102053, 42992562, 42727656, 42843051, 42285238, 42958672, 42546437, 42372476, 42799209, 42744801, 42429073, 42310180, 42610471, 7493931, 42337564, 15525582) |
 | `MORNING_LOG.md` | This entry |
 
 No changes to `src/data/seed/*.ts`, `src/lib/scoring/constants.ts`, or `src/data/papers.ts`.
