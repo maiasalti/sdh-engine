@@ -4437,7 +4437,7 @@ Ran searches across six query categories: (1) SDH-deficient GIST/PPGL/RCC/pituit
 
 **6 unique PMIDs evaluated from the scan window:**
 - PMIDs 42972661, 42611522, 42581163, 42468557, 42953123: already tracked in tracker.md from prior runs; no new rows needed
-- PMID 42950082 (Fayzullina DR et al., J Cell Physiol 2026;241(10), DOI 10.1002/jcp.70249): "Carbonic Anhydrases in Sarcoma: Resetting the Tumor's Survival Script." — **REJECTED.** Osteosarcoma/Ewing sarcoma; sarcoma not in SDH-deficient tumor panel; CAIX/SLC-0111 already in engine as Mechanism 42 (`hif-ca9-ph-regulation`, added 2026-09-25); no SDH-deficient biology.
+- PMID 42950082 (Fayzullina DR et al., J Cell Physiol 2026;241(10), DOI 10.1002/jcp.70249): "Carbonic Anhydrases in Sarcoma: Resetting the Tumor's Survival Script." — **REJECTED.** Osteosarcoma/Ewing sarcoma; sarcoma not in SDH-deficient tumor panel; CAIX/SLC-0111 already in engine (pathway `hif-ca9-ph-regulation`, added 2026-09-25); no SDH-deficient biology.
 
 **0 papers added to src/data/papers.ts.**
 
@@ -4447,13 +4447,13 @@ Ran searches across six query categories: (1) SDH-deficient GIST/PPGL/RCC/pituit
 
 All well-validated HIF-1α target gene pathways, epigenetic, metabolic, DNA repair, and immune evasion mechanism classes are accounted for. The following specific directions were evaluated this run and found already in the engine or lacking verifiable primary citations:
 
-- CAIX/SLC-0111: Mechanism 42 (`hif-ca9-ph-regulation`, added 2026-09-25)
+- CAIX/SLC-0111: pathway `hif-ca9-ph-regulation` (added 2026-09-25) already in engine
 - CXCR4/plerixafor: Mechanism 29 (`hif-cxcr4-chemokine-metastasis`, added 2026-08-24)
 - p300/CBP/CCS1477: pathway `cbp-p300-hat-coactivator` already in engine
 - MCT1/AZD3965: in drugs.ts
 - MNK1/2/tomivosertib: rejected 2026-11-25 (no verified HIF→MNK1/2 primary citation)
 - ASS1/arginine starvation: no primary citation linking SDH-deficient CIMP to ASS1 silencing confirmed in SDH-deficient tumor panel
-- SLC7A11/xCT/ferroptosis: `sdh-coq-ferroptosis-sensitization` and `hif-sxl7a11-ferroptosis-resistance` already in engine
+- SLC7A11/xCT/ferroptosis: `sdh-coq-ferroptosis-sensitization` (Mechanism 59; SLC7A11/GPX4 axis, sulfasalazine) already in engine
 - PDK/DCA: would worsen SDH-deficient phenotype
 - VEGFR3 lymphangiogenesis: covered by multi-kinase inhibitors already in engine
 - LOXL2: no clinical-stage drug
