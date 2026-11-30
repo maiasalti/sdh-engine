@@ -4424,3 +4424,55 @@ No changes to `src/data/seed/*.ts`, `src/lib/scoring/constants.ts`, or `src/data
 - https://pubmed.ncbi.nlm.nih.gov/7493931/ — PMID 7493931 (Ebert BL, Firth JD, Ratcliffe PJ, J Biol Chem 1995: HIF-1 binding site in GLUT1 enhancer confirmed by site-directed mutagenesis; already cited in Mechanism 65)
 
 **PR:** morning/2026-11-28-part-a-scan-no-new-drugs
+
+---
+
+## 2026-11-29
+
+**Engine state at start:** 88 drugs, 66 pathways, 79 mechanisms (Mechanism 79 = COX-2/EP4), display_order 66
+
+### Part A — PubMed scan
+
+Ran searches across six query categories: (1) SDH-deficient GIST/PPGL/RCC/pituitary + recent molecular/drug + HIF/succinate/pseudohypoxia; (2) HIF pathway novel mechanisms in solid tumors; (3) ferroptosis/metabolic vulnerability in SDH-deficient cancer; (4) BRCAness/epigenetics in SDH-deficient cancer; (5) succinate oncometabolite immunosuppression; (6) SDHA/SDHB/SDHC/SDHD mutation therapy. Window: Aug 29–Nov 29, 2026.
+
+**6 unique PMIDs evaluated from the scan window:**
+- PMIDs 42972661, 42611522, 42581163, 42468557, 42953123: already tracked in tracker.md from prior runs; no new rows needed
+- PMID 42950082 (Fayzullina DR et al., J Cell Physiol 2026;241(10), DOI 10.1002/jcp.70249): "Carbonic Anhydrases in Sarcoma: Resetting the Tumor's Survival Script." — **REJECTED.** Osteosarcoma/Ewing sarcoma; sarcoma not in SDH-deficient tumor panel; CAIX/SLC-0111 already in engine (pathway `hif-ca9-ph-regulation`, added 2026-09-25); no SDH-deficient biology.
+
+**0 papers added to src/data/papers.ts.**
+
+### Part B — Implementation direction
+
+**Exhaustive candidate screening (all rejected — engine at mechanistic maturity):**
+
+All well-validated HIF-1α target gene pathways, epigenetic, metabolic, DNA repair, and immune evasion mechanism classes are accounted for. The following specific directions were evaluated this run and found already in the engine or lacking verifiable primary citations:
+
+- CAIX/SLC-0111: pathway `hif-ca9-ph-regulation` (added 2026-09-25) already in engine
+- CXCR4/plerixafor: Mechanism 29 (`hif-cxcr4-chemokine-metastasis`, added 2026-08-24)
+- p300/CBP/CCS1477: pathway `cbp-p300-hat-coactivator` already in engine
+- MCT1/AZD3965: in drugs.ts
+- MNK1/2/tomivosertib: rejected 2026-11-25 (no verified HIF→MNK1/2 primary citation)
+- ASS1/arginine starvation: no primary citation linking SDH-deficient CIMP to ASS1 silencing confirmed in SDH-deficient tumor panel
+- SLC7A11/xCT/ferroptosis: `sdh-coq-ferroptosis-sensitization` (Mechanism 59; SLC7A11/GPX4 axis, sulfasalazine) already in engine
+- PDK/DCA: would worsen SDH-deficient phenotype
+- VEGFR3 lymphangiogenesis: covered by multi-kinase inhibitors already in engine
+- LOXL2: no clinical-stage drug
+- USP1: no registered clinical trials
+- TIGIT, CD47, Notch, CDK9, neddylation, cuproptosis, autophagy, CXCL8/CXCR2, CSF1R, TGF-β/furin, G4 quadruplex, APEX1/Ref-1, aurora kinase, one-carbon, pyrimidine synthesis: all present in engine from prior runs
+
+No direction cleared the bar: verified primary citation in an SDH-deficient tumor type, clinical-stage drug candidate, mechanism not already in engine.
+
+**0 new drugs, 0 new pathways, 0 new mechanisms added.**
+
+### Files changed
+
+| File | Change |
+|------|--------|
+| `tracker.md` | Appended 1 new row (PMID 42950082, rejected) |
+| `MORNING_LOG.md` | This entry |
+
+No changes to `src/data/seed/*.ts`, `src/lib/scoring/constants.ts`, or `src/data/papers.ts`.
+
+**Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Unchanged.)
+
+**PR:** morning/2026-11-29-papers-only
