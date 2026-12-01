@@ -4476,3 +4476,45 @@ No changes to `src/data/seed/*.ts`, `src/lib/scoring/constants.ts`, or `src/data
 **Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Unchanged.)
 
 **PR:** morning/2026-11-29-papers-only
+
+---
+
+## 2026-11-30
+
+**Engine state at start:** 88 drugs, 66 pathways, 79 mechanisms (Mechanism 79 = COX-2/EP4), display_order 66
+
+### Part A — PubMed scan
+
+Ran 9 queries across categories: (1) SDH-deficient GIST treatment 2026; (2) SDHB/SDHA paraganglioma/pheochromocytoma succinate 2026; (3) succinate dehydrogenase deficient cancer therapy mechanism 2026; (4) SDH-deficient RCC/paraganglioma biology 2026; (5) SDHB paraganglioma/pheochromocytoma treatment 2026; (6) succinate oncometabolite epigenetic cancer therapy 2026; (7) SDH GIST succinate HIF2A pseudohypoxia 2026; (8) succinate dehydrogenase deficient tumor drug resistance/synthetic lethality 2026; (9) EPAS1 HIF2A belzutifan SDH paraganglioma renal 2026. Window: Sep 1–Nov 30, 2026.
+
+**11 unique PMIDs evaluated; 9 already tracked from prior runs; 2 new PMIDs evaluated:**
+
+- PMID 41639460 (Natarajan SK et al., Nature 2026;652:1004–1015, DOI 10.1038/s41586-025-10005-1): "ZFTA-RELA ependymomas make itaconate to epigenetically drive fusion expression." — **REJECTED.** Ependymoma (ZFTA-RELA fusion-driven brain tumor); not an SDH-deficient cancer; not in our tumor panel (GIST, PPGL, RCC, pituitary adenoma); published April 2026, outside the 3-month window; no SDH-specific mechanistic advance.
+- PMID 42721916 (Fan Y et al., Semin Oncol 2026;53(6):152542, DOI 10.1016/j.seminoncol.2026.152542): "The role of fumarate and itaconate in tumor microenvironment." — **REJECTED.** Review covering FH-deficient fumarate (HLRCC, not SDH) and macrophage-derived itaconate; succinate named only as a comparator oncometabolite; not SDH-deficient tumor-focused; no new SDH-specific mechanistic or therapeutic advance.
+
+**0 papers added to src/data/papers.ts.**
+
+### Part B — Implementation direction
+
+No new direction evaluated. Engine has been confirmed at mechanistic maturity for 5 consecutive days (Nov 25–29). Every major SDH-relevant mechanistic class is covered: pseudohypoxia/HIF-2α (belzutifan, Mechanism 1), VEGFR/angiogenesis (sunitinib, cabozantinib, etc.), succinate-driven epigenetics (EZH2/tazemetostat, LSD1/iadademstat, valemetostat, HDAC6/ACY1215), DNA/histone hypermethylation (DNMT1/decitabine, TET2), BRCAness/HR deficiency (PARP1/olaparib), glutaminolysis (CB-839/telaglenastat), IGF1R (linsitinib), FGFR (erdafitinib), glycolysis/HK2, GLUT1/KL-11743, FAO/perhexiline, COX-2/EP4/E7046, TIM-3, Notch, GLP-1R, MDR1, and all core immune axes.
+
+**Candidate directions proposed for owner consideration (not yet validated or implemented):**
+
+1. **ACSS2 / acetate scavenging (firsocostat / TVB-2640):** Under TCA blockade, SDH-deficient cells may upregulate ACSS2 (acetyl-CoA synthetase short chain 2) to convert extracellular acetate to acetyl-CoA for histone acetylation and lipid synthesis — a known HIF-inducible rescue pathway. Firsocostat (TVB-2640, FASN/ACSS2 inhibitor context) is in Phase II for NASH; ACSS2-selective preclinical tools exist. Mechanistic link: HIF-1α → ACSS2 upregulation under metabolic stress; SDH loss forces cells into HIF-driven metabolic rewiring. **Status:** no primary citation verified in SDH-deficient tumor type; needs literature search before add.
+
+2. **SUCNR1/GPR91 / extracellular succinate receptor blockade:** SDH-deficient tumor cells release succinate into the microenvironment; extracellular succinate activates SUCNR1 (GPR91) on macrophages, NK cells, and stromal cells, driving pro-tumorigenic inflammation and immune exclusion. No clinical-stage SUCNR1 antagonist has been validated in SDH-deficient context (and no registered clinical trial exists). **Status:** mechanistically plausible and SDH-specific, but no clinical-stage agent; would require a speculative add with preclinical anchor only — currently below the bar.
+
+**0 new drugs, 0 new pathways, 0 new mechanisms added.**
+
+### Files changed
+
+| File | Change |
+|------|--------|
+| `tracker.md` | Appended 2 new rows (PMIDs 41639460, 42721916; both rejected) |
+| `MORNING_LOG.md` | This entry |
+
+No changes to `src/data/seed/*.ts`, `src/lib/scoring/constants.ts`, or `src/data/papers.ts`.
+
+**Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Unchanged.)
+
+**PR:** morning/2026-11-30-papers-only
