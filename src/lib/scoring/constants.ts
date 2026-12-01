@@ -108,4 +108,5 @@ export const PATHWAY_COLORS: Record<string, string> = {
   "succinate-tim3-exhaustion": "bg-rose-300 text-rose-950 dark:bg-rose-700 dark:text-rose-50",
   "sdh-abcb1-mdr1-silencing": "bg-purple-300 text-purple-950 dark:bg-purple-700 dark:text-purple-50",
   "sdh-cimp-lsd1-h3k4-silencing": "bg-fuchsia-300 text-fuchsia-950 dark:bg-fuchsia-700 dark:text-fuchsia-50",
+  "hif-cox2-pge2-ep4-t-cell-suppression": "bg-pink-400 text-pink-950 dark:bg-pink-700 dark:text-pink-50",
 };

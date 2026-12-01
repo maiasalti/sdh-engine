@@ -4518,3 +4518,63 @@ No changes to `src/data/seed/*.ts`, `src/lib/scoring/constants.ts`, or `src/data
 **Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Unchanged.)
 
 **PR:** morning/2026-11-30-papers-only
+
+---
+
+## 2026-12-01
+
+**Engine state at start:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66
+
+### Part A — PubMed scan
+
+Ran 8 queries across categories: (1) SDHA-deficient RCC 2026; (2) PPGL paraganglioma pheochromocytoma treatment 2026; (3) SDH-deficient cancer therapy mechanism 2026; (4) succinate oncometabolite epigenetic cancer therapy 2026; (5) SDHB PPGL metastatic treatment 2026; (6) belzutifan HIF-2α SDH paraganglioma 2026; (7) SDH-deficient RCC biology therapy 2026; (8) succinate dehydrogenase deficient cancer immunotherapy 2026. Window: Sep 1–Nov 30, 2026. Excluded all 500+ PMIDs in tracker.md.
+
+**13 unique new PMIDs evaluated:**
+
+**Added to papers.ts (5 papers):**
+- PMID 42687764 (Kandukuri S et al., Am J Surg Pathol 2026, DOI 10.1097/PAS.0000000000002611): "Expanding the Morphologic, Clinical, and Molecular Spectrum of SDHA-Deficient Renal Cell Carcinoma." 5-patient multi-institutional series. SDHA IHC may be retained despite biallelic loss — key diagnostic pitfall. SDHA-deficient RCC more aggressive than SDHB-deficient. Added: Diagnosis & Pathology.
+- PMID 42873233 (Xu X et al., Endocr Relat Cancer 2026, DOI 10.1530/ERC-26-0201): "Tyrosine kinase inhibitors in metastatic PPGL: updated systematic review and meta-analysis." 11 studies, 246 patients; ORR 27.7%, DCR 84.2%; SDHB+ trend higher ORR (p=0.06); sunitinib inferior to other TKIs. Added: Treatment & Trials.
+- PMID 42820462 (Casey RT, Lussey-Lepoutre C, Endocr Relat Cancer 2026, DOI 10.1530/ERC-26-0310): "Paraganglioma and phaeochromocytoma: current guidelines and new approaches." Comprehensive 2026 guidelines review; genotype-first; belzutifan for Cluster 1 (SDHx). Added: Review / Overview.
+- PMID 42626933 (Almeida MQ, Dahia PLM, Robledo M, Endocr Relat Cancer 2026, DOI 10.1530/ERC-26-0258): "Molecular clusters and precision medicine in PPGL." Establishes three PPGL clusters; FDA-approved belzutifan; metastatic risk determinants. Added: Review / Overview.
+- PMID 43090019 (Bala N, Ghayee HK, Alli AA, Biomolecules 2026, DOI 10.3390/biom16111630): "Augmentation of Phospholipid Concentrations and Lipid Raft Signaling in SDHB Knockdown Cells After SCD1 Silencing." SDHB KD alters SCD1-dependent phospholipids and lipid raft signaling; SDHB KD EVs more strongly activate lipid rafts. NOTE: SDHB KD cells express LESS SCD1 than WT — SCD1 inhibitor direction rejected per never-pad rule. Added as mechanistic reference: Tumor Biology.
+
+**Rejected (8 papers):**
+- PMID 43037960: PRRT/somatostatin PPGL case report; no new mechanism.
+- PMID 42590786: Pediatric pheo, SDHB intact; not SDH-deficient.
+- PMID 42968940: SDH in lung cancer; not in tumor panel.
+- PMID 43097243: Title/abstract mismatch; data quality suspect.
+- PMID 42759926: SDHB in renal fibrosis (not cancer); VBIT-4 not clinical-stage.
+- PMID 42914194: SDH-deficient RCC case report; no abstract.
+- PMID 41985045: SDHB IHC staining patterns, diagnostic only.
+- PMID 41634405: Italian diagnostic awareness survey, no therapeutic advance.
+
+**5 papers added to src/data/papers.ts.**
+
+### Part B — Implementation direction
+
+**PATHWAY_COLORS completeness fix for hif-cox2-pge2-ep4-t-cell-suppression.**
+
+Inspection of `src/lib/scoring/constants.ts` revealed that the pathway `hif-cox2-pge2-ep4-t-cell-suppression` (Mechanism 79, display_order 66, drug E7046) added in the 2026-11-27 run was not included in the `PATHWAY_COLORS` map, while all other 65 prior pathways have color entries. This is a genuine completeness omission: without a color entry, the pathway badge renders with no Tailwind class, falling back to unstyled/invisible in the UI. Added color `"bg-pink-400 text-pink-950 dark:bg-pink-700 dark:text-pink-50"` to close the gap.
+
+New drug directions evaluated and rejected:
+- LAG-3/relatlimab: Already in engine (pathway succinate-lag3-exhaustion, found via grep).
+- TIGIT/tiragolumab: Already in engine (pathway hif-cd155-tigit-exhaustion, found via grep).
+- SCD1/SSI-4: Mechanistic anchor inconsistent — PMID 43090019 confirms SDHB KD cells express LESS SCD1 than WT; direction rejected per never-pad rule.
+- SDHB PPGL immunotherapy checkpoint, HIF-2α/EPAS1 immunosuppression, VDAC1/VBIT-4, lenvatinib for PPGL: All evaluated, all rejected (non-clinical agent, wrong tumor type, or wrong mechanistic direction).
+
+**1 color constant added.**
+
+### Files changed
+
+| File | Change |
+|------|--------|
+| `src/data/papers.ts` | +5 papers (SDHA-deficient RCC case series, TKI meta-analysis, 2 PPGL guidelines reviews, SDHB/SCD1 phospholipid biology) |
+| `src/lib/scoring/constants.ts` | +1 PATHWAY_COLORS entry for hif-cox2-pge2-ep4-t-cell-suppression |
+| `tracker.md` | +13 new rows (5 added, 8 rejected) |
+| `MORNING_LOG.md` | This entry |
+
+No changes to `src/data/seed/*.ts` (drugs.ts, pathways.ts, targets.ts, sdh-biology.ts).
+
+**Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Seed data unchanged; papers.ts +5; constants.ts 1 color added.)
+
+**PR:** morning/2026-12-01-ppgl-rcc-papers-ep4-color
