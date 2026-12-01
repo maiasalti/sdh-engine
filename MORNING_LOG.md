@@ -4489,7 +4489,7 @@ Ran 9 queries across categories: (1) SDH-deficient GIST treatment 2026; (2) SDHB
 
 **11 unique PMIDs evaluated; 9 already tracked from prior runs; 2 new PMIDs evaluated:**
 
-- PMID 41639460 (Natarajan SK et al., Nature 2026;652:1004–1015, DOI 10.1038/s41586-025-10005-1): "ZFTA-RELA ependymomas make itaconate to epigenetically drive fusion expression." — **REJECTED.** Ependymoma (ZFTA-RELA fusion-driven brain tumor); not an SDH-deficient cancer; not in our tumor panel (GIST, PPGL, RCC, pituitary adenoma); published Feb 2026, outside the 3-month window; no SDH-specific mechanistic advance.
+- PMID 41639460 (Natarajan SK et al., Nature 2026;652:1004–1015, DOI 10.1038/s41586-025-10005-1): "ZFTA-RELA ependymomas make itaconate to epigenetically drive fusion expression." — **REJECTED.** Ependymoma (ZFTA-RELA fusion-driven brain tumor); not an SDH-deficient cancer; not in our tumor panel (GIST, PPGL, RCC, pituitary adenoma); published April 2026, outside the 3-month window; no SDH-specific mechanistic advance.
 - PMID 42721916 (Fan Y et al., Semin Oncol 2026;53(6):152542, DOI 10.1016/j.seminoncol.2026.152542): "The role of fumarate and itaconate in tumor microenvironment." — **REJECTED.** Review covering FH-deficient fumarate (HLRCC, not SDH) and macrophage-derived itaconate; succinate named only as a comparator oncometabolite; not SDH-deficient tumor-focused; no new SDH-specific mechanistic or therapeutic advance.
 
 **0 papers added to src/data/papers.ts.**
