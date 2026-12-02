@@ -586,32 +586,6 @@ export const PAPERS: CuratedPaper[] = [
   },
   {
     title:
-      "Expanding the Morphologic, Clinical, and Molecular Spectrum of Succinate Dehydrogenase A (SDHA)-Deficient Renal Cell Carcinoma: A Case Series With Review of Literature",
-    authors: "Kandukuri S, Tretiakova M, Siadat F, et al.",
-    journal: "Am J Surg Pathol",
-    year: 2026,
-    doi: "10.1097/PAS.0000000000002611",
-    topic: "Diagnosis & Pathology",
-    description:
-      "Multi-institutional 5-patient case series of SDHA-deficient RCC, the rarest SDH-deficient RCC subtype. Tumors showed papillary/nested/solid architecture, flocculent cytoplasm, and prominent nucleoli. SDHA-deficient RCC appears more aggressive than SDHB-deficient RCC (more high-grade nuclear features, earlier metastases). Critically, SDHA IHC may be retained despite biallelic SDHA loss — a diagnostic pitfall requiring confirmatory SDHB IHC or molecular testing. Literature review of all 23 published SDHA-deficient RCC cases. Establishes that SDHA mutation testing and SDHB-then-SDHA IHC reflex strategy should be employed in routine workup of suspected hereditary RCC.",
-    pmid: "42687764",
-    date: "2026-10",
-  },
-  {
-    title:
-      "Tyrosine kinase inhibitors in metastatic pheochromocytomas and paragangliomas: an updated systematic review and meta-analysis",
-    authors: "Xu X, Li H, Lu X, et al.",
-    journal: "Endocr Relat Cancer",
-    year: 2026,
-    doi: "10.1530/ERC-26-0201",
-    topic: "Treatment & Trials",
-    description:
-      "Systematic review and meta-analysis of 11 studies (246 patients) of TKIs in metastatic PPGL. Pooled objective response rate 27.7%, disease control rate 84.2%, stable disease 51.8%. Sunitinib showed significantly lower ORR (21.2%) and DCR (72.6%) versus other TKIs (ORR 36.9%, p=0.04; DCR 94.5%, p=0.001). SDHB-mutant patients trended toward higher ORR (36.8% vs 20.1%, p=0.06) and DCR (92.2% vs 78.5%, p=0.269) versus non-SDHB, consistent with VEGFR pathway dependence in the pseudohypoxic cluster. Provides updated clinical evidence base for VEGFR TKI entries in SDH-deficient PPGL.",
-    pmid: "42873233",
-    date: "2026-11",
-  },
-  {
-    title:
       "Paraganglioma and phaeochromocytoma: a review of current guidelines and new diagnostic and therapeutic approaches",
     authors: "Casey RT, Lussey-Lepoutre C",
     journal: "Endocr Relat Cancer",
@@ -621,20 +595,7 @@ export const PAPERS: CuratedPaper[] = [
     description:
       "Comprehensive 2026 guidelines review for PPGL management. Genotype-first diagnostic strategy; structured surveillance by mutation subtype. Targeted therapeutics: belzutifan (HIF-2α, Cluster 1/SDHx), selpercatinib/pralsetinib (RET, Cluster 2). Novel theranostics, paediatric protocols, updated histopathological criteria, and emerging predictive biomarkers for metastatic risk. Provides clinical context for HIF-2α–targeting and genomics-driven treatment selection in SDH-deficient PPGL.",
     pmid: "42820462",
-    date: "2026-11",
-  },
-  {
-    title:
-      "Molecular clusters and precision medicine in pheochromocytomas and paragangliomas",
-    authors: "Almeida MQ, Dahia PLM, Robledo M",
-    journal: "Endocr Relat Cancer",
-    year: 2026,
-    doi: "10.1530/ERC-26-0258",
-    topic: "Review / Overview",
-    description:
-      "Comprehensive review establishing the three PPGL molecular clusters: pseudohypoxic (SDHx, FH, MDH2, DLST, VHL, EPAS1, EGLN1/2), kinase-signaling (RET, NF1, HRAS), and Wnt-signaling (MAML3 fusions). FDA-approved targeted inhibitors: belzutifan (HIF-2α/Cluster 1) and selpercatinib/pralsetinib (RET/Cluster 2). Genomic metastatic risk determinants: SDHB, ATRX, TERT, MAML3 fusions. Coverage of immune microenvironment by subtype, liquid biopsy, and emerging trial landscape. Essential 2026 reference for understanding how SDHx mutations anchor the pseudohypoxic cluster and define precision medicine strategy.",
-    pmid: "42626933",
-    date: "2026-11",
+    date: "2026-10",
   },
   {
     title:
@@ -645,7 +606,7 @@ export const PAPERS: CuratedPaper[] = [
     doi: "10.3390/biom16111630",
     topic: "Tumor Biology",
     description:
-      "Mechanistic study showing that SDHB knockdown (KD) in PC12 cells alters SCD1-dependent phospholipid composition and lipid raft signaling. SCD1 siRNA reduces phospholipid concentrations in both WT and SDHB KD cells. SDHB KD extracellular vesicles activate lipid raft signaling more strongly than WT EVs, an effect blunted by SCD1 siRNA. Notably, SDHB KD cells expressed less SCD1 protein than WT — indicating that SDH loss does not drive SCD1 upregulation. Establishes that SCD1-dependent phospholipid metabolism is altered in SDHB-deficient chromaffin cells and that SCD1 siRNA modulates this, but the direction of effect makes SCD1 inhibition a complex target in this context.",
+      "Mechanistic study showing that SDHB knockdown (KD) in hPheo1 cells alters SCD1-dependent phospholipid composition and lipid raft signaling. SCD1 siRNA reduces phospholipid concentrations in both WT and SDHB KD cells. Extracellular vesicles from these cells activate lipid raft signaling in recipient cells, an effect blunted by SCD1 silencing. Notably, SDHB KD cells expressed less SCD1 protein than WT — indicating that SDH loss does not drive SCD1 upregulation. Establishes that SCD1-dependent phospholipid metabolism is altered in SDHB-deficient chromaffin cells and that SCD1 siRNA modulates this, but the direction of effect makes SCD1 inhibition a complex target in this context.",
     pmid: "43090019",
     date: "2026-11",
   },

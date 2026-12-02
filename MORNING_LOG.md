@@ -4527,18 +4527,18 @@ No changes to `src/data/seed/*.ts`, `src/lib/scoring/constants.ts`, or `src/data
 
 ### Part A — PubMed scan
 
-Ran 8 queries across categories: (1) SDHA-deficient RCC 2026; (2) PPGL paraganglioma pheochromocytoma treatment 2026; (3) SDH-deficient cancer therapy mechanism 2026; (4) succinate oncometabolite epigenetic cancer therapy 2026; (5) SDHB PPGL metastatic treatment 2026; (6) belzutifan HIF-2α SDH paraganglioma 2026; (7) SDH-deficient RCC biology therapy 2026; (8) succinate dehydrogenase deficient cancer immunotherapy 2026. Window: Sep 1–Nov 30, 2026. Excluded all 500+ PMIDs in tracker.md.
+Ran 8 queries across categories: (1) SDHA-deficient RCC 2026; (2) PPGL paraganglioma pheochromocytoma treatment 2026; (3) SDH-deficient cancer therapy mechanism 2026; (4) succinate oncometabolite epigenetic cancer therapy 2026; (5) SDHB PPGL metastatic treatment 2026; (6) belzutifan HIF-2α SDH paraganglioma 2026; (7) SDH-deficient RCC biology therapy 2026; (8) succinate dehydrogenase deficient cancer immunotherapy 2026. Window: Sep 1–Nov 30, 2026. Attempted to exclude all 500+ PMIDs in tracker.md, but 11 of the 13 evaluated PMIDs were already tracked (duplicate tracker rows removed in PR review).
 
-**13 unique new PMIDs evaluated:**
+**13 PMIDs evaluated (only 43090019 and 43097243 genuinely new to the tracker):**
 
-**Added to papers.ts (5 papers):**
-- PMID 42687764 (Kandukuri S et al., Am J Surg Pathol 2026, DOI 10.1097/PAS.0000000000002611): "Expanding the Morphologic, Clinical, and Molecular Spectrum of SDHA-Deficient Renal Cell Carcinoma." 5-patient multi-institutional series. SDHA IHC may be retained despite biallelic loss — key diagnostic pitfall. SDHA-deficient RCC more aggressive than SDHB-deficient. Added: Diagnosis & Pathology.
-- PMID 42873233 (Xu X et al., Endocr Relat Cancer 2026, DOI 10.1530/ERC-26-0201): "Tyrosine kinase inhibitors in metastatic PPGL: updated systematic review and meta-analysis." 11 studies, 246 patients; ORR 27.7%, DCR 84.2%; SDHB+ trend higher ORR (p=0.06); sunitinib inferior to other TKIs. Added: Treatment & Trials.
+**Added to papers.ts (2 papers; 42687764, 42873233 and 42626933 were already in papers.ts — duplicate entries removed in PR review):**
+- PMID 42687764 (Kandukuri S et al., Am J Surg Pathol 2026, DOI 10.1097/PAS.0000000000002611): "Expanding the Morphologic, Clinical, and Molecular Spectrum of SDHA-Deficient Renal Cell Carcinoma." 5-patient multi-institutional series. SDHA IHC may be retained despite biallelic loss — key diagnostic pitfall. SDHA-deficient RCC more aggressive than SDHB-deficient. Already in papers.ts — duplicate not added.
+- PMID 42873233 (Xu X et al., Endocr Relat Cancer 2026, DOI 10.1530/ERC-26-0201): "Tyrosine kinase inhibitors in metastatic PPGL: updated systematic review and meta-analysis." 11 studies, 246 patients; ORR 27.7%, DCR 84.2%; SDHB+ trend higher ORR (p=0.06); sunitinib inferior to other TKIs. Already in papers.ts — duplicate not added.
 - PMID 42820462 (Casey RT, Lussey-Lepoutre C, Endocr Relat Cancer 2026, DOI 10.1530/ERC-26-0310): "Paraganglioma and phaeochromocytoma: current guidelines and new approaches." Comprehensive 2026 guidelines review; genotype-first; belzutifan for Cluster 1 (SDHx). Added: Review / Overview.
-- PMID 42626933 (Almeida MQ, Dahia PLM, Robledo M, Endocr Relat Cancer 2026, DOI 10.1530/ERC-26-0258): "Molecular clusters and precision medicine in PPGL." Establishes three PPGL clusters; FDA-approved belzutifan; metastatic risk determinants. Added: Review / Overview.
+- PMID 42626933 (Almeida MQ, Dahia PLM, Robledo M, Endocr Relat Cancer 2026, DOI 10.1530/ERC-26-0258): "Molecular clusters and precision medicine in PPGL." Establishes three PPGL clusters; FDA-approved belzutifan; metastatic risk determinants. Already in papers.ts — duplicate not added.
 - PMID 43090019 (Bala N, Ghayee HK, Alli AA, Biomolecules 2026, DOI 10.3390/biom16111630): "Augmentation of Phospholipid Concentrations and Lipid Raft Signaling in SDHB Knockdown Cells After SCD1 Silencing." SDHB KD alters SCD1-dependent phospholipids and lipid raft signaling; SDHB KD EVs more strongly activate lipid rafts. NOTE: SDHB KD cells express LESS SCD1 than WT — SCD1 inhibitor direction rejected per never-pad rule. Added as mechanistic reference: Tumor Biology.
 
-**Rejected (8 papers):**
+**Rejected (8 papers; 7 of 8 already tracked — duplicate tracker rows removed in PR review):**
 - PMID 43037960: PRRT/somatostatin PPGL case report; no new mechanism.
 - PMID 42590786: Pediatric pheo, SDHB intact; not SDH-deficient.
 - PMID 42968940: SDH in lung cancer; not in tumor panel.
@@ -4548,7 +4548,7 @@ Ran 8 queries across categories: (1) SDHA-deficient RCC 2026; (2) PPGL paragangl
 - PMID 41985045: SDHB IHC staining patterns, diagnostic only.
 - PMID 41634405: Italian diagnostic awareness survey, no therapeutic advance.
 
-**5 papers added to src/data/papers.ts.**
+**2 papers added to src/data/papers.ts.**
 
 ### Part B — Implementation direction
 
@@ -4568,13 +4568,13 @@ New drug directions evaluated and rejected:
 
 | File | Change |
 |------|--------|
-| `src/data/papers.ts` | +5 papers (SDHA-deficient RCC case series, TKI meta-analysis, 2 PPGL guidelines reviews, SDHB/SCD1 phospholipid biology) |
+| `src/data/papers.ts` | +2 papers (PPGL guidelines review, SDHB/SCD1 phospholipid biology; 3 duplicate entries removed in PR review) |
 | `src/lib/scoring/constants.ts` | +1 PATHWAY_COLORS entry for hif-cox2-pge2-ep4-t-cell-suppression |
-| `tracker.md` | +13 new rows (5 added, 8 rejected) |
+| `tracker.md` | +3 new rows (2 added, 1 rejected; 10 duplicate rows removed in PR review) |
 | `MORNING_LOG.md` | This entry |
 
 No changes to `src/data/seed/*.ts` (drugs.ts, pathways.ts, targets.ts, sdh-biology.ts).
 
-**Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Seed data unchanged; papers.ts +5; constants.ts 1 color added.)
+**Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Seed data unchanged; papers.ts +2; constants.ts 1 color added.)
 
 **PR:** morning/2026-12-01-ppgl-rcc-papers-ep4-color
