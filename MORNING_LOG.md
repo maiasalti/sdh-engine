@@ -4578,3 +4578,69 @@ No changes to `src/data/seed/*.ts` (drugs.ts, pathways.ts, targets.ts, sdh-biolo
 **Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Seed data unchanged; papers.ts +2; constants.ts 1 color added.)
 
 **PR:** morning/2026-12-01-ppgl-rcc-papers-ep4-color
+
+---
+
+## 2026-12-02
+
+**Session model:** claude-sonnet-4-6
+**Engine state at start:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66
+
+### Part A — PubMed scan (Sep 2 – Dec 2, 2026)
+
+Ran 12 queries across categories: (1) SDH-deficient GIST treatment/therapy; (2) paraganglioma pheochromocytoma SDHB succinate treatment 2026; (3) succinate dehydrogenase SDHB SDHA cancer 2026; (4) HIF-1α pseudohypoxia succinate oncometabolite SDH cancer therapy; (5) SDHB SDHA mutation paraganglioma epigenetics CIMP methylation; (6) SDH renal cell carcinoma succinate deficient biology; (7) succinate dehydrogenase immunotherapy tumor microenvironment immune evasion; (8) KDM4 histone demethylase succinate cancer synthetic lethality; (9) belzutifan HIF-2α EPAS1 paraganglioma renal SDH 2026; (10) succinate oncometabolite TET2 DNA methylation histone cancer; (11) PARP olaparib homologous recombination deficiency SDH BRCAness solid tumor; (12) paraganglioma pheochromocytoma clinical trial 2026. Window: Sep 2 – Dec 2, 2026.
+
+**New PMIDs evaluated this session (not previously in tracker.md):**
+
+| PMID | Disposition |
+|------|-------------|
+| 42927823 | rejected (see below) |
+| 43110250 | rejected (see below) |
+| 43080746 | rejected (see below) |
+| 42335300 | rejected (see below) |
+
+All other returned PMIDs were already in tracker.md from prior runs.
+
+**PMID 42927823** — Vincent Delorme C et al., "Paraganglioma and childhood-onset optic atrophy in a SDHA compound heterozygous patient: an example of dual dominant and recessive inheritance." *Mitochondrion* 2027;92:102230. DOI: 10.1016/j.mito.2026.102230.
+Case report describing a compound heterozygous SDHA patient (hypomorphic allele p.Thr508Ile × null allele p.Arg451His) who developed complete congenital optic atrophy AND a paraganglioma at age 36. Authors suggest paraganglioma screening should be considered for SDHA null variant carriers. Genetics/inheritance case report; no drug direction; no SDH-specific mechanistic advance. Correctly rejected.
+
+**PMID 43110250** — Wapenaar H et al., "Disease mutations in the PWWP domain of DNMT3A biochemically affect nucleosome and DNA engagement through multiple mechanisms." *J Mol Biol* 2026:170124. DOI: 10.1016/j.jmb.2026.170124.
+Systematic biochemical analysis of 19 DNMT3A PWWP domain mutations associated with Heyn-Sproul-Jackson syndrome (HESJAS), paraganglioma, and clonal haematopoiesis. The paraganglioma-associated DNMT3A mutations represent a gain-of-function/altered-function DNMT3A biology distinct from the DNMT1/CIMP-axis (decitabine, Mechanism 57) already in the engine. No SDH-specific drug direction; fails hard relevance gate.
+
+**PMID 43080746** — Duru A et al., "Variable Expressivity of von Hippel-Lindau (VHL) Disease Associated with c.499C>T Variant in a Multigenerational Family." *J Kidney Cancer VHL* 2026;13(4):10-20. DOI: 10.15586/jkc.v13i4.501.
+Multigenerational Turkish VHL family study; pheochromocytoma most prevalent manifestation (5/23 carriers). VHL disease is not SDH-deficient biology; the VHL/HIF-2α pathway (belzutifan) is already in the engine as the founding Mechanism 1. No new SDH-specific drug direction.
+
+**PMID 42335300** — Xu Y et al., "Prominent 18F-MFBG Uptake in Brown Adipose Tissue in a Pediatric Patient With Pheochromocytoma." *Clin Nucl Med* 2026;51(10):896-897. DOI: 10.1097/RLU.0000000000006560.
+Pediatric PCC case report with incidental 18F-MFBG uptake in multiple brown adipose tissue regions. Diagnostic imaging; no SDH genotyping; no drug direction. Correctly rejected.
+
+**0 papers added to src/data/papers.ts.**
+
+### Part B — Implementation direction
+
+The engine at 88 drugs, 66 pathways, 79 mechanisms continues at mechanistic maturity. Full sweep of all SDH-relevant mechanistic axes confirms no new direction today:
+
+- All well-validated HIF-1α target gene pathways, epigenetic, metabolic, DNA repair, and immune evasion mechanism classes are accounted for.
+- Protein succinylation/acylation (SDH loss → succinyl-CoA accumulation → proteome-wide lysine succinylation): mechanistically interesting and SDH-specific (PMID 42847134, already in papers.ts as Tumor Biology reference), but no clinical-stage drug targeting succinyl-CoA-mediated protein modifications or desuccinylases (SIRT5, SIRT7) has been identified; direction cannot be advanced today.
+- DNMT3A PWWP domain/paraganglioma-associated mutations (PMID 43110250): completely distinct biology from DNMT1/CIMP/decitabine; not a drug direction for SDH-deficient cancer.
+- All prior rejected directions remain rejected (see Do-Not-Repeat list in tracker and prior entries).
+
+**0 new drugs, 0 new pathways, 0 new mechanisms added.**
+
+### Files changed
+
+| File | Change |
+|------|--------|
+| `tracker.md` | Appended 4 new rows (PMIDs 42927823, 43110250, 43080746, 42335300; all rejected) |
+| `MORNING_LOG.md` | This entry |
+
+No changes to `src/data/papers.ts`, `src/data/seed/*.ts`, or `src/lib/scoring/constants.ts`.
+
+**Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Unchanged.)
+
+**Key sources (all verified via PubMed):**
+- https://pubmed.ncbi.nlm.nih.gov/42927823/ — PMID 42927823 (Vincent Delorme C et al., SDHA compound heterozygous PG + optic atrophy; DOI 10.1016/j.mito.2026.102230)
+- https://pubmed.ncbi.nlm.nih.gov/43110250/ — PMID 43110250 (Wapenaar H et al., DNMT3A PWWP mutations; DOI 10.1016/j.jmb.2026.170124)
+- https://pubmed.ncbi.nlm.nih.gov/43080746/ — PMID 43080746 (Duru A et al., VHL family study; DOI 10.15586/jkc.v13i4.501)
+- https://pubmed.ncbi.nlm.nih.gov/42335300/ — PMID 42335300 (Xu Y et al., 18F-MFBG BAT uptake in pediatric PCC; DOI 10.1097/RLU.0000000000006560)
+
+**PR:** morning/2026-12-02-papers-only
