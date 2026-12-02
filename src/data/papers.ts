@@ -584,4 +584,30 @@ export const PAPERS: CuratedPaper[] = [
     pmid: "43060400",
     date: "2026-11",
   },
+  {
+    title:
+      "Paraganglioma and phaeochromocytoma: a review of current guidelines and new diagnostic and therapeutic approaches",
+    authors: "Casey RT, Lussey-Lepoutre C",
+    journal: "Endocr Relat Cancer",
+    year: 2026,
+    doi: "10.1530/ERC-26-0310",
+    topic: "Review / Overview",
+    description:
+      "Comprehensive 2026 guidelines review for PPGL management. Genotype-first diagnostic strategy; structured surveillance by mutation subtype. Targeted therapeutics: belzutifan (HIF-2α, Cluster 1/SDHx), selpercatinib/pralsetinib (RET, Cluster 2). Novel theranostics, paediatric protocols, updated histopathological criteria, and emerging predictive biomarkers for metastatic risk. Provides clinical context for HIF-2α–targeting and genomics-driven treatment selection in SDH-deficient PPGL.",
+    pmid: "42820462",
+    date: "2026-10",
+  },
+  {
+    title:
+      "Augmentation of Phospholipid Concentrations and Lipid Raft Signaling in SDHB Knockdown Cells After SCD1 Silencing",
+    authors: "Bala N, Ghayee HK, Alli AA",
+    journal: "Biomolecules",
+    year: 2026,
+    doi: "10.3390/biom16111630",
+    topic: "Tumor Biology",
+    description:
+      "Mechanistic study showing that SDHB knockdown (KD) in hPheo1 cells alters SCD1-dependent phospholipid composition and lipid raft signaling. SCD1 siRNA reduces phospholipid concentrations in both WT and SDHB KD cells. Extracellular vesicles from these cells activate lipid raft signaling in recipient cells, an effect blunted by SCD1 silencing. Notably, SDHB KD cells expressed less SCD1 protein than WT — indicating that SDH loss does not drive SCD1 upregulation. Establishes that SCD1-dependent phospholipid metabolism is altered in SDHB-deficient chromaffin cells and that SCD1 siRNA modulates this, but the direction of effect makes SCD1 inhibition a complex target in this context.",
+    pmid: "43090019",
+    date: "2026-11",
+  },
 ];
