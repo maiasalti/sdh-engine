@@ -4644,3 +4644,75 @@ No changes to `src/data/papers.ts`, `src/data/seed/*.ts`, or `src/lib/scoring/co
 - https://pubmed.ncbi.nlm.nih.gov/42335300/ — PMID 42335300 (Xu Y et al., 18F-MFBG BAT uptake in pediatric PCC; DOI 10.1097/RLU.0000000000006560)
 
 **PR:** morning/2026-12-02-papers-only
+
+---
+
+## 2026-12-03
+
+**Session model:** claude-sonnet-4-6
+**Engine state at start:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66
+
+### Part A — PubMed scan (Sep 3 – Dec 3, 2026)
+
+Ran 10+ queries across categories: (1) SDH-deficient GIST succinate treatment; (2) paraganglioma pheochromocytoma SDHB succinate therapy 2026; (3) succinate dehydrogenase deficient cancer therapy mechanism; (4) SDHB SDHA paraganglioma epigenetics CIMP methylation HIF; (5) belzutifan HIF-2alpha EPAS1 paraganglioma renal SDH 2026; (6) paraganglioma PPGL SDH cancer 2026; (7) succinate oncometabolite HIF immunotherapy tumor microenvironment 2026; (8) KDM4 histone demethylase succinate SDH cancer 2026; (9) PARP inhibitor homologous recombination deficiency SDH BRCAness solid tumor 2026; (10) succinate dehydrogenase renal cell carcinoma pheochromocytoma paraganglioma 2026; (11) pseudohypoxia HIF-1alpha succinate SDH cancer 2026. Window: Sep 3 – Dec 3, 2026.
+
+All returned PMIDs were already present in tracker.md from prior session runs. No new qualifying papers found.
+
+**0 papers added to src/data/papers.ts.**
+
+### Part B — ACSS2 direction evaluated and rejected
+
+The 2026-11-30 entry listed "ACSS2 / acetate scavenging (firsocostat / TVB-2640)" as a direction proposed for owner consideration, with a note: "Status: no primary citation verified in SDH-deficient tumor type; needs literature search before add." Today's Part B was a full PubMed verification of this direction.
+
+**Proposed direction (from 2026-11-30):** SDH loss → HIF-1α pseudohypoxia → SLC2A1/ACSS2 upregulation (HRE-driven) → acetyl-CoA generation from acetate.
+
+**Verification results — direction rejected on two independent grounds:**
+
+**Ground 1 — Directional reasoning contradicted by primary literature:**
+
+PubMed searches ("ACSS2 HIF-1alpha hypoxia transcription cancer", "ACSS2 acetyl-CoA synthetase hypoxia tumor HIF") returned the following papers establishing the ACSS2/HIF relationship:
+
+- **PMID 31554283** (Kappler M et al., Int J Mol Sci 2019;20(19):4742; DOI 10.3390/ijms20194742): HIF1α activity under normoxia is **decreased** by ACSS2 activity (ACSS2 → acetylation → decreased HIF-1α stability). ACSS2 activity reduces, not increases, HIF-1α. Directly contradicts the proposed HIF-1α → ACSS2 upstream direction.
+
+- **PMID 25689462** (Chen R et al., PLoS One 2015;10(2):e0116515; DOI 10.1371/journal.pone.0116515): ACSS2/CBP/SIRT1/HIF-2 signaling axis. ACSS2 is required for CBP-mediated HIF-2α acetylation and optimal HIF-2 signaling during hypoxia and nutrient stress. ACSS2 is UPSTREAM of HIF-2α as a co-activator, not a downstream HIF target gene.
+
+- **PMID 38941296** (Bacigalupa ZA et al., J Clin Invest 2024;134(12); DOI 10.1172/JCI164249): "HIF-2α expression and metabolic signaling require ACSS2 in clear cell renal cell carcinoma." ACSS2 inhibition reduced HIF-2α chromatin accessibility, expression, and stability in VHL-mutant ccRCC. Mechanistically, ACSS2 → chromatin accessibility → HIF-2α expression (also involving a novel E3 ligase MUL1 pathway). Again: ACSS2 is upstream of HIF-2α, not a HIF transcriptional target. No SDH-specific data.
+
+**Conclusion on direction:** The proposed chain (SDH → HIF-1α → ACSS2 as HIF target gene) has the arrows backward. ACSS2 is a co-activator/upstream regulator of HIF-2α signaling, not a downstream HIF-1α transcriptional target. No PubMed-verified primary citation for HIF-1α → ACSS2 HRE-driven transcription was found (consistent with zero PubMed results for direct HIF-1α/HRE binding at the ACSS2 promoter).
+
+**Ground 2 — No clinical-stage ACSS2 inhibitor:**
+
+PubMed search "ACSS2 inhibitor cancer clinical trial" returned only one result: PMID 42142206 (Lin X et al., Cell Oncol 2026 May; DOI 10.1007/s13402-026-01221-6), which is entirely preclinical. No registered clinical trial for a selective ACSS2 inhibitor in humans was identified. Firsocostat (TVB-2640) is a FASN (fatty acid synthase) inhibitor, not a selective ACSS2 inhibitor.
+
+**Additional finding from Part B investigation — ACSS2→HK2 resistance mechanism for tazemetostat (Mechanism 9):**
+
+PMID 42142206 (Lin et al., Cell Oncol 2026 May, outside scan window, not previously tracked) describes a novel resistance mechanism for EZH2 inhibition in EZH2-wildtype solid tumors: EZH2i (GSK126/tazemetostat) relieves H3K27me3 repression at the ACSS2 promoter → ACSS2 upregulation → H3K9ac at HK2 promoter → HK2 upregulation → increased glycolysis and intratumoral Treg expansion. Dual EZH2i + HK2i (tazemetostat + 2-DG) synergistically suppressed tumor growth in a B16-F10 melanoma model.
+
+This is relevant to SDH-deficient GIST by inference: SDH-deficient GIST is EZH2-wildtype (the clinical rationale for tazemetostat in SDH-deficient GIST is precisely this classification). However, (a) the paper uses B16-F10 melanoma and other non-SDH cell lines — no SDH-deficient data; (b) no clinical ACSS2 inhibitor exists; (c) adding a resistance annotation based on non-SDH-specific evidence is below the bar under the "never pad" principle. Direction declined.
+
+This finding does provide indirect mechanistic support for combining tazemetostat (Mechanism 9) with 2-DG/HK2 inhibition (Mechanism 76) in SDH-deficient GIST — a combination rationale that may be revisited if direct SDH-deficient preclinical data emerges.
+
+**0 new drugs, 0 new pathways, 0 new mechanisms added.**
+
+### Files changed
+
+| File | Change |
+|------|--------|
+| `tracker.md` | Appended 4 new rows (PMIDs 38941296, 42142206, 31554283, 25689462; all Part B investigation references, all outside scan window) |
+| `MORNING_LOG.md` | This entry |
+
+No changes to `src/data/papers.ts`, `src/data/seed/*.ts`, or `src/lib/scoring/constants.ts`.
+
+**Engine state after:** 88 drugs, 66 pathways, 79 mechanisms, display_order 66. (Unchanged.)
+
+**Do NOT repeat:**
+- ACSS2 / acetate scavenging direction: directional reasoning reversed (ACSS2 upstream of HIF-2α, not a HIF-1α target gene); no clinical-stage agent; rejected
+- Firsocostat / TVB-2640 as ACSS2 inhibitor: it is a FASN inhibitor, not a selective ACSS2 inhibitor
+
+**Key sources (all verified via PubMed):**
+- https://pubmed.ncbi.nlm.nih.gov/38941296/ — PMID 38941296 (Bacigalupa ZA et al., ACSS2 → HIF-2α in ccRCC; J Clin Invest 2024; DOI 10.1172/JCI164249)
+- https://pubmed.ncbi.nlm.nih.gov/42142206/ — PMID 42142206 (Lin X et al., EZH2i → ACSS2 → HK2 resistance in EZH2-wt solid tumors; Cell Oncol 2026 May; DOI 10.1007/s13402-026-01221-6)
+- https://pubmed.ncbi.nlm.nih.gov/31554283/ — PMID 31554283 (Kappler M et al., ACSS2 decreases normoxic HIF-1α; Int J Mol Sci 2019; DOI 10.3390/ijms20194742)
+- https://pubmed.ncbi.nlm.nih.gov/25689462/ — PMID 25689462 (Chen R et al., ACSS2/HIF-2 stress signaling; PLoS One 2015; DOI 10.1371/journal.pone.0116515)
+
+**PR:** morning/2026-12-03-papers-only-acss2-rejected
