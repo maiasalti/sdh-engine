@@ -1965,4 +1965,48 @@ E7046 (Eisai) is an investigational, selective, orally bioavailable small-molecu
 - Kaidi A, Qualtrough D, Williams AC, Paraskeva C. Direct transcriptional up-regulation of cyclooxygenase-2 by hypoxia-inducible factor (HIF)-1 promotes colorectal tumor cell survival and enhances HIF-1 transcriptional activity during hypoxia. Cancer Res 2006;66(13):6683-91. PMID 16818642. DOI 10.1158/0008-5472.CAN-06-0425. (Primary mechanism anchor: HIF-1α binds the COX-2 promoter HRE by oligonucleotide pull-down and ChIP; COX-2 is a direct HIF-1 target; hypoxic COX-2 up-regulation raises PGE2.)
 - ClinicalTrials.gov: NCT02540291 (E7046 first-in-human Phase 1, terminated post-licensing), NCT04432857 and NCT04975958 (AN0025/E7046 combinations), NCT03152370 (E7046 + radiotherapy, rectal cancer).
 
+## Mechanism 80: Extracellular Succinate → SUCNR1 (GPR91) → PI3K/HIF-1α Feed-Forward + ERK/STAT3/VEGF Angiogenesis (NF-56-EJ40)
+
+**Pathway:** succinate-sucnr1-feedforward (display_order 67)
+
+**Core SDH biology:**
+SDH loss → mitochondrial succinate overproduction → succinate efflux from mitochondria → elevated cytoplasmic succinate → export into extracellular space → pathologically elevated extracellular succinate in the tumor microenvironment (TME). The primary pseudohypoxia axis (Mechanism 1) operates intracellularly: cytoplasmic succinate competitively inhibits PHD1/2/3 (2OG-dependent dioxygenases) → impaired HIF-1α hydroxylation → VHL substrate loss → HIF-1α stabilization. Mechanism 80 is a **parallel, receptor-driven** pseudohypoxia amplification axis operating extracellularly at the same time.
+
+Kuo CC, Wu JY, and Wu KK (J Biomed Sci 2022, PMID 36344992, DOI 10.1186/s12929-022-00878-z) reviewed and synthesized evidence directly from SDHx-mutant hereditary paraganglioma biology: SDHB/D mutations → matrix succinate accumulation and secretion → extracellular succinate activates SUCNR1 (GPR91; succinate receptor 1; Gi-coupled GPCR) on tumor cell membranes → two independent downstream arms:
+
+**Arm 1 — SUCNR1 → PI3K → HIF-1α (feed-forward pseudohypoxia):**
+Extracellular succinate binding to SUCNR1 activates PI3K → Akt → mTOR → HIF-1α protein stabilization. This is a second mechanism of HIF-1α upregulation that amplifies the primary PHD-inhibition pathway and operates independently of oxygen tension or PHD activity. In SDH-deficient PPGL with constitutive succinate secretion, this autocrine loop continuously reinforces HIF-1α even when PHD inhibition is already maximal.
+
+**Arm 2 — SUCNR1 → ERK1/2 / STAT3 → VEGF-A (angiogenesis):**
+SUCNR1 → ERK1/2 and STAT3 activation → transcriptional upregulation of VEGF-A → tumor angiogenesis. This provides a second angiogenic driver beyond the primary HIF-1α → VEGF axis (Mechanism 11), explaining the extreme vascularity of SDH-deficient PPGL that exceeds what PHD-driven HIF-1α alone would predict.
+
+**Additional pro-survival adaptation (SUCNR1 metabolic role):**
+Rabe P et al. (Cancer Lett 2022, PMID 34813893, DOI 10.1016/j.canlet.2021.11.024) demonstrated in glutamine-addicted cancer cell lines that SUCNR1 limits mitochondrial TCA throughput and ROS production — a pro-survival adaptation. SUCNR1 knockdown → increased mitochondrial respiration + superoxide → reduced cancer cell survival; combination with cisplatin → enhanced cell death. This establishes SUCNR1 as a cancer cell metabolic survival factor in addition to its angiogenic signaling role.
+
+**Positive-feedback amplification:**
+SUCNR1 expression is upregulated by exogenous succinate itself (PMID 36344992), potentially creating a self-amplifying cycle in SDH-deficient tumors: more extracellular succinate → more SUCNR1 → more HIF-1α/VEGF signaling → more tumor vascularization and growth.
+
+**Drug: NF-56-EJ40 (SUCNR1 / GPR91 selective antagonist)**
+Haffke M et al. (Nature 2019, PMID 31645725, DOI 10.1038/s41586-019-1663-8; Novartis) reported the high-resolution crystal structure of SUCNR1 (humanized rat construct) in complex with NF-56-EJ40 — a potent, human-selective small-molecule antagonist that binds the receptor's orthosteric ligand-binding pocket. Structure-based mutagenesis identified key species-selective residues, enabling optimization for human SUCNR1 selectivity. NF-56-EJ40 is a research compound (no clinical-stage development as of December 2026), but its structural characterization establishes SUCNR1 as an eminently druggable GPCR and provides a foundation for structure-based medicinal chemistry.
+
+**Mechanistic distinctions from existing engine entries:**
+1. vs. PHD/HIF axis (Mechanisms 1–2, belzutifan): SUCNR1 drives HIF-1α via PI3K/Akt/mTOR — a receptor-tyrosine-kinase-like pathway independent of PHD inhibition. Belzutifan acts downstream (at HIF-2α protein), so SUCNR1 antagonism + belzutifan combination is non-redundant.
+2. vs. bevacizumab / sunitinib (anti-VEGF, Mechanisms 11/4): SUCNR1 drives VEGF via ERK/STAT3 upstream of the HIF → VEGF transcription step. SUCNR1 antagonism reduces VEGF production at a point that neither bevacizumab (which neutralizes secreted VEGF) nor sunitinib (which blocks VEGFR) addresses.
+3. vs. AZD3965 (MCT4/MCT1 inhibition, prior engine entry): AZD3965 reduces succinate secretion from cells, lowering extracellular succinate availability. NF-56-EJ40 blocks the receptor for that succinate. The two are orthogonal and potentially synergistic.
+4. vs. all other immune evasion pathways (Mechanisms 21–79): SUCNR1 is not an immune checkpoint; its main SDH-relevant biology is tumor-cell-intrinsic (HIF-1α, VEGF, migration, metabolic survival), not T-cell co-inhibition.
+
+**Key limitations:**
+1. NF-56-EJ40 has no IND filing or clinical trial registration as of December 2026; human PK/PD is unknown.
+2. No published data test NF-56-EJ40 in SDH-deficient GIST, PPGL, or RCC tumor models specifically.
+3. The primary SDH-specific anchor (PMID 36344992) is a review paper; direct preclinical validation in isogenic SDH-null cell lines has not been published.
+4. SUCNR1 has physiological roles in kidney (renin secretion regulation), retina, and platelets; systemic antagonism may affect blood pressure and coagulation.
+5. NF-56-EJ40 is human-selective and does not inhibit rat SUCNR1 (PMID 31645725), limiting standard rodent preclinical models.
+
+**Evidence score: 25 (theoretical).** Four anchors: (1) SDH loss → extracellular succinate (established); (2) extracellular succinate → SUCNR1 → HIF-1α/VEGF in SDHx-mutant PPGL biology (PMID 36344992); (3) SUCNR1 as cancer survival factor (PMID 34813893); (4) structurally characterized selective antagonist NF-56-EJ40 (PMID 31645725, Nature). Score limited by absence of SDH-deficient preclinical drug-testing data and research-stage drug status.
+
+**Sources:**
+- Kuo CC, Wu JY, Wu KK. Cancer-derived extracellular succinate: a driver of cancer metastasis. J Biomed Sci 2022;29(1):93. PMID 36344992. DOI 10.1186/s12929-022-00878-z. (Primary SDH biology anchor: SDHB/D mutations → extracellular succinate → SUCNR1 → PI3K/HIF-1α and ERK/STAT3/VEGF in paraganglioma.)
+- Rabe P, Liebing AD, Krumbholz P, Kraft R, Stäubert C. Succinate receptor 1 inhibits mitochondrial respiration in cancer cells addicted to glutamine. Cancer Lett 2022;526:91-102. PMID 34813893. DOI 10.1016/j.canlet.2021.11.024. (SUCNR1 as cancer metabolic survival factor; SUCNR1 knockdown → mitochondrial ROS → cell death + chemosensitization.)
+- Haffke M, Fehlmann D, Rummel G, et al. Structural basis of species-selective antagonist binding to the succinate receptor. Nature 2019;574(7779):581-585. PMID 31645725. DOI 10.1038/s41586-019-1663-8. (Crystal structure of SUCNR1–NF-56-EJ40 complex; structural basis for selective antagonist design.)
+
 `;

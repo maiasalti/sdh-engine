@@ -1120,4 +1120,21 @@ export const SEED_PATHWAYS: Omit<Pathway, "id">[] = [
     druggable: true,
     display_order: 66,
   },
+  {
+    name: "SDH Loss → Extracellular Succinate → SUCNR1 (GPR91) → PI3K/HIF-1α Feed-Forward + ERK/STAT3/VEGF Angiogenesis",
+    slug: "succinate-sucnr1-feedforward",
+    description:
+      "SDH loss → mitochondrial succinate overproduction → succinate secreted into the tumor microenvironment (TME) → SUCNR1 (GPR91; succinate receptor 1), a Gi-coupled GPCR expressed on tumor cells and stromal cells, is activated by extracellular succinate in an autocrine/paracrine loop. Kuo CC, Wu JY, and Wu KK (J Biomed Sci 2022, PMID 36344992, DOI 10.1186/s12929-022-00878-z) demonstrated directly in SDHx-mutant paraganglioma biology: SDHB/D mutations → matrix succinate accumulation and secretion → SUCNR1-mediated signaling drives cancer cell migration via PI3K → HIF-1α (a feed-forward loop amplifying pseudohypoxia beyond initial PHD inhibition) and induces VEGF upregulation via ERK1/2 and STAT3 (promoting tumor angiogenesis). Rabe P et al. (Cancer Lett 2022, PMID 34813893) further showed that SUCNR1 in glutamine-addicted cancer cells limits mitochondrial TCA throughput and ROS production — a pro-survival adaptation. SUCNR1 antagonism with NF-56-EJ40 (Haffke M et al., Nature 2019, PMID 31645725) blocks the receptor, cutting both the autocrine HIF-1α amplification loop and VEGF-driven angiogenesis.",
+    upstream_event:
+      "SDH loss → succinate accumulation in mitochondria → succinate efflux into cytoplasm and secretion → elevated extracellular succinate in SDH-deficient TME → SUCNR1 (GPR91; Gi-coupled GPCR) activation on tumor cells",
+    downstream_effects: [
+      "SUCNR1 → PI3K → HIF-1α: a feed-forward pseudohypoxia amplification loop beyond the primary PHD-inhibition axis — succinate simultaneously inhibits PHDs (intracellular) and activates SUCNR1-PI3K-HIF-1α (extracellular receptor-driven); dual-axis HIF-1α stabilization (Kuo et al. J Biomed Sci 2022, PMID 36344992)",
+      "SUCNR1 → ERK1/2 and STAT3 → VEGF-A upregulation → tumor angiogenesis: extracellular succinate induces VEGF through SUCNR1-mediated ERK/STAT3 beyond HIF-1α-driven VEGF, adding a second angiogenic driver in SDH-deficient TME (PMID 36344992)",
+      "SUCNR1 → enhanced cancer cell and macrophage migration/invasion in SDH-deficient PPGL models (SDHB/D mutant); SUCNR1 expression is upregulated in cancer cells treated with succinate, potentially creating a positive-feedback cycle (PMID 36344992)",
+      "SUCNR1 limits mitochondrial TCA throughput and ROS production in glutamine-addicted cancer cells → pro-survival metabolic adaptation; SUCNR1 knockdown → increased mitochondrial respiration and superoxide → cancer cell death; combined with chemotherapy → enhanced cell death (Rabe et al. Cancer Lett 2022, PMID 34813893)",
+      "NF-56-EJ40 (selective human SUCNR1 antagonist, Novartis) blocks SUCNR1 → interrupts autocrine succinate-driven HIF-1α feed-forward and angiogenic VEGF signaling; crystal structure of SUCNR1–NF-56-EJ40 complex determined (Nature 2019, PMID 31645725), enabling structure-based optimization",
+    ],
+    druggable: true,
+    display_order: 67,
+  },
 ];
