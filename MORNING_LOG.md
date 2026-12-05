@@ -4783,3 +4783,21 @@ No changes to `src/data/papers.ts` or `src/lib/scoring/constants.ts`.
 
 
 **PR:** morning/2026-12-03-papers-only-acss2-rejected
+
+---
+
+## 2026-12-05
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 1 (PMID 38749434 — Part B direction evaluation, outside scan window)
+**Summary:** Part A scan ran 8 PubMed queries across SDH-deficient GIST, PPGL/PCC, RCC, pituitary, succinate oncometabolite, cGAS-STING/ENPP1, SDHB hereditary cancer treatment, and drug repurposing angles (window Sep 5–Dec 5, 2026). All returned PMIDs were already present in tracker.md from prior runs; 0 new papers evaluated, 0 added. For Part B, surveyed the full remaining direction space against the engine's current state of 89 drugs, 67 pathways, 80+ mechanisms: CD73/adenosine (hif-cd73-adenosine-immunosuppression), ENPP1/uzaribat (Mechanism 36), cGAS-STING/ulevostinag (Mechanism 33), CXCR4/plerixafor (hif-cxcr4-chemokine-metastasis), mTOR/everolimus+capivasertib (mtor-pi3k-akt), and all HIF-driven immune evasion axes (PD-L1, CD73, LAG-3, TIM-3, TIGIT, CD47, IDO1, MCT1, COX2/EP4, CXCL8/CXCR2, CSF1R/TAM, CCL2/CCR2/TAM, cGAS-STING) are already in the engine. ENPP3 (PMID 38749434, Cell Rep 2024) identified as a second cGAMP hydrolase non-redundant with ENPP1; no clinical-stage ENPP3 inhibitor exists. Engine is at high mechanistic maturity; no new direction cleared the bar today.
+
+**Candidate directions proposed for owner consideration:**
+1. **ENPP3 inhibition**: Mardjuki et al. (Cell Rep 2024, PMID 38749434, DOI 10.1016/j.celrep.2024.114209) demonstrated ENPP3 is the second major extracellular cGAMP hydrolase, non-redundant with ENPP1. Abolishing ENPP3 cGAMP hydrolysis suppresses tumor growth in syngeneic models in a STING-dependent manner. ENPP1 inhibitor uzaribat/RBS2418 already in engine (Mechanism 36); ENPP3 is a complementary second checkpoint on the same cGAMP-STING axis. No clinical-stage ENPP3 inhibitor has been identified; direction requires a new tool compound.
+2. **Protein desuccinylation / SIRT5**: SDH loss → succinyl-CoA accumulation → proteome-wide lysine succinylation. SIRT5 (sirtuin 5) is the primary cytoplasmic protein desuccinylase (PMID 42847134, already in papers.ts). If SDH-deficient cells depend on SIRT5 to manage elevated succinylation of metabolic enzymes, SIRT5 inhibition could selectively impair SDH-deficient cell viability. No clinical-stage SIRT5 inhibitor exists; would require primary experimental validation in SDHA-null or SDHB-KO models.
+3. **MCT4/SLC16A3 lactate exporter inhibition**: MCT4 (SLC16A3) is upregulated by HIF-1α (distinct from MCT1/AZD3965 which blocks T-cell succinate uptake); MCT4 exports lactate from glycolytic SDH-deficient cells. VB124 (Lactate Metabolism Therapeutics) is a selective MCT4 inhibitor in Phase 1. Distinct from the existing MCT1 (AZD3965) entry. Status: no published SDH-specific MCT4 data; requires literature verification before add.
+
+**Engine state after:** 89 drugs, 67 pathways, 80 mechanisms. (Unchanged from 2026-12-04.)
+**PR:** morning/2026-12-05-none
