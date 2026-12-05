@@ -1978,7 +1978,7 @@ Kuo CC, Wu JY, and Wu KK (J Biomed Sci 2022, PMID 36344992, DOI 10.1186/s12929-0
 Extracellular succinate binding to SUCNR1 activates PI3K → Akt → mTOR → HIF-1α protein stabilization. This is a second mechanism of HIF-1α upregulation that amplifies the primary PHD-inhibition pathway and operates independently of oxygen tension or PHD activity. In SDH-deficient PPGL with constitutive succinate secretion, this autocrine loop continuously reinforces HIF-1α even when PHD inhibition is already maximal.
 
 **Arm 2 — SUCNR1 → ERK1/2 / STAT3 → VEGF-A (angiogenesis):**
-SUCNR1 → ERK1/2 and STAT3 activation → transcriptional upregulation of VEGF-A → tumor angiogenesis. This provides a second angiogenic driver beyond the primary HIF-1α → VEGF axis (Mechanism 11), explaining the extreme vascularity of SDH-deficient PPGL that exceeds what PHD-driven HIF-1α alone would predict.
+SUCNR1 → ERK1/2 and STAT3 activation → transcriptional upregulation of VEGF-A → tumor angiogenesis. This provides a second angiogenic driver beyond the primary HIF-1α → VEGF axis (Mechanism 1), explaining the extreme vascularity of SDH-deficient PPGL that exceeds what PHD-driven HIF-1α alone would predict.
 
 **Additional pro-survival adaptation (SUCNR1 metabolic role):**
 Rabe P et al. (Cancer Lett 2022, PMID 34813893, DOI 10.1016/j.canlet.2021.11.024) demonstrated in glutamine-addicted cancer cell lines that SUCNR1 limits mitochondrial TCA throughput and ROS production — a pro-survival adaptation. SUCNR1 knockdown → increased mitochondrial respiration + superoxide → reduced cancer cell survival; combination with cisplatin → enhanced cell death. This establishes SUCNR1 as a cancer cell metabolic survival factor in addition to its angiogenic signaling role.
@@ -1991,9 +1991,9 @@ Haffke M et al. (Nature 2019, PMID 31645725, DOI 10.1038/s41586-019-1663-8; Nova
 
 **Mechanistic distinctions from existing engine entries:**
 1. vs. PHD/HIF axis (Mechanisms 1–2, belzutifan): SUCNR1 drives HIF-1α via PI3K/Akt/mTOR — a receptor-tyrosine-kinase-like pathway independent of PHD inhibition. Belzutifan acts downstream (at HIF-2α protein), so SUCNR1 antagonism + belzutifan combination is non-redundant.
-2. vs. bevacizumab / sunitinib (anti-VEGF, Mechanisms 11/4): SUCNR1 drives VEGF via ERK/STAT3 upstream of the HIF → VEGF transcription step. SUCNR1 antagonism reduces VEGF production at a point that neither bevacizumab (which neutralizes secreted VEGF) nor sunitinib (which blocks VEGFR) addresses.
-3. vs. AZD3965 (MCT4/MCT1 inhibition, prior engine entry): AZD3965 reduces succinate secretion from cells, lowering extracellular succinate availability. NF-56-EJ40 blocks the receptor for that succinate. The two are orthogonal and potentially synergistic.
-4. vs. all other immune evasion pathways (Mechanisms 21–79): SUCNR1 is not an immune checkpoint; its main SDH-relevant biology is tumor-cell-intrinsic (HIF-1α, VEGF, migration, metabolic survival), not T-cell co-inhibition.
+2. vs. bevacizumab / sunitinib (anti-VEGF/VEGFR): SUCNR1 drives VEGF via ERK/STAT3 upstream of the HIF → VEGF transcription step. SUCNR1 antagonism reduces VEGF production at a point that neither bevacizumab (which neutralizes secreted VEGF) nor sunitinib (which blocks VEGFR) addresses.
+3. vs. AZD3965 (MCT1 inhibition, prior engine entry): AZD3965 reduces succinate secretion from cells, lowering extracellular succinate availability. NF-56-EJ40 blocks the receptor for that succinate. The two are orthogonal and potentially synergistic.
+4. vs. all other immune evasion pathways (Mechanisms 21–79): SUCNR1 is not an immune checkpoint; its main SDH-relevant biology is tumor-cell-intrinsic (HIF-1α, VEGF, migration, metabolic survival), not T-cell co-inhibition. Complementary to Mechanism 47 (extracellular succinate → SUCNR1 on infiltrating immune cells — paracrine immunomodulation); Mechanism 80 covers the tumor-cell-autocrine arm and the first druggable SUCNR1 antagonist.
 
 **Key limitations:**
 1. NF-56-EJ40 has no IND filing or clinical trial registration as of December 2026; human PK/PD is unknown.

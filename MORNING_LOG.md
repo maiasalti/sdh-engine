@@ -4720,9 +4720,9 @@ No changes to `src/data/papers.ts`, `src/data/seed/*.ts`, or `src/lib/scoring/co
 **Direction:** drug-pool + mechanism
 **Angle:** Extracellular succinate → SUCNR1 (GPR91) succinate receptor — a parallel, receptor-driven pseudohypoxia feed-forward loop specific to SDH-deficient tumors (NF-56-EJ40)
 **Papers added:** 0 (Part A: 5 new papers evaluated, all rejected — see tracker.md)
-**Papers rejected (Part A, logged to tracker.md):** PMID 42544736, 42923952, 42837196, 42892768, 42975033
+**Papers rejected (Part A, logged to tracker.md):** PMID 42837196, 42892768, 42975033 (42544736 and 42923952 were also re-evaluated but already tracked — duplicate tracker rows removed in PR review)
 
-**Summary:** Part A scan of the Sep 4–Dec 4, 2026 window returned 5 previously unseen papers. All were rejected: two are case reports in SDH-deficient GIST/Carney-Stratakis syndrome with no new biology (PMIDs 42544736, 42923952); one concerns belzutifan + T-cell immunity in VHL-driven ccRCC, not SDH-deficient cancers (PMID 42837196); one is a preprint on MAT2A/SAM in ovarian cancer unrelated to SDH (PMID 42892768); one is a SUCNR1 study in rotator cuff tendinopathy — orthopedic surgery, not cancer (PMID 42975033, retrieved during Part B investigation).
+**Summary:** Part A scan of the Sep 4–Dec 4, 2026 window returned 5 papers, of which 3 were previously unseen (42544736 and 42923952 were already tracked). All were rejected: two are case reports in SDH-deficient GIST/Carney-Stratakis syndrome with no new biology (PMIDs 42544736, 42923952); one concerns belzutifan + T-cell immunity in VHL-driven ccRCC, not SDH-deficient cancers (PMID 42837196); one is a preprint on MAT2A/SAM in ovarian cancer unrelated to SDH (PMID 42892768); one is a SUCNR1 study in rotator cuff tendinopathy — orthopedic surgery, not cancer (PMID 42975033, retrieved during Part B investigation).
 
 For Part B, after rejecting ACSS2, BCL-2/venetoclax, SCD1, LAT1, B7-H3, PIM1, STAT3 (no SDH-specific data), MAT2A/CIMP (no SDH-specific anchor), and ALDH1A3 (no PubMed hits for HIF-1α → ALDH1A3 specifically), the investigation converged on **SUCNR1 (GPR91) — the succinate receptor**. This is a genuinely new mechanism not covered by any prior engine entry.
 
@@ -4744,8 +4744,8 @@ SDH loss → mitochondrial succinate overproduction → succinate efflux into ex
 
 **Mechanistic distinctions from all existing entries:**
 - vs. PHD/HIF axis (Mechanisms 1–2, belzutifan): SUCNR1 drives HIF-1α via PI3K/Akt/mTOR — a receptor-tyrosine-kinase-like pathway independent of PHD inhibition. The two mechanisms overlap at HIF-1α but differ in upstream pathway; belzutifan + SUCNR1 antagonism is non-redundant.
-- vs. anti-VEGF (Mechanisms 11, bevacizumab; Mechanism 4, sunitinib): SUCNR1 drives VEGF via ERK/STAT3 upstream of HIF-1α → VEGF. SUCNR1 antagonism reduces VEGF production at a point that neither neutralizing antibodies (bevacizumab) nor VEGFR inhibitors (sunitinib) address.
-- vs. MCT4 inhibition (AZD3965, prior engine): AZD3965 reduces succinate secretion from cells; NF-56-EJ40 blocks the receptor for secreted succinate — complementary and potentially synergistic.
+- vs. anti-VEGF/VEGFR (bevacizumab, sunitinib): SUCNR1 drives VEGF via ERK/STAT3 upstream of HIF-1α → VEGF. SUCNR1 antagonism reduces VEGF production at a point that neither neutralizing antibodies (bevacizumab) nor VEGFR inhibitors (sunitinib) address.
+- vs. MCT1 inhibition (AZD3965, prior engine): AZD3965 reduces succinate secretion from cells; NF-56-EJ40 blocks the receptor for secreted succinate — complementary and potentially synergistic.
 - vs. all 10 existing immune evasion mechanisms: SUCNR1 is not an immune checkpoint; its primary SDH-relevant biology is tumor-cell-intrinsic (HIF-1α, VEGF, migration, metabolic survival).
 
 **Key limitations:**
@@ -4763,7 +4763,7 @@ SDH loss → mitochondrial succinate overproduction → succinate efflux into ex
 | `src/data/seed/targets.ts` | Added SUCNR1 target entry (pathway_slug: succinate-sucnr1-feedforward) |
 | `src/data/seed/drugs.ts` | Added NF-56-EJ40 drug entry (evidence_score 25, status: theoretical, pathway_slugs: succinate-sucnr1-feedforward / hif-pseudohypoxia / vegf-signaling) |
 | `src/data/seed/sdh-biology.ts` | Added Mechanism 80 description block |
-| `tracker.md` | Appended 9 new rows (5 Part A rejections, 4 Part B direction/drug anchors) |
+| `tracker.md` | Appended 7 new rows (3 Part A rejections, 4 Part B direction/drug anchors; 2 duplicate rows removed in PR review) |
 | `MORNING_LOG.md` | This entry |
 
 No changes to `src/data/papers.ts` or `src/lib/scoring/constants.ts`.
