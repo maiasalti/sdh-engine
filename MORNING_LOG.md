@@ -4715,4 +4715,71 @@ No changes to `src/data/papers.ts`, `src/data/seed/*.ts`, or `src/lib/scoring/co
 - https://pubmed.ncbi.nlm.nih.gov/31554283/ — PMID 31554283 (Kappler M et al., ACSS2 decreases normoxic HIF-1α; Int J Mol Sci 2019; DOI 10.3390/ijms20194742)
 - https://pubmed.ncbi.nlm.nih.gov/25689462/ — PMID 25689462 (Chen R et al., ACSS2/HIF-2 stress signaling; PLoS One 2015; DOI 10.1371/journal.pone.0116515)
 
+## 2026-12-04
+
+**Direction:** drug-pool + mechanism
+**Angle:** Extracellular succinate → SUCNR1 (GPR91) succinate receptor — a parallel, receptor-driven pseudohypoxia feed-forward loop specific to SDH-deficient tumors (NF-56-EJ40)
+**Papers added:** 0 (Part A: 5 new papers evaluated, all rejected — see tracker.md)
+**Papers rejected (Part A, logged to tracker.md):** PMID 42837196, 42892768, 42975033 (42544736 and 42923952 were also re-evaluated but already tracked — duplicate tracker rows removed in PR review)
+
+**Summary:** Part A scan of the Sep 4–Dec 4, 2026 window returned 5 papers, of which 3 were previously unseen (42544736 and 42923952 were already tracked). All were rejected: two are case reports in SDH-deficient GIST/Carney-Stratakis syndrome with no new biology (PMIDs 42544736, 42923952); one concerns belzutifan + T-cell immunity in VHL-driven ccRCC, not SDH-deficient cancers (PMID 42837196); one is a preprint on MAT2A/SAM in ovarian cancer unrelated to SDH (PMID 42892768); one is a SUCNR1 study in rotator cuff tendinopathy — orthopedic surgery, not cancer (PMID 42975033, retrieved during Part B investigation).
+
+For Part B, after rejecting ACSS2, BCL-2/venetoclax, SCD1, LAT1, B7-H3, PIM1, STAT3 (no SDH-specific data), MAT2A/CIMP (no SDH-specific anchor), and ALDH1A3 (no PubMed hits for HIF-1α → ALDH1A3 specifically), the investigation converged on **SUCNR1 (GPR91) — the succinate receptor**. This is a genuinely new mechanism not covered by any prior engine entry.
+
+### Mechanism 80: Extracellular Succinate → SUCNR1 (GPR91) → PI3K/HIF-1α Feed-Forward + ERK/STAT3/VEGF
+
+**The SDH-specific chain (Kuo CC, Wu JY, Wu KK. J Biomed Sci 2022, PMID 36344992, DOI 10.1186/s12929-022-00878-z):**
+
+SDH loss → mitochondrial succinate overproduction → succinate efflux into extracellular space → SUCNR1 (GPR91; Gi-coupled GPCR; UniProt Q9BXA5) on tumor cell membranes is activated by extracellular succinate:
+
+1. **SUCNR1 → PI3K → HIF-1α** — a *second*, receptor-driven pseudohypoxia amplification axis operating in parallel with and independent of the primary PHD-inhibition pathway. Where Mechanism 1 operates intracellularly (cytoplasmic succinate competitively inhibits PHD1/2/3), SUCNR1 adds an extracellular receptor → PI3K/Akt/mTOR → HIF-1α stabilization loop, making HIF-1α hyperactivation in SDH-deficient PPGL doubly driven. The two mechanisms are non-redundant and potentially synergistic.
+
+2. **SUCNR1 → ERK1/2 / STAT3 → VEGF-A** — an additional angiogenic driver beyond HIF-1α → VEGF, potentially explaining the extreme vascularity of SDH-deficient PPGL that exceeds what PHD-driven HIF-1α alone would predict.
+
+3. **Positive-feedback loop** — SUCNR1 expression is upregulated by exogenous succinate itself, potentially creating a self-amplifying cycle (more succinate → more SUCNR1 → more HIF-1α → more growth).
+
+4. **Metabolic survival (Rabe P et al., Cancer Lett 2022, PMID 34813893, DOI 10.1016/j.canlet.2021.11.024)** — SUCNR1 limits mitochondrial TCA throughput and ROS in glutamine-addicted cancer cells. SUCNR1 knockdown → increased mitochondrial respiration + superoxide → reduced cancer cell survival; combination with cisplatin/gemcitabine → enhanced cell death.
+
+**Drug: NF-56-EJ40 (Novartis research compound)** — human-selective SUCNR1 antagonist whose crystal structure in complex with SUCNR1 was resolved at high resolution (Haffke M et al., Nature 2019, PMID 31645725, DOI 10.1038/s41586-019-1663-8). This establishes SUCNR1 as an eminently druggable GPCR and provides a structural foundation for medicinal chemistry. No IND/clinical trial as of December 2026; evidence score 25 (theoretical).
+
+**Mechanistic distinctions from all existing entries:**
+- vs. PHD/HIF axis (Mechanisms 1–2, belzutifan): SUCNR1 drives HIF-1α via PI3K/Akt/mTOR — a receptor-tyrosine-kinase-like pathway independent of PHD inhibition. The two mechanisms overlap at HIF-1α but differ in upstream pathway; belzutifan + SUCNR1 antagonism is non-redundant.
+- vs. anti-VEGF/VEGFR (bevacizumab, sunitinib): SUCNR1 drives VEGF via ERK/STAT3 upstream of HIF-1α → VEGF. SUCNR1 antagonism reduces VEGF production at a point that neither neutralizing antibodies (bevacizumab) nor VEGFR inhibitors (sunitinib) address.
+- vs. MCT1 inhibition (AZD3965, prior engine): AZD3965 reduces succinate secretion from cells; NF-56-EJ40 blocks the receptor for secreted succinate — complementary and potentially synergistic.
+- vs. all 10 existing immune evasion mechanisms: SUCNR1 is not an immune checkpoint; its primary SDH-relevant biology is tumor-cell-intrinsic (HIF-1α, VEGF, migration, metabolic survival).
+
+**Key limitations:**
+1. NF-56-EJ40 is a Novartis research compound with no IND filing or clinical trial registration as of December 2026.
+2. No published data test NF-56-EJ40 in SDH-deficient GIST, PPGL, or RCC tumor models specifically.
+3. The primary SDH-specific anchor (PMID 36344992) is a 2022 review paper; direct preclinical validation in isogenic SDH-null cell lines or PDOs has not been published.
+4. SUCNR1 has physiological roles in kidney (renin regulation), retina, and platelets; systemic antagonism may affect blood pressure and coagulation.
+5. NF-56-EJ40 is human-selective and does not block rat SUCNR1 (PMID 31645725), limiting standard rodent preclinical models.
+
+### Files changed
+
+| File | Change |
+|------|--------|
+| `src/data/seed/pathways.ts` | Added `succinate-sucnr1-feedforward` pathway (display_order 67) |
+| `src/data/seed/targets.ts` | Added SUCNR1 target entry (pathway_slug: succinate-sucnr1-feedforward) |
+| `src/data/seed/drugs.ts` | Added NF-56-EJ40 drug entry (evidence_score 25, status: theoretical, pathway_slugs: succinate-sucnr1-feedforward / hif-pseudohypoxia / vegf-signaling) |
+| `src/data/seed/sdh-biology.ts` | Added Mechanism 80 description block |
+| `tracker.md` | Appended 7 new rows (3 Part A rejections, 4 Part B direction/drug anchors; 2 duplicate rows removed in PR review) |
+| `MORNING_LOG.md` | This entry |
+
+No changes to `src/data/papers.ts` or `src/lib/scoring/constants.ts`.
+
+**Engine state after:** 89 drugs, 67 pathways, 80 mechanisms, display_order 67. +1 target (SUCNR1).
+
+**Do NOT repeat:**
+- SUCNR1 (GPR91) / NF-56-EJ40 / succinate receptor antagonism: added as Mechanism 80
+- MAT2A/CIMP methionine axis: no SDH-specific anchor found; rejected (would need a paper showing MAT2A is specifically required in CIMP-high/SDH-deficient cancers)
+- ALDH1A3 / disulfiram: no PubMed-verified HIF-1α → ALDH1A3 direct transcriptional activation chain found (search returned no results); direction requires further verification before proceeding
+- STAT3 / napabucasin: no SDH-specific anchor found in literature (STAT3 papers found were TNBC and lung squamous — not SDH biology)
+
+**Key sources (all verified via PubMed):**
+- https://pubmed.ncbi.nlm.nih.gov/36344992/ — PMID 36344992 (Kuo CC, Wu JY, Wu KK. Cancer-derived extracellular succinate: a driver of cancer metastasis. J Biomed Sci 2022;29(1):93. DOI 10.1186/s12929-022-00878-z) — primary SDH biology anchor for SUCNR1 mechanism; directly discusses SDHx-mutant PPGL
+- https://pubmed.ncbi.nlm.nih.gov/34813893/ — PMID 34813893 (Rabe P et al. Succinate receptor 1 inhibits mitochondrial respiration in cancer cells addicted to glutamine. Cancer Lett 2022;526:91-102. DOI 10.1016/j.canlet.2021.11.024) — SUCNR1 as metabolic cancer survival factor; SUCNR1 knockdown → cell death
+- https://pubmed.ncbi.nlm.nih.gov/31645725/ — PMID 31645725 (Haffke M et al. Structural basis of species-selective antagonist binding to the succinate receptor. Nature 2019;574(7779):581-585. DOI 10.1038/s41586-019-1663-8) — NF-56-EJ40 drug anchor; SUCNR1 crystal structure
+
+
 **PR:** morning/2026-12-03-papers-only-acss2-rejected
