@@ -4801,3 +4801,81 @@ No changes to `src/data/papers.ts` or `src/lib/scoring/constants.ts`.
 
 **Engine state after:** 89 drugs, 67 pathways, 80 mechanisms. (Unchanged from 2026-12-04.)
 **PR:** morning/2026-12-05-none
+
+---
+
+## 2026-12-06
+
+**Direction:** data-quality / PATHWAY_COLORS completeness fix
+**Angle:** Add missing PATHWAY_COLORS entry for `succinate-sucnr1-feedforward` (Mechanism 80, added 2026-12-04)
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 8 (Part A scan; 3 of the 11 scan PMIDs were already tracked from prior runs) + 1 (Part B direction evaluation anchor)
+**Drugs added:** 0
+**Mechanisms added:** 0
+**Engine state at start:** 89 drugs, 67 pathways, 80 mechanisms, display_order 67
+
+### Part A — PubMed scan (Sep 6 – Dec 6, 2026)
+
+Ran 11 queries across SDH-deficient GIST, PPGL/pheochromocytoma, SDH-RCC, succinate oncometabolite, BRCAness/DDR (PRMT5, CHK1), pseudohypoxia/HIF targets, succinate immune evasion, SDHB/SDHA mutation cancer, SDH-deficient tumor drug repurposing, and SUCNR1/GPR91 follow-up. Window: Sep 6 – Dec 6, 2026.
+
+**11 PMIDs evaluated (all rejected; 42145038, 42635383 and 42760995 were already in tracker.md from prior runs and are not re-added):**
+
+| PMID | Disposition |
+|------|-------------|
+| 42145038 | Rejected — TrkA/NTRK1 IHC in PCC/PGL; diagnostic marker; no SDH-specific drug direction |
+| 42635383 | Rejected — Metastatic SDH-deficient PGL at vulva; case report; no drug direction |
+| 42760995 | Rejected — HIF-2α/CD105 correlation study PPGL n=35; biomarker only; no mechanistic anchor |
+| 42710907 | Rejected — PRMT5/pICln/etravirine in prostate cancer; wrong tumor type |
+| 43089438 | Rejected — Epigenetic plasticity lung cancer review; PRMT5/MAT2A mentioned in MTAP-deleted NSCLC; wrong tumor type; MTAP selectivity not applicable to SDH-deficient cancers |
+| 42566881 | Rejected — PRMT5 PROTAC degrader YZ-17 in TNBC; wrong tumor type |
+| 42805360 | Rejected — PRMT5 inhibitors in melanoma review; wrong tumor type |
+| 42736388 | Rejected — PRMT5-CBX8-PCSK9 axis in TNBC; wrong tumor type |
+| 42685449 | Rejected — MTAP/MAT2A-PRMT5 synthetic lethality NSCLC review; MTAP-dependent mechanism not applicable to SDH-deficient cancers; wrong tumor type |
+| 42811518 | Rejected — CHK1 + WNT inhibitor combination in GIS-NEC (gastro-intestinal neuroendocrine carcinoma); GIS-NEC ≠ SDH-deficient GIST; wrong tumor type |
+| 42330574 | Rejected — Computational CHK1 inhibitor design; purely computational; no SDH content |
+
+**0 papers added to src/data/papers.ts.**
+
+### Part B — Implementation direction
+
+**Candidates evaluated and rejected (Part B direction assessment):**
+
+**PRMT5/H4R3me2s/DNMT3A:**
+- Hypothesis: SDH-CIMP promoter silencing is maintained in part by PRMT5-mediated H4R3me2s recruiting DNMT3A, adding a second epigenetic axis distinct from EZH2/H3K27me3, LSD1/H3K4me2, and DNMT1/5mC layers.
+- Anchor sought: PMID 19234465 (Zhao Q et al., Nat Struct Mol Biol 2009;16(3):304-311; DOI 10.1038/nsmb.1479): PRMT5→H4R3me2s→DNMT3A recruitment → gene silencing.
+- Verdict: **REJECTED (insufficient anchor).** The Zhao Q 2009 mechanism was demonstrated in erythroid precursor cells at the beta-globin locus during globin gene switching — not in CIMP cancer cells at tumor suppressor gene promoters. The LSD1 add (Mechanism 78) had a stronger anchor: PMID 17463086 (Huang Y et al., PNAS 2007) showed direct SFRP gene reexpression in colon carcinoma cells after LSD1 inhibition — a primary cancer-cell experiment at CIMP-silenced loci. PRMT5→H4R3me2s→DNMT3A fails that specificity bar.
+
+**CHK1 direct inhibition (prexasertib vs. ceralasertib ATRi):**
+- Hypothesis: CHK1 inhibition as a second, independent BRCAness attack point non-redundant with ceralasertib (ATR).
+- Verdict: **REJECTED (mechanistically redundant).** CHK1 (CHEK1) is the direct downstream substrate of ATR. Ceralasertib (ATR inhibitor, Mechanism 13) already prevents CHK1 activation — CHK1 phosphorylation requires ATR. Direct CHK1 inhibition (prexasertib) would attack the same signaling node downstream of a drug already in the engine, with no non-redundant BRCAness vulnerability not already addressed. Logged PMID 19234465 (Zhao Q 2009) as Part B direction evaluation anchor.
+
+**CD105/endoglin (PMID 42760995):**
+- HIF-2α/CD105 correlation in PPGL. CD105/endoglin is a TGF-β co-receptor expressed on vascular endothelium; correlation with HIF-2α would be expected but provides no actionable drug direction beyond existing anti-angiogenic entries. Biomarker-only; rejected.
+
+**Data-quality fix identified — PATHWAY_COLORS omission for `succinate-sucnr1-feedforward`:**
+
+Audit of `src/lib/scoring/constants.ts` confirmed that the pathway `succinate-sucnr1-feedforward` (Mechanism 80, added 2026-12-04) was absent from the `PATHWAY_COLORS` map. This is the same type of oversight that occurred after the 2026-11-27 COX-2/EP4 add (corrected 2026-12-01). Without a color entry, the pathway badge renders as invisible/unstyled in the UI. The fix is a single-line addition using `bg-teal-500 text-teal-50 dark:bg-teal-600 dark:text-teal-50` (teal, semantically appropriate for a succinate receptor/extracellular succinate signaling pathway; distinct from all existing palette entries).
+
+**Root cause:** The 2026-12-04 session's "Files changed" table explicitly stated "No changes to src/data/papers.ts or src/lib/scoring/constants.ts" for the SUCNR1/NF-56-EJ40 addition, which was correct — but it means the PATHWAY_COLORS entry was never created. Constants.ts requires a matching entry for every pathway slug used in the UI.
+
+### Files changed
+
+| File | Change |
+|------|--------|
+| `src/lib/scoring/constants.ts` | Added `"succinate-sucnr1-feedforward"` PATHWAY_COLORS entry (bg-teal-500 / dark:bg-teal-600) |
+| `tracker.md` | Appended 9 new rows (8 Part A rejected PMIDs + 1 Part B direction evaluation anchor PMID 19234465; 42145038, 42635383 and 42760995 were already tracked) |
+| `MORNING_LOG.md` | This entry |
+
+No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
+
+**Engine state after:** 89 drugs, 67 pathways, 80 mechanisms, display_order 67. (Seed data unchanged; constants.ts 1 color added.)
+
+**Key sources:**
+- Zhao Q et al. PRMT5-mediated methylation of histone H4R3 recruits DNMT3A, coupling histone and DNA methylation in gene silencing. Nat Struct Mol Biol 2009;16(3):304-311. PMID 19234465. DOI 10.1038/nsmb.1479. (Part B evaluation anchor; insufficient for SDH-CIMP direction — erythroid/beta-globin-locus context only.)
+
+**Do NOT repeat:**
+- PRMT5/H4R3me2s/DNMT3A direction (anchor PMID 19234465 is erythroid-specific, not CIMP cancer cells; insufficient bar)
+- CHK1/prexasertib as non-redundant BRCAness target (CHK1 is direct ATR substrate; ceralasertib in engine already blocks CHK1 activation)
+- CD105/endoglin (biomarker correlation only; no actionable drug direction)
+
+**PR:** morning/2026-12-06-sucnr1-pathway-color
