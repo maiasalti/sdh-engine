@@ -4809,7 +4809,7 @@ No changes to `src/data/papers.ts` or `src/lib/scoring/constants.ts`.
 **Direction:** data-quality / PATHWAY_COLORS completeness fix
 **Angle:** Add missing PATHWAY_COLORS entry for `succinate-sucnr1-feedforward` (Mechanism 80, added 2026-12-04)
 **Papers added:** 0
-**Papers rejected (logged to tracker.md):** 11 (Part A scan) + 1 (Part B direction evaluation anchor)
+**Papers rejected (logged to tracker.md):** 8 (Part A scan; 3 of the 11 scan PMIDs were already tracked from prior runs) + 1 (Part B direction evaluation anchor)
 **Drugs added:** 0
 **Mechanisms added:** 0
 **Engine state at start:** 89 drugs, 67 pathways, 80 mechanisms, display_order 67
@@ -4818,7 +4818,7 @@ No changes to `src/data/papers.ts` or `src/lib/scoring/constants.ts`.
 
 Ran 11 queries across SDH-deficient GIST, PPGL/pheochromocytoma, SDH-RCC, succinate oncometabolite, BRCAness/DDR (PRMT5, CHK1), pseudohypoxia/HIF targets, succinate immune evasion, SDHB/SDHA mutation cancer, SDH-deficient tumor drug repurposing, and SUCNR1/GPR91 follow-up. Window: Sep 6 – Dec 6, 2026.
 
-**11 new PMIDs evaluated (all rejected):**
+**11 PMIDs evaluated (all rejected; 42145038, 42635383 and 42760995 were already in tracker.md from prior runs and are not re-added):**
 
 | PMID | Disposition |
 |------|-------------|
@@ -4843,7 +4843,7 @@ Ran 11 queries across SDH-deficient GIST, PPGL/pheochromocytoma, SDH-RCC, succin
 **PRMT5/H4R3me2s/DNMT3A:**
 - Hypothesis: SDH-CIMP promoter silencing is maintained in part by PRMT5-mediated H4R3me2s recruiting DNMT3A, adding a second epigenetic axis distinct from EZH2/H3K27me3, LSD1/H3K4me2, and DNMT1/5mC layers.
 - Anchor sought: PMID 19234465 (Zhao Q et al., Nat Struct Mol Biol 2009;16(3):304-311; DOI 10.1038/nsmb.1479): PRMT5→H4R3me2s→DNMT3A recruitment → gene silencing.
-- Verdict: **REJECTED (insufficient anchor).** The Zhao Q 2009 mechanism was demonstrated in erythroid precursor cells at the beta-globin locus during globin gene switching — not in CIMP cancer cells at tumor suppressor gene promoters. The LSD1 add (Mechanism 78) had a stronger anchor: PMID 17463086 (Mian OY et al., Cell Death Differ 2007) showed direct SFRP gene reexpression in colon carcinoma cells after LSD1 inhibition — a primary cancer-cell experiment at CIMP-silenced loci. PRMT5→H4R3me2s→DNMT3A fails that specificity bar.
+- Verdict: **REJECTED (insufficient anchor).** The Zhao Q 2009 mechanism was demonstrated in erythroid precursor cells at the beta-globin locus during globin gene switching — not in CIMP cancer cells at tumor suppressor gene promoters. The LSD1 add (Mechanism 78) had a stronger anchor: PMID 17463086 (Huang Y et al., PNAS 2007) showed direct SFRP gene reexpression in colon carcinoma cells after LSD1 inhibition — a primary cancer-cell experiment at CIMP-silenced loci. PRMT5→H4R3me2s→DNMT3A fails that specificity bar.
 
 **CHK1 direct inhibition (prexasertib vs. ceralasertib ATRi):**
 - Hypothesis: CHK1 inhibition as a second, independent BRCAness attack point non-redundant with ceralasertib (ATR).
@@ -4863,7 +4863,7 @@ Audit of `src/lib/scoring/constants.ts` confirmed that the pathway `succinate-su
 | File | Change |
 |------|--------|
 | `src/lib/scoring/constants.ts` | Added `"succinate-sucnr1-feedforward"` PATHWAY_COLORS entry (bg-teal-500 / dark:bg-teal-600) |
-| `tracker.md` | Appended 12 new rows (11 Part A rejected PMIDs + 1 Part B direction evaluation anchor PMID 19234465) |
+| `tracker.md` | Appended 9 new rows (8 Part A rejected PMIDs + 1 Part B direction evaluation anchor PMID 19234465; 42145038, 42635383 and 42760995 were already tracked) |
 | `MORNING_LOG.md` | This entry |
 
 No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
