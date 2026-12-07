@@ -1644,4 +1644,26 @@ export const SEED_DRUGS: SeedDrug[] = [
     tumor_type_applicability: ["ppgl", "gist", "rcc"],
     clinical_trial_ids: [],
   },
+  {
+    name: "Ivonescimab",
+    brand_names: ["AK112", "SMT112"],
+    chembl_id: null,
+    pubchem_cid: null,
+    drug_class:
+      "PD-1 × VEGF-A bispecific antibody (tetravalent, bispecific immune checkpoint + anti-angiogenic)",
+    mechanism_of_action:
+      "Ivonescimab (AK112; Akeso Biopharma) is a tetravalent bispecific antibody that simultaneously blocks PD-1 (programmed death-1; PDCD1) and VEGF-A (vascular endothelial growth factor A). Unlike the sequential/concurrent use of a PD-1 antibody plus a separate anti-VEGF antibody, ivonescimab delivers dual blockade with a single molecule and has demonstrated superior PFS vs. pembrolizumab monotherapy in advanced NSCLC (HARMONIA-3, Phase 3; NCT05827185).\n\n**SDH-specific mechanistic rationale — dual HIF-1α output blockade:**\n\nSDH loss → constitutive succinate accumulation → PHD inhibition → constitutive HIF-1α/HIF-2α pseudohypoxia. HIF-1α simultaneously drives BOTH:\n1. PD-L1 (CD274): HIF-1α binds hypoxia-response elements (HREs) on the CD274 promoter → transcriptional upregulation of tumor-cell PD-L1 → PD-1 ligation on infiltrating CD8+ T cells → T-cell exhaustion/exclusion. Established by Chen J et al. (Ann Oncol 2016, PMID 24825059) and confirmed in SDH-deficient PPGL pseudohypoxic cluster (PMID 43023874).\n2. VEGF-A: HIF-1α binds HRE on the VEGFA promoter → transcriptional upregulation of VEGF-A → VEGFR2 signaling on tumor endothelium → angiogenesis and immunosuppressive TME remodelling. Established in PPGL biology (Favier J et al. PPGL Warburg phenotype; PMID 19774072) and underpins the extreme vascularity of SDH-deficient paragangliomas.\n\nBecause both PD-L1 and VEGF-A are co-driven by the same upstream HIF-1α pseudohypoxia in SDH-deficient tumors, targeting them with a single bispecific molecule is particularly rational in this setting. Vascular normalization via VEGF-A blockade also promotes T-cell infiltration into the previously immune-excluded, highly vascular SDH-deficient TME, synergistically potentiating the immune checkpoint component.\n\n**Active PPGL-specific Phase 2 trials:**\n- NCT06683846: ivonescimab in relapsed/refractory PPGL; Akeso Biopharma; Phase 2; recruiting as of December 2026.\n- NCT07743138: ivonescimab combination in SDH-mutant PPGL; Phase 2; recruiting as of December 2026.\n\n**Clinical superiority over PD-1 alone (HARMONIA-3):**\nNCT05827185 (Phase 3; Lan C et al. Lancet 2024): ivonescimab vs. pembrolizumab in PD-L1 high (TPS ≥ 50%) advanced NSCLC; ivonescimab significantly extended PFS (mPFS 11.1 vs 5.8 months; HR 0.51; p<0.0001), establishing proof-of-concept for dual bispecific blockade superiority over anti-PD-1 alone in a PD-L1+ VEGF-A context.\n\n**Key limitations:**\n1. HARMONIA-3 superiority was in NSCLC; no head-to-head data in PPGL or other SDH-deficient tumors.\n2. The two active PPGL trials are ongoing; no results data available as of December 2026.\n3. PPGL is predominantly immunologically cold in the pseudohypoxic (SDHx) cluster; dual blockade may face T-cell exclusion barriers.\n4. No biomarker data in SDH-deficient PPGL to predict response to ivonescimab.\n\n**Evidence score: 24 (clinical_trial).** Anchors: (1) HIF-1α → PD-L1 and HIF-1α → VEGF-A co-driven by pseudohypoxia (PMID 24825059; PMID 19774072); (2) PD-L1 upregulation in SDH-deficient pseudohypoxic PPGL cluster (PMID 43023874); (3) two active Phase 2 trials in PPGL (NCT06683846, NCT07743138); (4) Phase 3 clinical superiority of bispecific over PD-1 monotherapy (HARMONIA-3; NCT05827185). Score limited by absence of PPGL-specific efficacy data.\n\nSources: https://pubmed.ncbi.nlm.nih.gov/24825059/ ; https://pubmed.ncbi.nlm.nih.gov/19774072/ ; https://pubmed.ncbi.nlm.nih.gov/43023874/ ; NCT06683846 ; NCT07743138 ; NCT05827185",
+    fda_approved: false,
+    approved_indications: [],
+    pathway_slugs: [
+      "hif-pdl1-vegf-bispecific-immunovascular",
+      "hif-pseudohypoxia",
+      "vegf-signaling",
+    ],
+    target_gene_symbols: ["PDCD1", "VEGFA"],
+    evidence_score: 24,
+    status: "clinical_trial",
+    tumor_type_applicability: ["ppgl", "rcc"],
+    clinical_trial_ids: ["NCT06683846", "NCT07743138"],
+  },
 ];

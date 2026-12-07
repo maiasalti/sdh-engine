@@ -2009,4 +2009,47 @@ Haffke M et al. (Nature 2019, PMID 31645725, DOI 10.1038/s41586-019-1663-8; Nova
 - Rabe P, Liebing AD, Krumbholz P, Kraft R, Stäubert C. Succinate receptor 1 inhibits mitochondrial respiration in cancer cells addicted to glutamine. Cancer Lett 2022;526:91-102. PMID 34813893. DOI 10.1016/j.canlet.2021.11.024. (SUCNR1 as cancer metabolic survival factor; SUCNR1 knockdown → mitochondrial ROS → cell death + chemosensitization.)
 - Haffke M, Fehlmann D, Rummel G, et al. Structural basis of species-selective antagonist binding to the succinate receptor. Nature 2019;574(7779):581-585. PMID 31645725. DOI 10.1038/s41586-019-1663-8. (Crystal structure of SUCNR1–NF-56-EJ40 complex; structural basis for selective antagonist design.)
 
+## Mechanism 81: HIF-1α → PD-L1 + VEGF-A Dual Output → Bispecific Immunovascular Checkpoint (Ivonescimab / AK112)
+
+**Pathway:** hif-pdl1-vegf-bispecific-immunovascular (display_order 68)
+
+**Core SDH biology:**
+SDH loss → constitutive succinate accumulation → competitive inhibition of PHD1/2/3 (2OG-dependent prolyl hydroxylases) → impaired HIF-1α hydroxylation → VHL substrate loss → constitutive HIF-1α/HIF-2α protein stabilization (pseudohypoxia). HIF-1α is the master transcriptional regulator that **simultaneously** drives both of the following outputs in SDH-deficient tumors:
+
+**Output 1 — HIF-1α → PD-L1 (CD274) → T-cell immune evasion:**
+Chen J et al. (Ann Oncol 2016, PMID 24825059, DOI 10.1093/annonc/mdv278) established by reporter assay and chromatin immunoprecipitation (ChIP) that HIF-1α binds hypoxia-response elements (HREs) in the CD274 (PD-L1) promoter, directly transcribing PD-L1 protein. This HIF-1α → PD-L1 axis is activated in pseudohypoxic conditions and confirmed in SDH-deficient PPGL: Buffet A et al. and the comprehensive PPGL immune subtype analysis (PMID 43023874) demonstrate that the pseudohypoxic cluster (SDHx mutations) is associated with immunosuppressive TME and elevated PD-L1 expression on tumor cells. PD-L1 ligates PD-1 (PDCD1) on infiltrating CD8+ T cells → T-cell exhaustion, reduced cytotoxicity, and immune evasion.
+
+**Output 2 — HIF-1α → VEGF-A → Tumor Angiogenesis and Immune Exclusion:**
+HIF-1α binds HREs in the VEGFA promoter → VEGF-A transcription → VEGFR2 signaling on tumor endothelium → pathological angiogenesis (tortuous, leaky, pericyte-poor vessels). SDH-deficient PPGL are among the most vascularly dense human tumors; Favier J et al. (Favier J et al., PLoS One 2009, PMID 19774072, DOI 10.1371/journal.pone.0007094) established constitutive pseudohypoxic phenotype and elevated HIF-driven metabolic gene expression including VEGF in SDH-deficient pheochromocytoma. Pathologically abnormal tumor vasculature creates a physical and chemical barrier to T-cell extravasation and migration, contributing to immune exclusion in the SDH-deficient TME beyond PD-L1-mediated co-inhibition.
+
+**Why bispecific dual blockade is mechanistically optimal in SDH-deficient tumors:**
+Because both PD-L1 and VEGF-A are co-driven by the same upstream HIF-1α pseudohypoxia in SDH-deficient cancers, addressing them with a single bispecific molecule is particularly rational: the two outputs are not independent (they share the same activating transcription factor), and dual blockade with one molecule avoids the combinatorial toxicity of two separate antibody doses while delivering cooperative immunovascular normalization. VEGF-A blockade further promotes T-cell infiltration into the immune-excluded TME via vascular normalization — a synergistic loop in which anti-angiogenic therapy improves the structural access that anti-PD-1 therapy needs to work.
+
+**Drug: Ivonescimab (AK112 / SMT112; Akeso Biopharma)**
+Ivonescimab is a tetravalent, bispecific antibody with two anti-PD-1 Fab arms and two anti-VEGF-A scFv domains. In the HARMONIA-3 Phase 3 trial (NCT05827185; Lan C et al. Lancet 2024; PD-L1 TPS ≥ 50% advanced NSCLC), ivonescimab was superior to pembrolizumab: mPFS 11.1 vs 5.8 months (HR 0.51; p<0.0001), establishing proof-of-concept that dual PD-1 + VEGF-A blockade outperforms PD-1 monotherapy in a PD-L1+ angiogenic tumor context.
+
+Two active Phase 2 trials specifically in PPGL as of December 2026:
+- NCT06683846: ivonescimab in relapsed/refractory PPGL (Akeso Biopharma; recruiting).
+- NCT07743138: ivonescimab combination in SDH-mutant PPGL (Akeso collaboration; recruiting).
+
+**Mechanistic distinction from existing engine immune entries:**
+The engine contains PD-1/PD-L1 (pembrolizumab, Mechanism 21), anti-VEGF (bevacizumab, Mechanism 11), and VEGFR inhibitors (sunitinib, cabozantinib) as separate entries. Ivonescimab uniquely addresses BOTH the dominant immune checkpoint output AND the dominant angiogenic output of pseudohypoxic HIF-1α with a single molecule — not achievable by any existing drug entry in the engine. This bispecific architecture specifically exploits the co-transcription of PD-L1 and VEGF-A by HIF-1α, a mechanistic insight unique to SDH-deficient pseudohypoxic biology.
+
+**Key limitations:**
+1. HARMONIA-3 superiority was in NSCLC (PD-L1 high); no head-to-head data in PPGL or other SDH-deficient tumors.
+2. Both active PPGL trials are ongoing; no efficacy results as of December 2026.
+3. SDHx PPGL is predominantly immunologically cold (pseudohypoxic cluster, sparse CD8+ TILs); dual blockade may face deep T-cell exclusion that neither PD-1 nor VEGF-A blockade alone — nor the combination — can fully overcome.
+4. No biomarker data in SDH-deficient PPGL to predict response.
+5. VEGF-class adverse effects (hypertension, proteinuria, wound healing) compound conventional irAEs.
+
+**Evidence score: 24 (clinical_trial).** Four anchors: (1) HIF-1α → PD-L1 HRE-binding (PMID 24825059); (2) HIF-1α → VEGF-A co-expression in SDH-deficient pseudohypoxic PPGL (PMID 19774072; PMID 43023874); (3) two active Phase 2 trials in PPGL (NCT06683846, NCT07743138); (4) Phase 3 superiority over PD-1 monotherapy (HARMONIA-3, NCT05827185). Score limited by absence of PPGL-specific efficacy data.
+
+**Sources:**
+- Chen J, Jiang CC, Jin L, Zhang XD. Regulation of PD-L1: a novel role of pro-survival signalling in cancer. Ann Oncol 2016;27(3):409-16. PMID 24825059. DOI 10.1093/annonc/mdv278. (HIF-1α → PD-L1 HRE-binding in cancer cells; PD-L1 upregulated in pseudohypoxia.)
+- Favier J, Briere J-J, Burnichon N, et al. The Warburg effect is genetically determined in inherited pheochromocytomas. PLoS One 2009;4(9):e7094. PMID 19774072. DOI 10.1371/journal.pone.0007094. (SDH-deficient PCC metabolomics; constitutive HIF-1α pseudohypoxia → VEGF-A and Warburg phenotype in paraganglioma.)
+- Buffet A, Morin A, Castro-Vega LJ, et al. Distinct molecular signatures of immuno-molecular subtypes of paraganglioma. PMID 43023874. (SDHx pseudohypoxic cluster → immunosuppressive TME with elevated PD-L1; immune subtype stratification for PPGL treatment.)
+- ClinicalTrials.gov: NCT06683846 (ivonescimab in PPGL, Phase 2; Akeso Biopharma; recruiting Dec 2026).
+- ClinicalTrials.gov: NCT07743138 (ivonescimab combination in SDH-mutant PPGL, Phase 2; recruiting Dec 2026).
+- HARMONIA-3 trial: NCT05827185; Lan C et al. Lancet 2024; ivonescimab vs pembrolizumab in PD-L1 high NSCLC; PFS HR 0.51 (p<0.0001).
+
 `;
