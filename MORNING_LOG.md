@@ -4885,21 +4885,23 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Direction:** drug-pool
 **Angle:** PD-1 × VEGF-A bispecific antibody (ivonescimab/AK112) — dual HIF-1α output blockade in SDH-deficient PPGL
 **Papers added:** 1 (PMID 42758527)
-**Papers rejected (logged to tracker.md):** 0 new rejections; PMID 43060400 formally logged (already in engine from prior run)
-**Summary:** Part A scan found PMID 42758527 (Cole YC et al., Endocr Relat Cancer Oct 2026) — a prospective plasma metabolomics study demonstrating that plasma succinate is elevated in SDHx germline variant carriers and correlates with tumor burden, validated in an Sdhb-deficient murine adrenal model; added as Diagnosis & Pathology paper. Part B: ClinicalTrials.gov scan identified ivonescimab (AK112, Akeso Biopharma), a tetravalent PD-1 × VEGF-A bispecific antibody, as the subject of two active Phase 2 trials in PPGL (NCT06683846, NCT07743138). Mechanistic rationale: HIF-1α pseudohypoxia in SDH-deficient tumors simultaneously transcribes both PD-L1 (CD274) and VEGF-A from HRE-containing promoters, making dual blockade with one molecule directly relevant to the SDH-driven pseudohypoxic output. Added as Mechanism 81 (pathway hif-pdl1-vegf-bispecific-immunovascular, display_order 68, evidence_score 24, clinical_trial status). HARMONIA-3 Phase 3 showed PFS HR 0.51 vs. pembrolizumab in NSCLC; no PPGL efficacy data yet. PATHWAY_COLORS entry added in same PR to avoid the recurring omission pattern.
+**Papers rejected (logged to tracker.md):** 0 new rejections (PMID 43060400 was already logged to tracker.md in a prior run; not re-added)
+**Summary:** Part A scan found PMID 42758527 (Cole YC et al., Endocr Relat Cancer Oct 2026) — a prospective plasma metabolomics study demonstrating that plasma succinate is elevated in SDHx germline variant carriers and correlates with tumor burden, validated in an Sdhb-deficient murine adrenal model; added as Diagnosis & Pathology paper. Part B: ClinicalTrials.gov scan identified ivonescimab (AK112, Akeso Biopharma), a tetravalent PD-1 × VEGF-A bispecific antibody, as the subject of two Phase 2 trials covering PPGL (NCT06683846, Fudan basket, recruiting; NCT07743138/STOMP OUT, M.D. Anderson, ACC or PPGL, not yet recruiting). Mechanistic rationale: HIF-1α pseudohypoxia in SDH-deficient tumors simultaneously transcribes both PD-L1 (CD274) and VEGF-A from HRE-containing promoters, making dual blockade with one molecule directly relevant to the SDH-driven pseudohypoxic output. Added as Mechanism 81 (pathway hif-pdl1-vegf-bispecific-immunovascular, display_order 68, evidence_score 24, clinical_trial status). HARMONi-2 Phase 3 showed PFS HR 0.51 vs. pembrolizumab in NSCLC; no PPGL efficacy data yet. PATHWAY_COLORS entry added in same PR to avoid the recurring omission pattern.
 
 **Engine state after:** 90 drugs, 68 pathways, 81 mechanisms, display_order 68.
 
 **Key sources:**
-- Chen J et al. Regulation of PD-L1: a novel role of pro-survival signalling in cancer. Ann Oncol 2016;27(3):409-16. PMID 24825059. (HIF-1α → PD-L1 HRE-binding.)
-- Favier J et al. The Warburg effect is genetically determined in inherited pheochromocytomas. PLoS One 2009;4(9):e7094. PMID 19774072. (SDH-deficient PPGL pseudohypoxia → VEGF-A.)
-- Buffet A et al. PPGL immune subtype analysis. PMID 43023874. (SDHx pseudohypoxic cluster → immunosuppressive TME.)
+- Chen J et al. Regulation of PD-L1: a novel role of pro-survival signalling in cancer. Ann Oncol 2016;27(3):409-16. PMID 26681673. (Review: HIF-1α acts on the CD274 promoter to regulate PD-L1.)
+- Favier J et al. The Warburg effect is genetically determined in inherited pheochromocytomas. PLoS One 2009;4(9):e7094. PMID 19763184. (SDH-deficient PPGL pseudohypoxia → VEGF-A.)
+- Robledo M et al. Immune subtypes of PPGL: genomic determinants and therapeutic implications. Endocr Relat Cancer 2026. PMID 43023874. (SDHx pseudohypoxic cluster → immunosuppressive, lymphocyte-depleted TME.)
 - ClinicalTrials.gov: NCT06683846, NCT07743138 (ivonescimab in PPGL, Phase 2; active December 2026).
-- HARMONIA-3: NCT05827185 (Phase 3 superiority vs. pembrolizumab, PFS HR 0.51).
+- HARMONi-2: NCT05499390 (Phase 3 superiority vs. pembrolizumab, PFS HR 0.51; Xiong A et al., Lancet 2025).
 
 **Do NOT repeat:**
 - PD-1 × VEGF-A bispecific direction (ivonescimab/AK112 — Mechanism 81 added)
 - PD-L1 as direct HIF-1α target in SDH-deficient biology (anchor PMID 24825059 fully used)
 - Dual immunovascular blockade angle targeting co-transcription of PD-L1 and VEGF-A
+
+**Review corrections (2026-12-08):** wrong PMIDs fixed (24825059→26681673 Chen J review; 19774072→19763184 Favier); trial name/ID fixed (HARMONIA-3/NCT05827185 → HARMONi-2/NCT05499390, Xiong A et al. Lancet 2025); NCT05827185 is an unrelated headache trial; trial sponsors/status corrected (NCT06683846 Fudan basket recruiting; NCT07743138 STOMP OUT not yet recruiting); Robledo not Buffet attribution for PMID 43023874; PD-L1 claim softened (pseudohypoxic cluster is immunosuppressive/lymphocyte-depleted, PD-L1 overexpression is in MAML3+ tumors); duplicate tracker row for 43060400 removed; wrong mechanism cross-refs dropped.
 
 **PR:** morning/2026-12-07-ivonescimab-ppgl-bispecific
