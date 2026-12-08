@@ -610,4 +610,17 @@ export const PAPERS: CuratedPaper[] = [
     pmid: "43090019",
     date: "2026-11",
   },
+  {
+    title:
+      "Investigating the clinical utility of plasma succinate with insights from an Sdhb-deficient murine model",
+    authors: "Cole YC, Abramovich I, Fernandez-Garcia J, et al.",
+    journal: "Endocr Relat Cancer",
+    year: 2026,
+    doi: "10.1530/ERC-26-0323",
+    topic: "Diagnosis & Pathology",
+    description:
+      "Prospective plasma metabolomics in SDHx germline variant carriers demonstrates that plasma succinate is elevated in SDHx carriers and correlates with tumor burden; serial measurements provide disease surveillance utility. Validated in an Sdhb-deficient murine adrenal model, with species-specific differences in circulating succinate levels noted.",
+    pmid: "42758527",
+    date: "2026-10",
+  },
 ];
