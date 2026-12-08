@@ -4905,3 +4905,14 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Review corrections (2026-12-08):** wrong PMIDs fixed (24825059→26681673 Chen J review; 19774072→19763184 Favier); trial name/ID fixed (HARMONIA-3/NCT05827185 → HARMONi-2/NCT05499390, Xiong A et al. Lancet 2025); NCT05827185 is an unrelated headache trial; trial sponsors/status corrected (NCT06683846 Fudan basket recruiting; NCT07743138 STOMP OUT not yet recruiting); Robledo not Buffet attribution for PMID 43023874; PD-L1 claim softened (pseudohypoxic cluster is immunosuppressive/lymphocyte-depleted, PD-L1 overexpression is in MAML3+ tumors); duplicate tracker row for 43060400 removed; wrong mechanism cross-refs dropped.
 
 **PR:** morning/2026-12-07-ivonescimab-ppgl-bispecific
+
+---
+
+## 2026-12-08
+
+**Direction:** drug-pool
+**Angle:** HIF-1α → SLC16A3 (MCT4) → lactate export and lactate-mediated immune evasion; selective MCT4 inhibitor VB124 (Voronoi); Mechanism 82
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 3 new rejections (PMIDs 43152732, 42806167, 43087754); 4 direction-anchor papers outside scan window logged (PMIDs 16452478, 39621585, 42028950, 42844160)
+**Summary:** Part A scan found 3 papers in the Sep–Dec 2026 window (South Indian GIST prevalence, cardiac SDH inhibition, RCC in young women review); all three rejected for no mechanistic SDH-deficient biology. Part B: implemented MCT4/SLC16A3 as Mechanism 82 — this direction was proposed on Dec 5 as requiring literature verification; that verification was completed (PMID 16452478 ChIP confirms HIF-1α directly binds SLC16A3 HRE; PMID 39621585 confirms PHD inhibition → HIF → SLC16A3 upregulation in renal cells; PMID 42028950 demonstrates MCT4i + anti-PD-1 efficacy in VHL-deficient pseudohypoxic ccRCC). Added pathway hif-mct4-lactate-immune-evasion (display_order 69), SLC16A3 target entry, VB124 drug entry (evidence_score 20, status theoretical), Mechanism 82 description block, and PATHWAY_COLORS entry (orange). Non-redundant with AZD3965/MCT1 (different gene, different direction, different regulatory axis). Engine state after: 91 drugs, 69 pathways, 82 mechanisms.
+**PR:** morning/2026-12-08-mct4-slc16a3-hif-lactate
