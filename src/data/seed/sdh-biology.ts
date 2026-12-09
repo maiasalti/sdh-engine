@@ -2052,4 +2052,56 @@ The engine contains PD-1/PD-L1 (pembrolizumab), anti-VEGF (bevacizumab), and VEG
 - ClinicalTrials.gov: NCT07743138 (ivonescimab combination in SDH-mutant PPGL, Phase 2; recruiting Dec 2026).
 - HARMONi-2 trial: NCT05499390; Xiong A et al. Lancet 2025 (PMID 40057343); ivonescimab vs pembrolizumab in PD-L1 high NSCLC; PFS HR 0.51 (p<0.0001).
 
+---
+
+## Mechanism 82: HIF-1α → SLC16A3 (MCT4) → Lactate Export + Lactate-Mediated Immune Evasion
+
+**Pathway slug:** hif-mct4-lactate-immune-evasion
+**Drug:** VB124 (selective MCT4 inhibitor; Voronoi Inc.)
+**Evidence tier:** Theoretical (preclinical evidence in analogous tumor type; no registered clinical trials)
+**Evidence score:** 20
+
+### Mechanism Summary
+
+SDH loss → constitutive succinate accumulation → PHD1/2/3 (EGLN1/2/3) inhibition → HIF-1α pseudohypoxic stabilization → HIF-1α directly binds conserved hypoxia-response elements (HREs) in the SLC16A3 (MCT4) proximal promoter → constitutive upregulation of monocarboxylate transporter 4 (MCT4) → high-capacity lactate export from glycolytic SDH-null tumor cells.
+
+This pathway has two downstream therapeutic consequences targeted by MCT4 inhibition:
+
+**A. Tumor metabolic vulnerability:**
+Glycolytic SDH-null tumor cells depend on MCT4-mediated lactate efflux to maintain intracellular pH and regenerate NAD+ for continued glycolysis. MCT4 inhibition → intracellular lactate accumulation → progressive acidification → impaired glycolytic NAD+ regeneration → metabolic crisis in SDH-null cells. This is selectively toxic in glycolytic/pseudohypoxic cells compared with oxidative normal cells.
+
+**B. Immune evasion reversal:**
+MCT4-exported lactate creates an acidic, immunosuppressive tumor microenvironment (TME):
+- Extracellular lactate activates GPR81/HCAR1 on tumor-associated macrophages → ERK signaling → M2 (immunosuppressive) polarization
+- Extracellular lactate suppresses CD8+ T-cell cytolytic function in the tumor microenvironment
+
+MCT4 inhibition reduces tumor lactate secretion → reverses TME acidification → prevents M2 macrophage polarization → restores CD8+ T-cell effector function. In an immunocompetent ccRCC model (the most analogous HIF-driven solid tumor to SDH-deficient RCC), MSC-4381 (MCT4 inhibitor) + anti-PD-1 combination markedly reduced tumor volume with enhanced combinatorial efficacy (Zuo S et al., Balkan Med J 2026, PMID 42028950).
+
+### Mechanistic Anchors (Citations)
+
+1. **HIF-1α → SLC16A3 HRE binding (direct):**
+   Ullah MS, Davies AJ, Halestrap AP (J Biol Chem 2006, PMID 16452478, DOI 10.1074/jbc.M511397200): Promoter reporter, deletion analysis, and EMSA/supershift confirmed HIF-1α directly binds conserved HREs in the SLC16A3 promoter. MCT4 mRNA and protein are upregulated by hypoxia through a HIF-1α-dependent mechanism; MCT1 (SLC16A1) is not regulated by hypoxia/HIF-1α. This establishes MCT4 as a bona fide HIF-1α target gene and mechanistically distinguishes MCT4 from MCT1 as the primary glycolytic efflux transporter in HIF-driven cells.
+
+2. **PHD inhibition → HIF → SLC16A3 upregulation (cellular analog):**
+   Tiwari R et al. (J Clin Invest 2024, PMID 39621585, DOI 10.1172/JCI176207): In renal endothelium, postischemic inactivation of PHD1/2/3 (the same PHD enzymes inhibited by SDH-derived succinate accumulation) drove a hypoxia/glycolysis transcriptional program with upregulated SLC16A3/MCT4 expression; MCT4 inhibition with syrosingopine restored adaptive kidney repair in these mice. This study directly links PHD inactivation (the same upstream mechanism as SDH loss) to SLC16A3 upregulation in kidney, a relevant analog for SDH-deficient RCC.
+
+3. **MCT4 inhibition + anti-PD-1 combination in HIF-driven tumor (efficacy anchor):**
+   Zuo S et al. (Balkan Med J 2026, PMID 42028950, DOI 10.4274/balkanmedj.galenos.2026.2026-1-247): In clear cell RCC (constitutive HIF-1α pseudohypoxia via VHL loss, mechanistically analogous upstream to SDH-deficient RCC via succinate-PHD inhibition), SLC16A3/MCT4-mediated lactate export drove GPR81-dependent M2 macrophage polarization and CD8+ T-cell suppression; the MCT4-selective inhibitor MSC-4381 combined with anti-PD-1 markedly reduced tumor volume in syngeneic immunocompetent mice.
+
+4. **VB124 MCT4 selectivity over MCT1 (pharmacology):**
+   Suganuma Y et al. (Biol Pharm Bull 2026, PMID 42844160, DOI 10.1248/bpb.b26-00267): In T-ALL cells, the MCT4-selective inhibitors VB124 and AZD0095 did not induce the intracellular L-lactate accumulation caused by the MCT1/2 inhibitor AZD3965 or MCT1 knockdown, consistent with VB124's MCT4-selective activity without MCT1 inhibition.
+
+### Relationship to Existing Engine Entries
+
+**Non-redundant with AZD3965 (MCT1 inhibitor; already in engine):**
+AZD3965 targets SLC16A1 (MCT1) to block succinate uptake by T cells in the SDH-deficient TME (succinate → MCT1 → T-cell immunosuppression axis; PMID 35977513 rationale). VB124 targets SLC16A3 (MCT4) to block lactate export from glycolytic SDH-null tumor cells — different gene (SLC16A3 vs SLC16A1), different HIF-1α-driven regulatory mechanism (SLC16A3 is a direct HIF-1α target; SLC16A1 is not), and different therapeutic objective. The two drugs target different transporters with opposite substrate directions (efflux vs uptake) and different cellular targets (tumor cell vs immune cell) — they are mechanistically complementary, not redundant.
+
+### Key Limitations
+
+1. VB124 has no registered clinical trials as of December 2026; it is at the preclinical/early investigational stage.
+2. The key efficacy data (PMID 42028950) are from ccRCC models, not SDH-deficient GIST or PPGL. Extrapolation is mechanistically justified (identical pseudohypoxia mechanism upstream of MCT4; same HIF-1α → SLC16A3 HRE-binding axis) but not validated in SDH-deficient cells specifically.
+3. No direct ChIP or protein expression data confirming constitutive MCT4 upregulation in SDHA-deficient GIST cell lines or primary tumors — this is inferred from the mechanistic chain.
+4. SDH-deficient GIST cells may compensate via fatty acid oxidation or glutaminolysis when glycolysis is compromised; MCT4 inhibition alone may be insufficient without co-targeting metabolic escape.
+5. GIST is an immunologically sparse tumor; immune-evasion reversal via lactate reduction may have less impact than in RCC or PPGL where T-cell infiltration is higher.
+
 `;

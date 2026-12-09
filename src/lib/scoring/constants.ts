@@ -112,4 +112,6 @@ export const PATHWAY_COLORS: Record<string, string> = {
   "succinate-sucnr1-feedforward": "bg-teal-500 text-teal-50 dark:bg-teal-600 dark:text-teal-50",
   "hif-pdl1-vegf-bispecific-immunovascular":
     "bg-sky-500 text-sky-50 dark:bg-sky-600 dark:text-sky-50",
+  "hif-mct4-lactate-immune-evasion":
+    "bg-orange-500 text-orange-50 dark:bg-orange-600 dark:text-orange-50",
 };
