@@ -4918,3 +4918,18 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **PR:** morning/2026-12-08-mct4-slc16a3-hif-lactate
 
 **Review corrections (2026-12-09):** fabricated citation metadata fixed: PMID 39621585 is Tiwari R et al. (J Clin Invest 2024;135(3):e176207; postischemic endothelial PHD1/2/3 inactivation to SLC16A3), not "Bhatt DL 2025 SGLT2 inhibition"; PMID 42028950 real title "SLC16A3-Induced Lactate Remodeling Drives Immune Evasion in Clear Cell Renal Cell Carcinoma via an Autocrine GPR81-ERK-c-MYC Feedback Loop" (43(8):434-448), not the fabricated MSC-4381 title (43(2):105-115); PMID 42844160 is Suganuma Y et al. (T-ALL MCT1 study using VB124 as an MCT4-selective tool compound), not "Shin HC VB124 selectivity"; PMID 16452478 DOI corrected to 10.1074/jbc.M511397200 and its HIF-1alpha evidence is EMSA/supershift (not ChIP); renal model corrected to endothelial PHD1/2/3 inactivation (not pharmacological inhibition in proximal tubule); efficacy-model framing softened from "VHL-deficient ccRCC" to ccRCC (abstract supports VHL-deficient amplification of the autocrine loop, not the combo-efficacy model); unsupported MCT1-on-T-cell mechanistic elaborations removed; duplicate tracker rows removed for PMIDs 42806167 (already rejected 2026-10-10 and 2026-10-21) and 43087754 (already rejected 2026-11-27).
+
+---
+
+## 2026-12-09
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 10 (9 Part A rejections + 1 Part B anchor PMID 38859853)
+**Summary:** Part A scan ran 12 PubMed queries (Sep–Dec 2026 window). 9 papers evaluated: all rejected — 6 surgical/case reports with no drug direction (PMIDs 42844857, 42804417, 43001060, 43002321, 43114644, 43129410), 1 non-SDH syndrome review (42629270), 1 non-SDH patient belzutifan case (43129410), 1 GLP-1 adverse interaction case in PCC where GLP-1R is already in engine (43024315), and 1 perithyroidal PGL with equivocal IHC (43156883). Part B: ONC206 (imipridone, Jazz Pharmaceuticals) was identified via ClinicalTrials.gov — NCT07282587 is a Phase 2 trial specifically in advanced PPGL (recruiting January 2026, 90 patients, primary completion Dec 2028). Mechanism is ClpP mitochondrial protease hyperactivation + DRD2/3 antagonism. REJECTED: (1) no PubMed-verified primary citation establishing mechanistic link between SDH deficiency and ClpP vulnerability or DRD2/3 antagonism in SDH-deficient tumors; (2) Zhang 2024 (PMID 38859853) shows dopamine PROTECTS cancer cells from ONC206 — a possible negative signal for dopamine-producing PPGL. MDM2/navtemadlin also evaluated: 0 PubMed hits for MDM2 + paraganglioma/pheochromocytoma; fails gate. Today adds nothing to the drug/pathway/mechanism tables.
+**Proposed directions for owner to pick from:**
+1. **ONC206/imipridone** (NCT07282587 Phase 2 in PPGL): watch for preclinical SDH-specific anchor publication justifying the trial — the trial itself is real and recruiting; once a primary paper links SDH loss to ClpP/DRD2/3 vulnerability this becomes a strong add.
+2. **HTL0039732** (Cancer Research UK, NCT05944237, Phase 1/2 in solid tumours including PCC): drug identity and mechanism are unknown from public sources; would need PubMed verification before considering addition.
+3. **ENPP3 inhibition** (extracellular cGAMP hydrolase non-redundant with ENPP1): anchor PMID 38749434 exists; no clinical-stage inhibitor exists yet — could be added as a preclinical/theoretical direction once an inhibitor is identified.
+**PR:** morning/2026-12-09-papers-scan-none
