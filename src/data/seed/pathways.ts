@@ -1171,4 +1171,20 @@ export const SEED_PATHWAYS: Omit<Pathway, "id">[] = [
     druggable: true,
     display_order: 69,
   },
+  {
+    name: "HIF-1α → Macrophage ARG1 → Arginine Depletion → T-Cell Immunosuppression",
+    slug: "hif-arg1-arginine-depletion",
+    description:
+      "SDH loss → constitutive HIF-1α pseudohypoxia. SDH-deficient tumor cells secrete succinate into the TME; bystander macrophages take up succinate, stabilizing HIF-1α (Tannahill GM et al., Nature 2013, PMID 23535595). HIF-1α in MDSCs/TAMs directly transcribes arginase 1 (ARG1; Corzo CA et al., J Exp Med 2010, PMID 20876310), depleting extracellular L-arginine required for T-cell TCR expression, proliferation, and cytolytic function. INCB001158 (Incyte), an oral arginase 1/2 inhibitor, blocks ARG1-mediated arginine hydrolysis, restoring arginine availability in the TME and relieving T-cell immunosuppression. Phase 1/2 RP2D 100 mg BID established; pharmacodynamic arginine recovery and ORR 24.2% in biliary tract cancer confirmed (NCT03314935, PMID 43054192).",
+    upstream_event:
+      "SDH loss → succinate accumulation and secretion → macrophage succinate uptake → HIF-1α stabilization in MDSCs/TAMs (PMID 23535595) → HIF-1α → ARG1 transcription (PMID 20876310) → arginine depletion from TME",
+    downstream_effects: [
+      "ARG1-mediated L-arginine depletion in the TME → T-cell TCR zeta-chain downregulation → impaired T-cell antigen recognition (amino acid starvation response)",
+      "Arginine depletion → T-cell proliferative arrest and loss of cytolytic effector function → immunosuppressive niche selectively hostile to anti-tumor T-cell responses",
+      "INCB001158 (oral arginase 1/2 inhibitor) → ARG1 blockade → arginine restoration → T-cell relief from metabolic suppression in the TME",
+      "INCB001158 Phase 1/2 (NCT03314935): RP2D 100 mg BID; pharmacodynamic arginine recovery confirmed in blood and tumor; ORR 24.2% BTC, 16.7% OC (PMID 43054192)",
+    ],
+    druggable: true,
+    display_order: 70,
+  },
 ];

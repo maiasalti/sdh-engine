@@ -2104,4 +2104,45 @@ AZD3965 targets SLC16A1 (MCT1) to block succinate uptake by T cells in the SDH-d
 4. SDH-deficient GIST cells may compensate via fatty acid oxidation or glutaminolysis when glycolysis is compromised; MCT4 inhibition alone may be insufficient without co-targeting metabolic escape.
 5. GIST is an immunologically sparse tumor; immune-evasion reversal via lactate reduction may have less impact than in RCC or PPGL where T-cell infiltration is higher.
 
+---
+
+### 83. HIF-1α → Macrophage Arginase 1 (ARG1) → Arginine Depletion → T-Cell Immunosuppression
+
+**Pathway:** hif-arg1-arginine-depletion
+**Drug:** INCB001158 (oral small-molecule arginase 1/2 inhibitor; Incyte Corporation)
+**Evidence tier:** Theoretical (three-anchor mechanistic chain with clinical-stage drug; no SDH-specific in vitro or clinical data)
+**Evidence score:** 20
+
+### Mechanism Summary
+
+SDH loss → constitutive succinate accumulation → PHD inhibition → HIF-1α pseudohypoxic stabilization. In parallel, SDH-deficient tumor cells secrete succinate into the tumor microenvironment (TME); this extracellular succinate is taken up by tumor-associated macrophages (TAMs) and MDSCs, where succinate independently stabilizes HIF-1α (Tannahill GM et al., Nature 2013, PMID 23535595, DOI 10.1038/nature11986). HIF-1α within TAMs/MDSCs then directly drives transcriptional upregulation of arginase 1 (ARG1), the enzyme that converts L-arginine to ornithine and urea, depleting extracellular arginine from the TME (Corzo CA et al., J Exp Med 2010, PMID 20876310, DOI 10.1084/jem.20100587). T lymphocytes depend on extracellular arginine for TCR expression, proliferation, and cytolytic effector function; arginine depletion by TAM/MDSC-expressed ARG1 creates a potent immunosuppressive niche that selectively disables T-cell anti-tumor responses. INCB001158 (Incyte) is an oral arginase 1 and arginase 2 inhibitor that blocks ARG1-mediated arginine hydrolysis, restoring arginine availability and relieving T-cell suppression in the TME. INCB001158 has been evaluated in a Phase 1/2 trial (NCT03314935) in advanced solid tumors; the RP2D is 100 mg twice daily, with pharmacodynamic arginine recovery confirmed in blood and tumor tissue, and objective response rates of 24.2% in biliary tract cancer and 16.7% in ovarian cancer as a chemo-combination (Naing A et al., J Immunother Precis Oncol 2026, PMID 43054192, DOI 10.36401/JIPO-26-27).
+
+### Mechanistic Anchors (Citations)
+
+1. **Succinate → macrophage HIF-1α stabilization:**
+   Tannahill GM, Curtis AM, Adamik J, et al. (Nature 2013, PMID 23535595, DOI 10.1038/nature11986): In LPS-activated macrophages, succinate (the same oncometabolite that accumulates in SDH-deficient tumors) post-translationally stabilizes HIF-1α via PHD inhibition, driving IL-1β production. This establishes a molecular mechanism by which SDH-derived extracellular succinate can activate HIF-1α in bystander macrophages in the SDH-deficient TME.
+
+2. **HIF-1α → ARG1 upregulation in tumor MDSCs (direct evidence):**
+   Corzo CA, Condamine T, Lu L, et al. (J Exp Med 2010, PMID 20876310, DOI 10.1084/jem.20100587): In syngeneic murine tumor models, tumor-infiltrating MDSCs showed rapid HIF-1α-driven upregulation of arginase I. HIF-1α deletion in MDSCs abolished ARG1 induction and reduced immunosuppression. This directly links the pseudohypoxic HIF-1α signal to ARG1-mediated arginine depletion in the TME.
+
+3. **INCB001158 clinical-stage arginase inhibitor (Phase 1/2 results):**
+   Naing A, et al. (J Immunother Precis Oncol 2026, PMID 43054192, DOI 10.36401/JIPO-26-27): Phase 1/2 NCT03314935 evaluated INCB001158 + chemotherapy in advanced solid tumors. RP2D 100 mg BID established; pharmacodynamic evidence of arginine recovery in blood and tumor tissue confirmed target engagement. ORR 24.2% in biliary tract cancer, 16.7% in ovarian cancer.
+
+### Relationship to Existing Engine Entries
+
+**Non-redundant with existing immune entries:**
+- IDO1 (Mechanism 45) depletes tryptophan via kynurenine pathway (different amino acid, different enzyme, different metabolite).
+- CD73/adenosine (Mechanism 42) generates immunosuppressive adenosine from extracellular ATP (not arginine catabolism).
+- CSF1R/pexidartinib (Mechanism 68) targets TAM survival via CSF1 signalling (not arginine enzyme activity).
+- PD-1/PD-L1 mechanisms target checkpoint ligation (not metabolic nutrient depletion of T cells).
+No existing entry targets the ARG1-mediated arginine depletion axis.
+
+### Key Limitations
+
+1. No primary citation directly testing INCB001158 (or any arginase inhibitor) in SDH-deficient cell lines, mouse models, or patients.
+2. The HIF → ARG1 mechanistic link (Corzo 2010, PMID 20876310) was demonstrated in murine MDSCs driven by conventional tumor hypoxia, not specifically by SDH-derived pseudohypoxia or by SDH-deficient-tumor-secreted succinate acting on bystander macrophages.
+3. The Tannahill 2013 (PMID 23535595) succinate → macrophage HIF-1α link was demonstrated in LPS-activated macrophages, not tumor-associated macrophages in SDH-deficient tumors. Extrapolation to the SDH-deficient TME is mechanistically grounded but not directly tested.
+4. INCB001158 clinical trials cover general solid tumors; no SDH-specific cohorts or biomarker-enriched analyses for SDH status.
+5. GIST is immunologically sparse; arginine restoration may have limited anti-tumor impact unless combined with infiltration-promoting agents.
+
 `;
