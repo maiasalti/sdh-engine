@@ -4948,3 +4948,16 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 
 
 **Review corrections (2026-12-10):** 5 of the 9 "new" Part A rejections were already tracked as rejected in prior runs (42844857 on 2026-10-10, 42804417 on 2026-10-20, 43002321 on 2026-11-10, 43001060 and 43024315 on 2026-11-14); duplicate tracker rows removed, 4 genuinely new rejections kept. Tracker titles corrected to exact PubMed titles for 43156883, 43129410 (also JCEM Case Rep 2027 Jan), 42629270, 43114644; PMID 38859853's tracker title was fabricated ("ONC206 exhibits anti-tumor activity via ClpP agonism...") and corrected to the real paper (Zhang Y, Tapinos N, Lulla R et al., dopamine pre-treatment impairs ONC201/206/212 anti-cancer effect, Am J Cancer Res 2024;14(5):2453-2464) — the dopamine-protection claim the rejection relied on is supported. Log enumeration fixed (43129410 was double-counted). NCT07282587 verified on ClinicalTrials.gov (Jazz, Phase 2, ONC206-002, advanced PPGL, recruiting since 2026-01-02, n=90, primary completion 2028-12); NCT05944237 verified (CRUK, Phase 1/2, HTL0039732, includes pheochromocytoma).
+
+---
+
+## 2026-12-11
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 1 (PMID 43090443)
+**Summary:** Part A scan ran 15+ PubMed queries across SDH-deficient GIST, PPGL/pheochromocytoma, SDH-RCC, pseudohypoxia/HIF, BRCAness/DDR, succinate oncometabolite, immune evasion, and specific new drug directions (Sep 11–Dec 11, 2026 window). All returned PMIDs were already tracked except 43090443 (gallbladder cancer metabolomics study; SDHB mentioned only as DepMap dependency in GBC, not SDH-deficient biology; rejected — wrong tumor type). Part B evaluated three directions: (1) DNA-PKcs/nedisertib for BRCAness SL — 0 PubMed hits for SDH-specific HR deficiency + DNA-PKcs synthetic lethality; would be 5th BRCAness SL entry without a primary citation; rejected. (2) HIF-1α → CCL22 → CCR4+ Treg recruitment (mogamulizumab) — 0 PubMed hits for HIF-1α → CCL22 direct transcription; no verified HRE primary citation; rejected. (3) B7-H4/VTCN1 checkpoint (AZD5325) — 0 PubMed hits for HIF → VTCN1 connection in SDH-deficient cancers; rejected. Engine at high mechanistic maturity (92 drugs, 83 mechanisms, 70 pathways). No new drugs, pathways, or mechanisms added today. Proposed directions for owner: (1) SIRT5 inhibition (mitochondrial desuccinylase — succinate-driven hypersuccinylation; watch for clinical-stage agent emerging); (2) ONC206/imipridone (NCT07282587 Phase 2 in PPGL — wait for SDH-specific preclinical anchor paper to be published); (3) DNA-PKcs/nedisertib for BRCAness SL (would need a PubMed-verified primary paper showing HR-deficient/BRCA-null cell SL with DNA-PKcs inhibition as monotherapy, not just radiosensitization).
+**PR:** morning/2026-12-11-papers-scan-none
+**Review corrections (2026-12-12):** tracker citation for PMID 43090443 corrected to the exact PubMed title ("Integrated Metabolic Profiling of Gallbladder Cancer Reveals Targetable Vulnerabilities and an Uncoupled Glycerol-3-Phosphate Shuttle Linked to Metastasis"; Pan Y, Chan CL, Liu K, et al.) and full date. Rejection rationale verified against the abstract: SDHB appears only as a DepMap CRISPR dependency hit in gallbladder cancer (a non-panel tumor type), not as SDH-deficient cancer biology.
+
