@@ -4961,3 +4961,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **PR:** morning/2026-12-11-papers-scan-none
 **Review corrections (2026-12-12):** tracker citation for PMID 43090443 corrected to the exact PubMed title ("Integrated Metabolic Profiling of Gallbladder Cancer Reveals Targetable Vulnerabilities and an Uncoupled Glycerol-3-Phosphate Shuttle Linked to Metastasis"; Pan Y, Chan CL, Liu K, et al.) and full date. Rejection rationale verified against the abstract: SDHB appears only as a DepMap CRISPR dependency hit in gallbladder cancer (a non-panel tumor type), not as SDH-deficient cancer biology.
 
+
+## 2026-12-12
+
+**Direction:** drug-pool
+**Angle:** ATRX/ALT-positive SDHB-PPGL — PML nuclear body (APB) disruption by arsenic trioxide
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 32 (30 rejected + 2 not found in PubMed)
+**Summary:** PubMed scan covered pages 1-3 of "paraganglioma pheochromocytoma treatment 2026" plus targeted queries; all 30 newly evaluated papers were rejected — general management reviews, radionuclide trials, case reports, belzutifan coverage already in engine. For Part B: arsenic trioxide (ATO; Trisenox, FDA-approved for APL) added as drug #93 via a genuinely new mechanism — PML nuclear body (APB) disruption in ATRX-null/ALT-positive SDHB-PPGL. ~30-40% of metastatic SDHB-PPGL carry somatic ATRX mutations (PMID 42230482), activating the ALT pathway. ALT cells require PML nuclear bodies (APBs) as physical scaffolds for recombination-based telomere elongation. ATO → PML SUMOylation → RNF4-mediated ubiquitylation → proteasomal PML degradation → APBs dissolve → ALT blocked (Gaela VM et al., Nucleic Acids Res 2024, PMID 38752489). Mechanically orthogonal to ceralasertib (ATR/fork stress), CX-5461 (G4/DSB generation), and imetelstat (telomerase). New pathway: atrx-alt-pml-apb-disruption (display_order 71). Engine now: 93 drugs, 71 pathways. MORNING_LOG checked — no prior ATO/PML/APB entry exists.
+**PR:** morning/2026-12-12-ato-pml-apb-atrx-alt
