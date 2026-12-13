@@ -1172,6 +1172,23 @@ export const SEED_PATHWAYS: Omit<Pathway, "id">[] = [
     display_order: 69,
   },
   {
+    name: "ATRX Loss → ALT Telomeres → PML/APB Scaffold Dependency",
+    slug: "atrx-alt-pml-apb-disruption",
+    description:
+      "Metastatic SDHB-PPGL is enriched for somatic ATRX loss-of-function alterations co-occurring with the SDH driver (PMID 42230482). ATRX loss activates the Alternative Lengthening of Telomeres (ALT) pathway, a recombination-based, telomerase-independent mechanism for telomere maintenance. ALT cells concentrate the recombination machinery — BRCA1, RAD51, BLM helicase, telomeric ssDNA — in PML nuclear bodies (also called APBs, ALT-associated PML bodies). APBs are obligatory physical scaffolds for ALT elongation: without them, recombination cannot proceed, telomeres progressively shorten, and the cell enters replicative crisis. Arsenic trioxide (ATO; Trisenox, FDA-approved for APL) induces SUMOylation of PML protein → recognition by RNF4 (SUMO-targeted ubiquitin E3 ligase) → ubiquitylation → proteasomal PML degradation → APB dissolution → ALT blocked. Gaela VM et al. (Nucleic Acids Res 2024, PMID 38752489) demonstrated that ATO abolished APB formation, ALT DNA synthesis, telomere sister chromatid exchange, and C-circle generation in ALT cancer cell lines, and abolished APB formation and ALT activity features in ALT cell-derived mouse xenografts. Mechanistically orthogonal to ceralasertib (ATR kinase inhibitor, exploits ALT replication-fork stress) and CX-5461 (G4 stabilizer, generates DSBs that BRCAness+ATRX cells cannot repair). ATO uniquely eliminates the APB scaffold itself — upstream of fork stress signaling and G4 damage.",
+    upstream_event:
+      "SDH-deficient PPGL (SDHB-driven metastatic) → somatic ATRX loss-of-function alterations enriched in metastatic disease (PMID 42230482) → ALT pathway activation → constitutive PML nuclear body (APB) formation as scaffold for recombination-based telomere elongation",
+    downstream_effects: [
+      "ATRX loss → accumulation of G4 structures and R-loops at telomeric repeats → recombination-based APB assembly at telomeres → ALT DNA synthesis and telomere sister chromatid exchange → telomere maintenance independent of telomerase",
+      "APBs concentrate BRCA1, RAD51, BLM helicase, and telomeric ssDNA; without APBs, ALT elongation cannot proceed → ATO → PML degradation → APB dissolution → ALT blocked",
+      "Arsenic trioxide (Trisenox, IV/oral; FDA-approved for APL) → SUMOylation of PML → RNF4-mediated ubiquitylation → proteasomal PML degradation → APB dissolution → ALT blocked → progressive telomere shortening → replicative crisis selectively in ALT/ATRX-null cells",
+      "ATO abolished APB formation, ALT DNA synthesis, telomere sister chromatid exchange, and C-circle generation in ALT cell lines; abolished APB formation and ALT activity features in ALT cell-derived xenografts in vivo (Gaela VM et al., Nucleic Acids Res 2024, PMID 38752489)",
+      "Normal somatic cells do not use ALT (they are telomerase-null and quiescent); TERT-promoter-mutant tumors use telomerase, not ALT → ATO selectively targets ATRX-null/ALT+ cells; non-redundant with imetelstat (telomerase inhibitor for TERT-promoter-mutant PPGL)",
+    ],
+    druggable: true,
+    display_order: 71,
+  },
+  {
     name: "HIF-1α → Macrophage ARG1 → Arginine Depletion → T-Cell Immunosuppression",
     slug: "hif-arg1-arginine-depletion",
     description:
