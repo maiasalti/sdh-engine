@@ -632,7 +632,7 @@ export const PAPERS: CuratedPaper[] = [
     doi: "10.3389/fimmu.2026.1980511",
     topic: "Tumor Biology",
     description:
-      "Narrative review rigorously separating direct human SDH-PPGL observations from inferred mechanisms; best clinical support identified for sunitinib (Phase 3 PFS benefit) and belzutifan (ORR 26%) in SDH-PPGL. Establishes succinate as a plausible but context-dependent contributor to immune states in SDH-deficient PPGL, not a universal cause of immune escape, and surveys emerging therapeutic strategies targeting the pseudohypoxic–immune axis.",
+      "Narrative review rigorously separating direct human SDH-PPGL observations from inferred mechanisms; best clinical support identified for sunitinib (randomized 12-month PFS benefit, 36% vs 19% placebo) and belzutifan (ORR 26%) in SDH-PPGL. Establishes succinate as a plausible but context-dependent contributor to immune states in SDH-deficient PPGL, not a universal cause of immune escape, and surveys emerging therapeutic strategies targeting the pseudohypoxic–immune axis.",
     pmid: "43178492",
     date: "2026-11",
   },
