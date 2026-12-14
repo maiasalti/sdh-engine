@@ -623,4 +623,17 @@ export const PAPERS: CuratedPaper[] = [
     pmid: "42758527",
     date: "2026-10",
   },
+  {
+    title:
+      "Succinate and immunometabolic remodeling in SDH-deficient pheochromocytoma and paraganglioma: immune microenvironment, mechanistic evidence, and therapeutic opportunities",
+    authors: "Liu X, Shang J",
+    journal: "Front Immunol",
+    year: 2026,
+    doi: "10.3389/fimmu.2026.1980511",
+    topic: "Tumor Biology",
+    description:
+      "Narrative review rigorously separating direct human SDH-PPGL observations from inferred mechanisms; best clinical support identified for sunitinib (randomized 12-month PFS benefit, 36% vs 19% placebo) and belzutifan (ORR 26%) in SDH-PPGL. Establishes succinate as a plausible but context-dependent contributor to immune states in SDH-deficient PPGL, not a universal cause of immune escape, and surveys emerging therapeutic strategies targeting the pseudohypoxic–immune axis.",
+    pmid: "43178492",
+    date: "2026-11",
+  },
 ];
