@@ -116,4 +116,6 @@ export const PATHWAY_COLORS: Record<string, string> = {
     "bg-orange-500 text-orange-50 dark:bg-orange-600 dark:text-orange-50",
   "hif-arg1-arginine-depletion":
     "bg-yellow-500 text-yellow-950 dark:bg-yellow-600 dark:text-yellow-50",
+  "fasn-sdhb-synthetic-lethality":
+    "bg-green-500 text-green-50 dark:bg-green-600 dark:text-green-50",
 };
