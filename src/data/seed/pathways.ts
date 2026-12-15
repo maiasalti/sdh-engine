@@ -1189,6 +1189,22 @@ export const SEED_PATHWAYS: Omit<Pathway, "id">[] = [
     display_order: 71,
   },
   {
+    name: "FASN-SDHB Synthetic Lethality via mtFAS/LIAS Disruption",
+    slug: "fasn-sdhb-synthetic-lethality",
+    description:
+      "SDH-deficient cancers carry constitutive SDHB protein loss/destabilization from SDHx mutations. Cytoplasmic fatty acid synthase (FASN) supplies the substrate (malonyl-CoA/C2 units) for mitochondrial fatty acid synthesis (mtFAS), which produces the lipoic acid precursor used by Lipoyl Synthase (LIAS) to lipoylate mitochondrial 2-oxoacid dehydrogenase complexes; LIAS downregulation destabilizes SDHB protein. FASN inhibition → ↓mtFAS → ↓LIAS → ↓SDHB protein stability. Genetic dual loss of FASN and SDHB impairs tumor growth, while single loss of either does not — a classic synthetic lethal interaction (Wilfinger-Lutz N et al., Pharmacol Res 2026, PMID 41520938). In SDH-deficient cancers, SDHB is already constitutively null; FASN inhibition alone creates the dual-loss state, selectively killing SDH-deficient cells. Additional arm: FASN inhibition reduces palmitoylation of MHC-I → less lysosomal degradation → ↑MHC-I surface expression → ↑CD8+ T-cell killing (Huang J et al., Cancer Res 2024, PMID 38486485), addressing the immune-excluded SDH-deficient TME.",
+    upstream_event:
+      "SDH loss → constitutive SDHB protein destabilization/null state; FASN → mtFAS → LIAS → SDHB protein stability; FASN inhibition → ↓mtFAS → ↓LIAS → ↓SDHB protein stability (PMID 41520938)",
+    downstream_effects: [
+      "Dual FASN+SDHB loss impairs tumor cell growth; single FASN loss or single SDHB loss alone does not — synthetic lethality confirmed genetically across prostate cancer, neuroendocrine tumors, and renal carcinoma cell models including patient-derived cells (Wilfinger-Lutz N et al., Pharmacol Res 2026, PMID 41520938)",
+      "In SDH-deficient cancers (SDHB already null from SDHx germline/somatic mutation), FASN inhibition alone creates the dual-loss state → synthetic lethality selectively in SDH-deficient vs. SDH-intact cells",
+      "FASN inhibition → ↓palmitoylation of MHC-I → ↓lysosomal degradation of MHC-I → ↑MHC-I surface expression → ↑CD8+ T-cell-mediated tumor killing; TVB-2640 + anti-PD-L1 synergy demonstrated in hepatocellular carcinoma (Huang J et al., Cancer Res 2024, PMID 38486485)",
+      "Denifanstat (TVB-2640), first-in-class oral selective FASN inhibitor, clinical-stage: Phase 1 completed in solid tumors (NCT02223247), Phase 2 active in KRAS NSCLC (NCT03808558) and HER2+ breast cancer (NCT03179904); no GIST/PPGL/RCC trial yet",
+    ],
+    druggable: true,
+    display_order: 72,
+  },
+  {
     name: "HIF-1α → Macrophage ARG1 → Arginine Depletion → T-Cell Immunosuppression",
     slug: "hif-arg1-arginine-depletion",
     description:

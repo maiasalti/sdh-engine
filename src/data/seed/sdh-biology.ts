@@ -2106,6 +2106,49 @@ AZD3965 targets SLC16A1 (MCT1) to block succinate uptake by T cells in the SDH-d
 
 ---
 
+### 84. FASN-SDHB Synthetic Lethality via mtFAS/LIAS Disruption — Denifanstat (TVB-2640)
+
+**Pathway:** fasn-sdhb-synthetic-lethality
+**Drug:** Denifanstat (TVB-2640; oral selective FASN inhibitor; Sagimet Biosciences)
+**Evidence tier:** Preclinical (direct genetic synthetic lethality demonstrated in NETs and RCC cell models including patient-derived cells; clinical-stage FASN inhibitor; no SDH-specific clinical trial yet)
+**Evidence score:** 28
+
+### Mechanism Summary
+
+SDH-deficient cancers carry constitutive SDHB protein loss or destabilization from germline or somatic SDHx mutations. Cytoplasmic FASN (fatty acid synthase) feeds carbon units not only into cytoplasmic lipogenesis but also into mitochondrial fatty acid synthesis (mtFAS). The mtFAS pathway produces the acyl carrier protein (ACP)-linked intermediates required by Lipoyl Synthase (LIAS) to generate lipoic acid. Lipoic acid is covalently attached (lipoylated) to mitochondrial 2-oxoacid dehydrogenase complexes (PDH-E2, α-KGDH, BCKADH); the G28UCM study links mtFAS disruption via LIAS loss to SDHB protein destabilization.
+
+Wilfinger-Lutz N, Kuehrer KM, Bueno MJ, et al. (Pharmacol Res 2026;224:108087, PMID 41520938, DOI 10.1016/j.phrs.2026.108087) demonstrated that the FASN inhibitor G28UCM impairs not only cytoplasmic FASN but also mtFAS, causing LIAS downregulation and SDHB protein destabilization. Using genetic double knockdown/knockout experiments (FASN + SDHB), the authors showed that dual loss of FASN and SDHB — but NOT single loss of either alone — impairs tumor cell growth. This synthetic lethal interaction was conserved across prostate cancer, neuroendocrine tumor, and renal carcinoma cell models including patient-derived cells. The paper explicitly states these findings point to 'particular relevance to cancers associated with malignant SDHB mutations.'
+
+The therapeutic logic: SDH-deficient cancers already have SDHB null/depleted from the SDHx driver mutation. FASN inhibition with denifanstat creates the second hit (↓mtFAS → ↓LIAS → ↓SDHB protein stability), completing the dual-loss state shown to impair growth — selectively in SDH-deficient vs. SDH-intact cells. This is a bona fide molecular synthetic lethality, not a downstream consequence of metabolic stress.
+
+**Secondary immune-priming mechanism:**
+Huang J, Tsang WY, Fang XN, et al. (Cancer Res 2024;84(6):855-871, PMID 38486485, DOI 10.1158/0008-5472.CAN-23-0966) demonstrated in HCC that FASN inhibition reduces palmitoylation of MHC-I → prevents its lysosomal degradation (the DHHC3 palmitoyltransferase directly binds MHC-I and negatively regulates MHC-I levels) → ↑MHC-I surface expression → ↑CD8+ T-cell killing. TVB-2640 + anti-PD-L1 showed combinatorial in vivo efficacy, suggesting enhanced immunogenicity from FASN inhibition in immunologically relevant tumor models.
+
+**Non-redundancy with existing engine entries:**
+- Perhexiline/CPT1 (Mechanism 67, sdh-fao-cpt1-dependency): targets fatty acid OXIDATION (FAO, CPT1-dependent mitochondrial import); denifanstat targets fatty acid SYNTHESIS (FASN, cytoplasmic) and mtFAS/LIAS. Opposite metabolic directions, different enzymes, orthogonal mechanisms.
+- Cuproptosis/LIAS (cuproptosis-lipoylation-mtfas pathway, in engine): targets copper-driven lipoylated-protein aggregation via copper ionophores; denifanstat targets FASN → mtFAS → LIAS upstream and directly disrupts SDHB stability via the FASN-SDHB genetic interaction. Different entry point, different drug class, different mechanism of SDHB destabilization.
+
+### Mechanistic Anchors (Citations)
+
+1. **FASN → mtFAS → LIAS → SDHB destabilization (direct experimental evidence):**
+   Wilfinger-Lutz N et al. (Pharmacol Res 2026, PMID 41520938, DOI 10.1016/j.phrs.2026.108087): G28UCM (FASN inhibitor) impairs mtFAS and causes LIAS downregulation and SDHB protein destabilization in cancer cell models. Dual FASN+SDHB genetic loss impairs tumor growth; single FASN or single SDHB loss does not. Synthetic lethality conserved across prostate cancer, neuroendocrine tumors, and renal carcinoma cell models including patient-derived cells. Abstract states 'particular relevance to cancers associated with malignant SDHB mutations.'
+
+2. **FASN inhibition → ↑MHC-I surface expression → ↑CD8+ T-cell killing (secondary mechanism):**
+   Huang J et al. (Cancer Res 2024, PMID 38486485, DOI 10.1158/0008-5472.CAN-23-0966): In HCC, FASN inhibition (including TVB-2640) reduces MHC-I palmitoylation → prevents lysosomal degradation → ↑MHC-I surface display → ↑CD8+ T-cell-mediated killing. TVB-2640 + anti-PD-L1 combination efficacy demonstrated in vivo.
+
+3. **Denifanstat (TVB-2640) clinical-stage FASN inhibitor (Phase 1 completed, Phase 2 active):**
+   Nuzzo PV et al. (Crit Rev Oncol Hematol 2025, PMID 40846043, DOI 10.1016/j.critrevonc.2025.104910): Reviews denifanstat (TVB-2640) as first-in-class selective FASN inhibitor with encouraging early-phase cancer clinical results. NCT02223247 (Phase 1 solid tumors, 180 patients, completed 2017; MTD established, well-tolerated); NCT03808558 (Phase 2, KRAS NSCLC); NCT03179904 (Phase 2, HER2+ breast cancer, completed 2026). No GIST/PPGL/RCC trial as of December 2026.
+
+### Key Limitations
+
+1. The primary anchor (PMID 41520938) used G28UCM, not TVB-2640/denifanstat; structural equivalence of mtFAS/LIAS disruption effects between the two FASN inhibitors requires direct testing.
+2. Synthetic lethality data (PMID 41520938) used in vitro and patient-derived cell models; in vivo xenograft data for the dual FASN+SDHB genetic interaction is cited in the abstract as being demonstrated — no GIST-specific in vivo data.
+3. No dedicated Phase 2 or clinical trial in GIST, PPGL, or RCC; the SDH-specific rationale rests entirely on mechanistic extrapolation from PMID 41520938 models.
+4. FASN is expressed in normal lipogenic tissues; denifanstat causes dose-limiting nausea/GI toxicity at higher doses; RP2D from Phase 1 is established.
+5. Patient selection would require SDHx mutation confirmation and ideally SDHB IHC loss to identify the target population.
+
+---
+
 ### 83. HIF-1α → Macrophage Arginase 1 (ARG1) → Arginine Depletion → T-Cell Immunosuppression
 
 **Pathway:** hif-arg1-arginine-depletion
