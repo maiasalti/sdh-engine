@@ -636,4 +636,17 @@ export const PAPERS: CuratedPaper[] = [
     pmid: "43178492",
     date: "2026-11",
   },
+  {
+    title:
+      "Recent advances in succinate dehydrogenase deficient gastrointestinal stromal tumor systemic therapies",
+    authors: "Dedousis D, Gadra E, Van Galen J, von Mehren M",
+    journal: "Curr Treat Options Oncol",
+    year: 2025,
+    doi: "10.1007/s11864-025-01304-w",
+    topic: "Treatment & Trials",
+    description:
+      "Systematic review (Dec 2021–Sep 2024) of systemic treatment for SDH-deficient GIST, covering agents used for other GIST subtypes and those approved in other cancers. Identifies olverembatinib and rogaratinib as having demonstrated promising activity in pre-clinical models and small SDH-deficient GIST cohorts; reviews immune checkpoint inhibitors, temozolomide, and combination strategies including INBRX-109 and olaparib.",
+    pmid: "40045030",
+    date: "2025-03",
+  },
 ];

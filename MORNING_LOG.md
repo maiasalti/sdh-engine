@@ -5006,3 +5006,14 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers rejected (logged to tracker.md):** 0 (all PubMed hits from today's scan already in tracker.md from prior runs)
 **Summary:** Part A scan: 5 PubMed queries for the Sep 15–Dec 15, 2026 window; all PMIDs returned (42573142, 42968940, 40827068, plus empty-result queries) were already tracked from prior runs — 0 new papers added, 0 newly rejected. Part B: Fixed a data quality bug introduced 2026-12-12 when arsenic trioxide's pathway (`atrx-alt-pml-apb-disruption`, display_order 71) was added to drugs.ts/pathways.ts without a corresponding entry in the PATHWAY_COLORS map in `src/lib/scoring/constants.ts`. Without this entry, the pathway badge for ATO renders invisible in the UI. Added color `bg-indigo-500 text-indigo-50 dark:bg-indigo-600 dark:text-indigo-50`. Engine counts unchanged: 94 drugs, 72 pathways. All 72 pathway slugs now have a corresponding PATHWAY_COLORS entry.
 **PR:** morning/2026-12-15-pathway-colors-fix
+
+---
+
+## 2026-12-16
+
+**Direction:** drug-pool
+**Angle:** ClinicalTrials systematic scan → Olverembatinib Phase 3 registrational trial (POLARIS-3) for SDH-deficient GIST, via FGFR1-4 inhibition
+**Papers added:** 1 (PMID 40045030)
+**Papers rejected (logged to tracker.md):** 1 (PMID 40167589 — correction notice only)
+**Summary:** Part A PubMed scan: 11 queries for the Sep 16–Dec 16, 2026 window across all SDH-deficient cancer topics; all returned PMIDs were already in tracker.md from prior runs — 0 new papers to add or log. For Part B, a systematic ClinicalTrials.gov scan of active/recruiting Phase 1-3 interventional trials in pheochromocytoma/paraganglioma (29 total) and SDH-deficient GIST (4 total) revealed a drug not in the engine: olverembatinib (HQP1351; Ascentage Pharma), a third-generation BCR-ABL1/FGFR1-4/VEGFR multi-kinase inhibitor in a Phase 3 registrational study (POLARIS-3, NCT06640361) specifically for SDH-deficient GIST — the first and only Phase 3 registrational trial in this histology. A PubMed search confirmed PMID 40045030 (Dedousis D et al., Curr Treat Options Oncol 2025;26(4):227-240), a systematic review that explicitly identifies olverembatinib as having preclinical and small-cohort SDH-GIST activity alongside rogaratinib. Added olverembatinib as drug #95 to the existing `fgfr-signaling` pathway (same CIMP→CTCF insulator disruption→FGF3/4 SE→FGFR1-4 autocrine axis as rogaratinib, Merriam Nat Med 2026 PMID 42191879). Also added PMID 40045030 to papers.ts (pub 2025-03, outside scan window but content directly relevant). Mechanism is not new but the Phase 3 development stage is unprecedented for any SDH-GIST agent. Engine now: 95 drugs, 72 pathways. MORNING_LOG checked — no prior olverembatinib entry; ClinicalTrials systematic scan not previously attempted as a direction.
+**PR:** morning/2026-12-16-olverembatinib-sdh-gist-phase3
