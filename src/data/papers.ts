@@ -649,4 +649,17 @@ export const PAPERS: CuratedPaper[] = [
     pmid: "40045030",
     date: "2025-03",
   },
+  {
+    title:
+      "One Disease, Heterogeneous Phenotype: Revealing Inter-Lesional Uptake and Textural Heterogeneity in Multifocal PPGLs Using SSTR-PET.",
+    authors: "Imperiale A, Montanini F, Baltzinger P, et al.",
+    journal: "Endocr Relat Cancer",
+    year: 2026,
+    doi: "10.1530/ERC-26-0464",
+    topic: "Diagnosis & Pathology",
+    description:
+      "Retrospective 68Ga-DOTATOC PET study of 33 patients with multifocal PPGL (29 with SDHx variants, mostly SDHD head-and-neck disease) and 104 lesions. Uptake varied a median of ~3.4-fold between lesions in the same patient, with poor concordance, so a single lesion may not represent the whole tumour burden's SSTR phenotype.",
+    pmid: "43159289",
+    date: "2026-12",
+  },
 ];

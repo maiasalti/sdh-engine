@@ -5018,3 +5018,14 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Summary:** The routine reported no Part A additions. Added olverembatinib (HQP1351) to the existing FGFR and VEGF pathways. The published single-arm phase 1b study (PMID 41184234; NCT03594422) reported 6 confirmed partial responses among 26 evaluable patients with SDH-deficient GIST. POLARIS-3 (NCT06640361) is a single-arm phase 3 registrational study listed as recruiting. The 2025 systematic review (PMID 40045030) is a secondary source. No new pathways were added.
 **PR:** morning/2026-12-16-olverembatinib-sdh-gist-phase3
 **Review corrections (2026-12-17):** Added the primary phase 1b citation to the drug entry, distinguished preclinical kinase activity from an established patient mechanism, corrected the Merriam citation (PMID 42191879), and removed unsupported trial exclusivity, superiority, and product claims. HQP1351 is a development code.
+
+---
+
+## 2026-12-17
+
+**Direction:** papers-only
+**Angle:** -
+**Papers added:** 1 (PMID 43159289)
+**Papers rejected (logged to tracker.md):** 17 (incl. PMID 43119377, a relevant KIT+SDHA GIST case report rejected only because PubMed carries no abstract to verify)
+**Summary:** Part A scan (Sep 17–Dec 17, 2026) found one qualifying paper: SSTR-PET inter-lesional heterogeneity in multifocal PPGL, 29/33 patients SDHx. No Part B change: with 94 drugs, 72+ pathways and 150+ prior entries covering HIF/CD73/adenosine/FASN/epigenetic/checkpoint/DDR/metabolic angles, no genuinely new, gate-passing direction was found, so nothing was padded. Candidate directions for the owner: (1) DepMap/CCLE SDHB-low dependency integration as a scoring input, (2) SSTR-based radioligand therapy (177Lu-DOTATATE) evidence module for SDHx PPGL, (3) ClinicalTrials.gov recruiting-trial match view for SDH-deficient GIST.
+**PR:** morning/2026-12-17-papers-only
