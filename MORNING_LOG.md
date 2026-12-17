@@ -5006,3 +5006,15 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers rejected (logged to tracker.md):** 0 (all PubMed hits from today's scan already in tracker.md from prior runs)
 **Summary:** Part A scan: 5 PubMed queries for the Sep 15–Dec 15, 2026 window; all PMIDs returned (42573142, 42968940, 40827068, plus empty-result queries) were already tracked from prior runs — 0 new papers added, 0 newly rejected. Part B: Fixed a data quality bug introduced 2026-12-12 when arsenic trioxide's pathway (`atrx-alt-pml-apb-disruption`, display_order 71) was added to drugs.ts/pathways.ts without a corresponding entry in the PATHWAY_COLORS map in `src/lib/scoring/constants.ts`. Without this entry, the pathway badge for ATO renders invisible in the UI. Added color `bg-indigo-500 text-indigo-50 dark:bg-indigo-600 dark:text-indigo-50`. Engine counts unchanged: 94 drugs, 72 pathways. All 72 pathway slugs now have a corresponding PATHWAY_COLORS entry.
 **PR:** morning/2026-12-15-pathway-colors-fix
+
+---
+
+## 2026-12-16
+
+**Direction:** drug-pool
+**Angle:** Olverembatinib clinical evidence in SDH-deficient GIST
+**Papers added:** 1 (PMID 40045030, outside the Part A window)
+**Papers rejected (logged to tracker.md):** 1 (PMID 40167589, an erratum linked to the review)
+**Summary:** The routine reported no Part A additions. Added olverembatinib (HQP1351) to the existing FGFR and VEGF pathways. The published single-arm phase 1b study (PMID 41184234; NCT03594422) reported 6 confirmed partial responses among 26 evaluable patients with SDH-deficient GIST. POLARIS-3 (NCT06640361) is a single-arm phase 3 registrational study listed as recruiting. The 2025 systematic review (PMID 40045030) is a secondary source. No new pathways were added.
+**PR:** morning/2026-12-16-olverembatinib-sdh-gist-phase3
+**Review corrections (2026-12-17):** Added the primary phase 1b citation to the drug entry, distinguished preclinical kinase activity from an established patient mechanism, corrected the Merriam citation (PMID 42191879), and removed unsupported trial exclusivity, superiority, and product claims. HQP1351 is a development code.

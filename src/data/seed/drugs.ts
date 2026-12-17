@@ -1721,6 +1721,24 @@ export const SEED_DRUGS: SeedDrug[] = [
     clinical_trial_ids: ["NCT03314935"],
   },
   {
+    name: "Olverembatinib",
+    brand_names: [],
+    chembl_id: null,
+    pubchem_cid: null,
+    drug_class:
+      "Multikinase inhibitor (BCR-ABL1; FGFR and VEGFR activity in biochemical assays)",
+    mechanism_of_action:
+      "Olverembatinib (HQP1351) is a multikinase inhibitor developed as a BCR-ABL1 inhibitor. Qiu et al. reported inhibition of FGFR1-4 and VEGFR1-3 in biochemical assays and reduced CD36 expression and lipid uptake in preclinical models. The relative contribution of these effects to clinical response is unknown. The FGF3/FGF4-FGFR1 autocrine loop described by Merriam et al. provides disease context, not proof that FGFR inhibition explains olverembatinib activity in patients.\n\n**Published clinical evidence:** In a single-arm phase 1b study (NCT03594422), 6 of 26 evaluable patients with SDH-deficient GIST had a confirmed partial response (ORR 23.1%; 95% CI 9-43.7). Reported median progression-free survival was 25.7 months, with follow-up and PFS data still immature. The study does not establish superiority over other agents.\n\n**POLARIS-3:** NCT06640361 is an Ascentage Pharma single-arm registrational phase 3 study in SDH-deficient GIST. The registry lists it as recruiting, with estimated enrollment of 40 and estimated primary completion on March 31, 2027. The study began November 11, 2024. Trial registration is not an efficacy result or a GIST approval.\n\n**Sources:**\n- Qiu HB, Liang Z, Yang J, et al. Olverembatinib, a multikinase inhibitor that modulates lipid metabolism, in advanced succinate dehydrogenase-deficient gastrointestinal stromal tumors: a phase 1b study and translational research. Signal Transduct Target Ther. 2025;10(1):361. PMID 41184234. DOI 10.1038/s41392-025-02456-9.\n- Merriam P, Morrow JJ, Mazzola E, et al. Fibroblast growth factor receptor inhibition for succinate dehydrogenase-deficient gastrointestinal stromal tumors: a phase 2 trial. Nat Med. 2026;32(6):2191-2200. PMID 42191879. DOI 10.1038/s41591-026-04376-9.\n- Dedousis D, Gadra E, Van Galen J, von Mehren M. Recent Advances in Succinate Dehydrogenase Deficient Gastrointestinal Stromal Tumor Systemic Therapies. Curr Treat Options Oncol. 2025;26(4):227-240. PMID 40045030. DOI 10.1007/s11864-025-01304-w. Secondary review.\n- ClinicalTrials.gov: NCT03594422 and NCT06640361.",
+    fda_approved: false,
+    approved_indications: [],
+    pathway_slugs: ["fgfr-signaling", "vegf-signaling"],
+    target_gene_symbols: ["FGFR1", "FGFR2", "FGFR3", "FGFR4"],
+    evidence_score: 60,
+    status: "clinical_trial",
+    tumor_type_applicability: ["gist"],
+    clinical_trial_ids: ["NCT06640361", "NCT03594422"],
+  },
+  {
     name: "Arsenic trioxide",
     brand_names: ["Trisenox"],
     chembl_id: null,
