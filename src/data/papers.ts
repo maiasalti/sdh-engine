@@ -638,7 +638,7 @@ export const PAPERS: CuratedPaper[] = [
   },
   {
     title:
-      "Recent advances in succinate dehydrogenase deficient gastrointestinal stromal tumor systemic therapies",
+      "Recent Advances in Succinate Dehydrogenase Deficient Gastrointestinal Stromal Tumor Systemic Therapies",
     authors: "Dedousis D, Gadra E, Van Galen J, von Mehren M",
     journal: "Curr Treat Options Oncol",
     year: 2025,
