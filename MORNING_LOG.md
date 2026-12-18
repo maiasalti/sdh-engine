@@ -5018,3 +5018,14 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Summary:** The routine reported no Part A additions. Added olverembatinib (HQP1351) to the existing FGFR and VEGF pathways. The published single-arm phase 1b study (PMID 41184234; NCT03594422) reported 6 confirmed partial responses among 26 evaluable patients with SDH-deficient GIST. POLARIS-3 (NCT06640361) is a single-arm phase 3 registrational study listed as recruiting. The 2025 systematic review (PMID 40045030) is a secondary source. No new pathways were added.
 **PR:** morning/2026-12-16-olverembatinib-sdh-gist-phase3
 **Review corrections (2026-12-17):** Added the primary phase 1b citation to the drug entry, distinguished preclinical kinase activity from an established patient mechanism, corrected the Merriam citation (PMID 42191879), and removed unsupported trial exclusivity, superiority, and product claims. HQP1351 is a development code.
+
+---
+
+## 2026-12-17
+
+**Direction:** papers-only
+**Papers added:** 1 (PMID 43159289)
+**Papers not curated (logged to tracker.md):** 18
+**Summary:** Added the retrospective SSTR-PET study of multifocal pheochromocytoma and paraganglioma (33 patients, 29 with pathogenic SDHx variants). No drug, pathway, or scoring changes.
+**PR:** morning/2026-12-17-papers-only
+**Review corrections (2026-12-18):** Matched the new tracker citations to PubMed, clarified the uptake ratio in the curated summary, and corrected the count. PMID 43197039 is an SDHA-associated paraganglioma case, not a general incidentaloma overview; it remains tracker-only. PMID 43119377 remains tracker-only because PubMed has no abstract to support a clinical summary.
