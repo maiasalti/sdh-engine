@@ -658,7 +658,7 @@ export const PAPERS: CuratedPaper[] = [
     doi: "10.1530/ERC-26-0464",
     topic: "Diagnosis & Pathology",
     description:
-      "Retrospective 68Ga-DOTATOC PET study of 33 patients with multifocal PPGL (29 with SDHx variants, mostly SDHD head-and-neck disease) and 104 lesions. Uptake varied a median of ~3.4-fold between lesions in the same patient, with poor concordance, so a single lesion may not represent the whole tumour burden's SSTR phenotype.",
+      "Retrospective 68Ga-DOTATOC PET study of 33 patients with multifocal PPGL (29 with SDHx variants, mostly SDHD head-and-neck disease) and 104 lesions. The median within-patient ratio of highest to lowest lesion SUVmax was 3.37 overall and 3.67 in the SDHx subgroup. Concordance was very poor, so uptake in a single lesion may not represent the full tumour burden.",
     pmid: "43159289",
     date: "2026-12",
   },
