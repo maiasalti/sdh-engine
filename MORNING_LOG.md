@@ -5029,3 +5029,14 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Summary:** Added the retrospective SSTR-PET study of multifocal pheochromocytoma and paraganglioma (33 patients, 29 with pathogenic SDHx variants). No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-17-papers-only
 **Review corrections (2026-12-18):** Matched the new tracker citations to PubMed, clarified the uptake ratio in the curated summary, and corrected the count. PMID 43197039 is an SDHA-associated paraganglioma case, not a general incidentaloma overview; it remains tracker-only. PMID 43119377 remains tracker-only because PubMed has no abstract to support a clinical summary.
+
+---
+
+## 2026-12-18
+
+**Direction:** papers-only
+**Angle:** -
+**Papers added:** 1 (PMID 43113805)
+**Papers rejected (logged to tracker.md):** 16
+**Summary:** Added Dahlmann P et al. (Eur J Nucl Med Mol Imaging 2026): SDHB-associated paragangliomas show the highest SSTR PET/CT uptake, supporting the engine's existing SSTR2 pathway. Part B: no genuinely new, pathway-relevant drug or scoring direction cleared the bar after reviewing 140+ prior entries, so nothing was added. Candidate directions for the owner: (1) DepMap/CRISPR SDHB-dependency enrichment of existing drugs' target genes; (2) a ClinicalTrials.gov recruiting-status refresh of all `clinical_trial_ids` (stale-status audit); (3) a citation-integrity audit of drugs.ts PMIDs, since many past runs needed review corrections for wrong PMIDs/authors.
+**PR:** morning/2026-12-18-papers-only

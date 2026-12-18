@@ -662,4 +662,17 @@ export const PAPERS: CuratedPaper[] = [
     pmid: "43159289",
     date: "2026-12",
   },
+  {
+    title:
+      "Linking genotype to imaging phenotype: increased SSTR PET/CT uptake in cluster 1A compared to sporadic phaeochromocytomas and paragangliomas.",
+    authors: "Dahlmann P, Geuss M, Skawran S, et al.",
+    journal: "Eur J Nucl Med Mol Imaging",
+    year: 2026,
+    doi: "10.1007/s00259-026-08265-8",
+    topic: "Diagnosis & Pathology",
+    description:
+      "Bicentric retrospective study of 63 patients with paraganglioma who had somatostatin-receptor PET/CT. Cluster 1A tumours (n=28) took up more tracer than sporadic tumours, and SDHB-associated tumours (n=19) showed the highest uptake, supporting SSTR-directed imaging and therapy in SDHB disease. Findings are retrospective and need prospective validation.",
+    pmid: "43113805",
+    date: "2026-12",
+  },
 ];
