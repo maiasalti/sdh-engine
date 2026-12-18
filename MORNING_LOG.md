@@ -5024,8 +5024,8 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 ## 2026-12-17
 
 **Direction:** papers-only
-**Angle:** -
 **Papers added:** 1 (PMID 43159289)
-**Papers rejected (logged to tracker.md):** 17 (incl. PMID 43119377, a relevant KIT+SDHA GIST case report rejected only because PubMed carries no abstract to verify)
-**Summary:** Part A scan (Sep 17–Dec 17, 2026) found one qualifying paper: SSTR-PET inter-lesional heterogeneity in multifocal PPGL, 29/33 patients SDHx. No Part B change: with 94 drugs, 72+ pathways and 150+ prior entries covering HIF/CD73/adenosine/FASN/epigenetic/checkpoint/DDR/metabolic angles, no genuinely new, gate-passing direction was found, so nothing was padded. Candidate directions for the owner: (1) DepMap/CCLE SDHB-low dependency integration as a scoring input, (2) SSTR-based radioligand therapy (177Lu-DOTATATE) evidence module for SDHx PPGL, (3) ClinicalTrials.gov recruiting-trial match view for SDH-deficient GIST.
+**Papers not curated (logged to tracker.md):** 18
+**Summary:** Added the retrospective SSTR-PET study of multifocal pheochromocytoma and paraganglioma (33 patients, 29 with pathogenic SDHx variants). No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-17-papers-only
+**Review corrections (2026-12-18):** Matched the new tracker citations to PubMed, clarified the uptake ratio in the curated summary, and corrected the count. PMID 43197039 is an SDHA-associated paraganglioma case, not a general incidentaloma overview; it remains tracker-only. PMID 43119377 remains tracker-only because PubMed has no abstract to support a clinical summary.
