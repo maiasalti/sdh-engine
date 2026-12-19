@@ -671,7 +671,7 @@ export const PAPERS: CuratedPaper[] = [
     doi: "10.1007/s00259-026-08265-8",
     topic: "Diagnosis & Pathology",
     description:
-      "Bicentric retrospective study of 63 patients with paraganglioma who had somatostatin-receptor PET/CT. Cluster 1A tumours (n=28) took up more tracer than sporadic tumours, and SDHB-associated tumours (n=19) showed the highest uptake, supporting SSTR-directed imaging and therapy in SDHB disease. Findings are retrospective and need prospective validation.",
+      "Bicentric retrospective study of 63 patients with paraganglioma who had somatostatin-receptor PET/CT. Tracer uptake was higher in cluster 1A paragangliomas (n=28) than in sporadic tumours, with increased uptake also observed in the SDHB-associated group (n=19). The study measured imaging uptake, not treatment outcomes; prospective validation is needed.",
     pmid: "43113805",
     date: "2026-12",
   },
