@@ -5035,8 +5035,8 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 ## 2026-12-18
 
 **Direction:** papers-only
-**Angle:** -
 **Papers added:** 1 (PMID 43113805)
-**Papers rejected (logged to tracker.md):** 16
-**Summary:** Added Dahlmann P et al. (Eur J Nucl Med Mol Imaging 2026): SDHB-associated paragangliomas show the highest SSTR PET/CT uptake, supporting the engine's existing SSTR2 pathway. Part B: no genuinely new, pathway-relevant drug or scoring direction cleared the bar after reviewing 140+ prior entries, so nothing was added. Candidate directions for the owner: (1) DepMap/CRISPR SDHB-dependency enrichment of existing drugs' target genes; (2) a ClinicalTrials.gov recruiting-status refresh of all `clinical_trial_ids` (stale-status audit); (3) a citation-integrity audit of drugs.ts PMIDs, since many past runs needed review corrections for wrong PMIDs/authors.
+**Papers not curated (logged to tracker.md):** 16
+**Summary:** Added Dahlmann et al., a retrospective SSTR PET/CT study of 63 patients with paraganglioma. Cluster 1A tumours showed higher uptake than sporadic tumours, with increased uptake also observed in the SDHB-associated group. The study did not measure treatment outcomes. No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-18-papers-only
+**Review corrections (2026-12-19):** Matched the tracker citations to PubMed and narrowed the imaging claims to the findings reported. The skeletal review discusses SDHx as a possible modifier; the robotic surgery report describes an SDH-deficient case. Both remain tracker-only.
