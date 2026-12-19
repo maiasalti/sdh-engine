@@ -623,3 +623,22 @@ A running record of every paper this scheduled agent has ever surfaced during a 
 | 43064274 | 10.1016/j.cca.2026.122989 | Wang Z, Liu Y. A 96-well dual-sample-preparation LC-MS/MS method for integrated quantification of eight urinary catecholamines and metabolites. Clin Chim Acta 2026. | 2026-12-18 | rejected: analytical method |
 | 42753962 | 10.1016/j.pdpdt.2026.105639 | Tian W, Zhang Z, Chen H, et al. Hyperspectral pathology combined with uncertainty-calibrated deep learning for patient-level differentiation of adrenocortical tumors and pheochromocytomas. Photodiagnosis Photodyn Ther 2026. | 2026-12-18 | rejected: imaging AI, no SDH content |
 | 42561593 | 10.1016/j.anndiagpath.2026.152702 | Lobo A, Wu DJ, Sangoi AR. Diagnostic specificity of the novel marker TRPS1 compared with traditional breast-specific markers in differentiating metastatic breast carcinoma from adrenal neoplasms. Ann Diagn Pathol 2026. | 2026-12-18 | rejected: breast vs adrenal IHC marker study |
+| 43200938 | 10.3389/fonc.2026.1991682 | Case report: giant wild-type rectal GIST with germline BRCA2/EGFR variants (SDHB retained) | 2026-12-19 | rejected: SDHB-retained wild-type GIST case report; not SDH-deficient |
+| 43127819 | 10.1002/ps.71535 | Haplotyping for SDHI resistance in Zymoseptoria tritici | 2026-12-19 | rejected: agricultural fungicide resistance |
+| 43122443 | 10.15407/exp-oncology.2026.03.269 | Cardiac mass as clue to SMARCB1-deficient renal tumor | 2026-12-19 | rejected: SMARCB1 not SDH; case report |
+| 42772137 | 10.1016/j.psj.2026.107756 | ALV-J hepatic metabolomics in chickens | 2026-12-19 | rejected: veterinary |
+| 42722081 | 10.1016/j.humpath.2026.106263 | L1CAM in eosinophilic solid and cystic RCC | 2026-12-19 | rejected: ESC-RCC (TSC/mTOR), not SDH-deficient RCC |
+| 42552690 | 10.1002/ps.71153 | Rhizoctonia sensitivity to SDHI fungicide thifluzamide | 2026-12-19 | rejected: agricultural |
+| 42370741 | 10.1177/10668969261458406 | Evaluation of renal tumor diagnostics in global pathology practice | 2026-12-19 | rejected: general renal pathology, no SDH content |
+| 42322154 | 10.1080/17437199.2026.2681583 | Social psychological dimensions of physical activity | 2026-12-19 | rejected: unrelated |
+| 42178799 | 10.1080/0886022X.2026.2668270 | Air pollution and diabetic kidney disease network toxicology | 2026-12-19 | rejected: unrelated |
+| 43154022 | 10.1016/j.archoralbio.2026.106815 | Germline variants in oral SCC in silico reassessment | 2026-12-19 | rejected: unrelated cancer |
+| 43098002 | 10.1016/j.bjorl.2026.101947 | Prognostic factors in head and neck paragangliomas: systematic review | 2026-12-19 | rejected: clinical prognostic review, no SDH-specific mechanism |
+| 43046906 | 10.23736/S2724-6507.26.04604-X | Surgical outcomes of partial adrenalectomy for pheochromocytoma | 2026-12-19 | rejected: surgical series, not SDH-specific |
+| 43031425 | 10.1094/PDIS-03-26-0536-RE | SDHI fungicide resistance in Erysiphe necator | 2026-12-19 | rejected: agricultural |
+| 43032729 | 10.2147/IJN.S643508 | Nanozyme hydrogel for periodontal bone protection | 2026-12-19 | rejected: unrelated |
+| 42647146 | 10.1094/PHYTO-03-26-0084-R | SDHI resistance in Monilinia fructicola | 2026-12-19 | rejected: agricultural |
+| 43128032 | 10.1002/prca.70066 | Mitochondrial proteomic patterns in cardiovascular disease | 2026-12-19 | rejected: unrelated |
+| 42995402 | 10.1111/mpp.70364 | SdhB/SdhD mutations confer SDHI resistance in Leptosphaeria maculans | 2026-12-19 | rejected: agricultural |
+| 42866914 | 10.1097/PAI.0000000000001361 | ZEB1 and CK7 in oncocytoma vs chromophobe RCC | 2026-12-19 | rejected: diagnostic IHC, not SDH-deficient RCC |
+| 42822959 | 10.1016/j.jes.2026.02.022 | PAH exposure and early pregnancy loss via SDHB epigenetic regulation | 2026-12-19 | rejected: reproductive toxicology, not tumour |
