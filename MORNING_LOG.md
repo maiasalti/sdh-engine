@@ -5049,3 +5049,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Summary:** No scan results met the curation criteria. No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-19-none
 **Review corrections (2026-12-20):** Matched all 19 new tracker citations to PubMed and confirmed no duplicate IDs. Clarified that the renal pathology survey discusses SDHB staining availability and that the head-and-neck paraganglioma review discusses mixed evidence on SDHB as a prognostic factor. Both remain tracker-only.
+
+## 2026-12-20
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 7
+**Summary:** PubMed scan since 2026-09-20 (two queries, ~75 hits) returned only 7 untracked items, all off-target (a mediastinal paraganglioma surgical series, SDH keyword false matches in lymphoma, cardiac, plant and T2DM papers, and an SDHA::TERT fusion in one RCC). No drug, scoring or evidence changes: the pool covers ~80+ mechanisms and no new pathway-relevant direction cleared the gate. Candidate directions for the owner: (1) DepMap/CRISPR dependency integration for SDHx-low lines, (2) a ClinicalTrials.gov phase-match recency refresh for existing top-ranked drugs, (3) a pruning/audit pass on theoretical-only (score <25) entries to reduce noise.
+**PR:** morning/2026-12-20-none
