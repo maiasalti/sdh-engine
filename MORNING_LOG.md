@@ -5040,3 +5040,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Summary:** Added Dahlmann et al., a retrospective SSTR PET/CT study of 63 patients with paraganglioma. Cluster 1A tumours showed higher uptake than sporadic tumours, with increased uptake also observed in the SDHB-associated group. The study did not measure treatment outcomes. No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-18-papers-only
 **Review corrections (2026-12-19):** Matched the tracker citations to PubMed and narrowed the imaging claims to the findings reported. The skeletal review discusses SDHx as a possible modifier; the robotic surgery report describes an SDH-deficient case. Both remain tracker-only.
+
+## 2026-12-19
+
+**Direction:** none
+**Papers added:** 0
+**Papers not curated (logged to tracker.md):** 19
+**Summary:** No scan results met the curation criteria. No drug, pathway, or scoring changes.
+**PR:** morning/2026-12-19-none
+**Review corrections (2026-12-20):** Matched all 19 new tracker citations to PubMed and confirmed no duplicate IDs. Clarified that the renal pathology survey discusses SDHB staining availability and that the head-and-neck paraganglioma review discusses mixed evidence on SDHB as a prognostic factor. Both remain tracker-only.
