@@ -5044,8 +5044,8 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 ## 2026-12-19
 
 **Direction:** none
-**Angle:** -
 **Papers added:** 0
-**Papers rejected (logged to tracker.md):** 19 (new PMIDs from the 3-month scan; mostly agricultural SDHI-fungicide, unrelated, or non-SDH-deficient tumour papers)
-**Summary:** Scan surfaced no new verified, mechanistically relevant paper. Engine is mechanistically mature (80+ mechanisms logged); no genuinely new, pathway-relevant drug or scoring direction cleared the bar today, so nothing was padded. Candidate directions for the owner: (1) ClinicalTrials.gov phase-match enrichment of existing candidates, (2) DepMap dependency integration for SDHB-low lines, (3) pruning/consolidating overlapping immune-axis mechanisms.
+**Papers not curated (logged to tracker.md):** 19
+**Summary:** No scan results met the curation criteria. No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-19-none
+**Review corrections (2026-12-20):** Matched all 19 new tracker citations to PubMed and confirmed no duplicate IDs. Clarified that the renal pathology survey discusses SDHB staining availability and that the head-and-neck paraganglioma review discusses mixed evidence on SDHB as a prognostic factor. Both remain tracker-only.
