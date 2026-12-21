@@ -5058,3 +5058,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Summary:** No scan results met the curation criteria. No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-20-none
 **Review corrections (2026-12-21):** Matched all seven new tracker citations to PubMed and confirmed no duplicate IDs. The mediastinal paraganglioma cohort is relevant but did not report SDH-stratified outcomes in the abstract. The SDHA::TERT fusion in one clear cell renal carcinoma does not establish functional SDH deficiency. Both remain tracker-only.
+
+## 2026-12-21
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 2
+**Summary:** The PubMed scan covered the last 3 months (63 hits, plus an entry-date check for the last 11 days). Only two results were not already tracked: a bladder paraganglioma case with retained SDHB staining, and a renal MEST study that found no SDH alterations. Both are logged as not curated. No new drug direction cleared the relevance gate, so nothing was added to the drug pool. Candidate directions for the owner: (1) a DepMap/CRISPR dependency check on SDHB-low lines for the existing candidates; (2) a ClinicalTrials.gov recruiting-status refresh for the top-ranked drugs; (3) a scoring audit for overlap among the many HIF-pathway mechanisms.
+**PR:** morning/2026-12-21-none
