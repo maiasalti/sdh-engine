@@ -5067,3 +5067,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Summary:** The bladder paraganglioma case reported retained SDHB staining; the benign renal MEST series reported no alterations in SDHA, SDHB, or SDHD. Neither was curated. No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-21-none
 **Review corrections (2026-12-22):** Verified both citations and findings against PubMed. Clarified the online and collection dates for the bladder case and specified which SDH genes were reported in the renal series. No duplicate PMIDs.
+
+## 2026-12-22
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 3
+**Summary:** PubMed scans (SDH-deficient/SDHx tumour terms, publication date since Oct 2026 and entry date since Dec 10) surfaced three untracked papers (PMIDs 43207892, 43165625, 43172662); none concerns SDH-deficient tumours, so none was curated. No drug, pathway, or scoring change; the engine is mechanistically mature and no genuinely new, pathway-relevant direction cleared the bar today. Candidate directions for the owner: (1) DepMap dependency integration for SDHB-low lines as a ranking evidence source, (2) ClinicalTrials.gov phase-match enrichment to refresh trial status of existing drugs, (3) a periodic audit consolidating overlapping HIF-output mechanisms in the scoring.
+**PR:** morning/2026-12-22-none
