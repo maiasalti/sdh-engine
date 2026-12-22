@@ -5062,8 +5062,8 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 ## 2026-12-21
 
 **Direction:** none
-**Angle:** -
 **Papers added:** 0
-**Papers rejected (logged to tracker.md):** 2
-**Summary:** The PubMed scan covered the last 3 months (63 hits, plus an entry-date check for the last 11 days). Only two results were not already tracked: a bladder paraganglioma case with retained SDHB staining, and a renal MEST study that found no SDH alterations. Both are logged as not curated. No new drug direction cleared the relevance gate, so nothing was added to the drug pool. Candidate directions for the owner: (1) a DepMap/CRISPR dependency check on SDHB-low lines for the existing candidates; (2) a ClinicalTrials.gov recruiting-status refresh for the top-ranked drugs; (3) a scoring audit for overlap among the many HIF-pathway mechanisms.
+**Papers not curated (logged to tracker.md):** 2
+**Summary:** The bladder paraganglioma case reported retained SDHB staining; the benign renal MEST series reported no alterations in SDHA, SDHB, or SDHD. Neither was curated. No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-21-none
+**Review corrections (2026-12-22):** Verified both citations and findings against PubMed. Clarified the online and collection dates for the bladder case and specified which SDH genes were reported in the renal series. No duplicate PMIDs.
