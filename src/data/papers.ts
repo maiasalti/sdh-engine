@@ -675,4 +675,16 @@ export const PAPERS: CuratedPaper[] = [
     pmid: "43113805",
     date: "2026-12",
   },
+  {
+    title: "Succinate dehydrogenase defects as a cause of parathyroid adenomas.",
+    authors: "Ouf M, Alkaissi H, Liu Y, et al.",
+    journal: "J Endocr Soc",
+    year: 2027,
+    doi: "10.1210/jendso/bvag284",
+    topic: "Genetics & Syndromes",
+    description:
+      "In a cohort of 405 patients with SDHx-related pheochromocytoma/paraganglioma, two had primary hyperparathyroidism; their parathyroid adenomas (germline SDHB and SDHD variants) showed loss of heterozygosity or allelic imbalance, with SDHB staining lost in the SDHD-mutated tumour but retained in the SDHB-mutated one. The authors propose SDH-deficient parathyroid adenoma as a possible new phenotype, but two cases are too few to establish it.",
+    pmid: "43229890",
+    date: "2026-12",
+  },
 ];
