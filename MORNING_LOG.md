@@ -5076,3 +5076,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers rejected (logged to tracker.md):** 3
 **Summary:** PubMed scans (SDH-deficient/SDHx tumour terms, publication date since Oct 2026 and entry date since Dec 10) surfaced three untracked papers (PMIDs 43207892, 43165625, 43172662); none concerns SDH-deficient tumours, so none was curated. No drug, pathway, or scoring change; the engine is mechanistically mature and no genuinely new, pathway-relevant direction cleared the bar today. Candidate directions for the owner: (1) DepMap dependency integration for SDHB-low lines as a ranking evidence source, (2) ClinicalTrials.gov phase-match enrichment to refresh trial status of existing drugs, (3) a periodic audit consolidating overlapping HIF-output mechanisms in the scoring.
 **PR:** morning/2026-12-22-none
+
+## 2026-12-23
+
+**Direction:** papers-only
+**Papers added:** 1 (PMID 43229890)
+**Papers not curated (logged to tracker.md):** 0
+**Summary:** Added Ouf et al. under Genetics & Syndromes. The authors examined two parathyroid adenomas from a cohort of 405 patients with SDHx-related pheochromocytoma or paraganglioma. The SDHD-associated adenoma had loss of heterozygosity and loss of SDHB staining; the SDHB-associated adenoma had allelic imbalance and retained SDHB staining. These two cases suggest a possible phenotype, not an established association. No drug, pathway, or scoring changes.
+**PR:** morning/2026-12-23-papers-only
+**Review corrections (2026-12-24):** Clarified the distinct tumor findings in the two cases. The curated entry already states the evidence limits.
