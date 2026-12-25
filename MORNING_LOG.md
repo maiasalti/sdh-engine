@@ -5089,8 +5089,9 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 ## 2026-12-24
 
 **Direction:** none
-**Angle:** -
 **Papers added:** 0
-**Papers rejected (logged to tracker.md):** 23
-**Summary:** PubMed scans (SDH/SDHx terms since Oct 2026; PPGL/GIST entries since Dec 10) surfaced 23 untracked records; none passed review. Most were non-oncology papers using SDHB as an incidental marker, or PPGL perioperative/imaging case reports. The one notable item, the NCI axitinib Phase II in metastatic PPGL (PMID 43194823, NCT03839498), is a medRxiv preprint without SDHx stratification, so it was logged for revisit after journal publication. No drug, pathway or scoring change: the engine is mature and no new pathway-relevant direction cleared the bar. Candidate directions for the owner (repeating the unpicked 12-22 list): (1) DepMap dependency integration for SDHB-low lines, (2) ClinicalTrials.gov phase-match refresh of existing drugs' trial status, (3) audit consolidating overlapping HIF-output mechanisms in scoring.
+**Papers not curated (logged to tracker.md):** 23
+**Summary:** The PubMed scan logged 23 previously untracked records; none were curated. The records included non-oncology work involving SDH or SDHB, clinical PPGL reports focused on imaging or perioperative care, and studies without direct evidence in SDH-deficient disease. No drug, pathway, or scoring changes.
+**Revisit on journal publication:** The single-arm phase II axitinib preprint (PMID 43194823; NCT03839498), conducted at the National Cancer Institute and Columbia University/NewYork-Presbyterian Hospital, reported six confirmed partial responses among 17 evaluable patients (35.3% overall). Table 1 lists eight participants with SDHB variants. The overall response rate is not an SDHB-specific estimate; the preprint does not provide a separate efficacy estimate for that subgroup. The abstract and main results report median PFS of 7.9 months, while Table 3 lists 8.1 months.
 **PR:** morning/2026-12-24-none
+**Review corrections (2026-12-25):** Matched all 23 records to PubMed, found no duplicate PMIDs or DOIs, and checked the axitinib trial registration and preprint full text.
