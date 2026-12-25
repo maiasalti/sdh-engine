@@ -5085,3 +5085,13 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Summary:** Added Ouf et al. under Genetics & Syndromes. The authors examined two parathyroid adenomas from a cohort of 405 patients with SDHx-related pheochromocytoma or paraganglioma. The SDHD-associated adenoma had loss of heterozygosity and loss of SDHB staining; the SDHB-associated adenoma had allelic imbalance and retained SDHB staining. These two cases suggest a possible phenotype, not an established association. No drug, pathway, or scoring changes.
 **PR:** morning/2026-12-23-papers-only
 **Review corrections (2026-12-24):** Clarified the distinct tumor findings in the two cases. The curated entry already states the evidence limits.
+
+## 2026-12-24
+
+**Direction:** none
+**Papers added:** 0
+**Papers not curated (logged to tracker.md):** 23
+**Summary:** The PubMed scan logged 23 previously untracked records; none were curated. The records included non-oncology work involving SDH or SDHB, clinical PPGL reports focused on imaging or perioperative care, and studies without direct evidence in SDH-deficient disease. No drug, pathway, or scoring changes.
+**Revisit on journal publication:** The single-arm phase II axitinib preprint (PMID 43194823; NCT03839498), conducted at the National Cancer Institute and Columbia University/NewYork-Presbyterian Hospital, reported six confirmed partial responses among 17 evaluable patients (35.3% overall). Table 1 lists eight participants with SDHB variants. The overall response rate is not an SDHB-specific estimate; the preprint does not provide a separate efficacy estimate for that subgroup. The abstract and main results report median PFS of 7.9 months, while Table 3 lists 8.1 months.
+**PR:** morning/2026-12-24-none
+**Review corrections (2026-12-25):** Matched all 23 records to PubMed, found no duplicate PMIDs or DOIs, and checked the axitinib trial registration and preprint full text.
