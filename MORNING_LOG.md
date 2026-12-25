@@ -5095,3 +5095,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Revisit on journal publication:** The single-arm phase II axitinib preprint (PMID 43194823; NCT03839498), conducted at the National Cancer Institute and Columbia University/NewYork-Presbyterian Hospital, reported six confirmed partial responses among 17 evaluable patients (35.3% overall). Table 1 lists eight participants with SDHB variants. The overall response rate is not an SDHB-specific estimate; the preprint does not provide a separate efficacy estimate for that subgroup. The abstract and main results report median PFS of 7.9 months, while Table 3 lists 8.1 months.
 **PR:** morning/2026-12-24-none
 **Review corrections (2026-12-25):** Matched all 23 records to PubMed, found no duplicate PMIDs or DOIs, and checked the axitinib trial registration and preprint full text.
+
+## 2026-12-25
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers not curated (logged to tracker.md):** 1 (PMID 43241052)
+**Summary:** PubMed scan (last ~3 months, SDH-deficient GIST/PPGL/RCC/pituitary) returned 26 records; 25 were already tracked or in papers.ts. The one new record, a general advanced-GIST TKI sequencing review, mentions SDH-deficient GIST only in passing and was not curated. With 161 prior entries covering the pseudohypoxia, epigenetic, metabolic, DNA-repair and immune axes, no genuinely new, pathway-relevant drug or scoring direction was identified, so nothing was padded. Candidate directions for the owner: (1) DepMap/CRISPR dependency cross-check of existing top-ranked drugs against SDHB-low lines; (2) ClinicalTrials.gov phase-match audit of every `clinical_trial_ids` entry for status drift (recruiting/terminated); (3) a sensitivity analysis of evidence_score weights to show which rankings are fragile.
+**PR:** morning/2026-12-25-none
