@@ -5104,3 +5104,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers not curated (logged to tracker.md):** 1 (PMID 43241052)
 **Summary:** PubMed scan (last ~3 months, SDH-deficient GIST/PPGL/RCC/pituitary) returned 26 records; 25 were already tracked or in papers.ts. The one new record, a general advanced-GIST TKI sequencing review, mentions SDH-deficient GIST only in passing and was not curated. With 161 prior entries covering the pseudohypoxia, epigenetic, metabolic, DNA-repair and immune axes, no genuinely new, pathway-relevant drug or scoring direction was identified, so nothing was padded. Candidate directions for the owner: (1) DepMap/CRISPR dependency cross-check of existing top-ranked drugs against SDHB-low lines; (2) ClinicalTrials.gov phase-match audit of every `clinical_trial_ids` entry for status drift (recruiting/terminated); (3) a sensitivity analysis of evidence_score weights to show which rankings are fragile.
 **PR:** morning/2026-12-25-none
+
+## 2026-12-26
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 4 (PMIDs 42910784, 42984550, 42938834, 42885132)
+**Summary:** PubMed scan (entry date since 2026-09-26, SDHx/SDH-deficient × GIST/PPGL/RCC/pituitary) returned 41 records; 37 were already tracked or in papers.ts. The four new ones were an RCC GATA3 IHC study, a bladder PGL surgical case report, a general GIST genotyping cohort and a Russian-language H&N paraganglioma diagnostic review; none have SDH-specific mechanistic or treatment content. No drug, pathway or scoring changes. Candidate directions for the owner: (1) DepMap/CRISPR dependency cross-check of top-ranked drugs against SDHB-low lines; (2) ClinicalTrials.gov phase-match refresh of clinical_trial_ids for existing drugs; (3) audit of evidence_score consistency across the ~160 existing mechanisms.
+**PR:** morning/2026-12-26-none
