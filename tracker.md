@@ -694,3 +694,9 @@ A running record of every paper this scheduled agent has ever surfaced during a 
 | 42896046 | 10.1080/16078454.2026.2749300 | Pacak-Zhuang syndrome with EPAS1 p.Pro531Leu somatic variant | 2026-12-27 | rejected: EPAS1/HIF-2α-driven, not SDH-deficient |
 | 43242063 | 10.4103/aam.aam_1364_26 | Hyalinizing Trabecular Adenoma - rare thyroid neoplasm | 2026-12-27 | rejected: thyroid tumour, paraganglioma only a differential |
 | 42464758 | 10.1210/clinem/dgag288 | Identifying TMEM127-deficient PPGLs via RET IHC | 2026-12-27 | rejected: TMEM127/RET cluster 2, not SDH |
+| 43198213 | 10.1016/j.redox.2026.104522 | Metabolic, epigenetic, and redox reprogramming of Ly6C monocyte subsets in diabetic mice | 2026-12-28 | rejected: diabetes monocytes; Sdhd only a passing gene name |
+| 43238491 | 10.3390/jof12120923 | Fluopyram-resistant Botrytis cinerea in greenhouse tomato | 2026-12-28 | rejected: plant fungal SDHI resistance, not human tumour |
+| 42880513 | 10.1016/j.freeradbiomed.2026.10.022 | Sdhd hypermethylation promotes succinate accumulation and NLRP3 pyroptosis in septic lung injury | 2026-12-28 | rejected: sepsis model, not SDH-deficient tumour |
+| 43223855 | 10.1111/acel.70904 | Soleus muscle sarcopenia with hyaline degeneration by Complex II defect | 2026-12-28 | rejected: sarcopenia in Sdhc-mutant mouse, no tumour relevance |
+| 43117899 | 10.5435/JAAOS-D-26-00338 | Social determinants of health disparities and vertebral compression fracture outcomes | 2026-12-28 | rejected: "SDHD" = social determinants; unrelated |
+| 42575477 | 10.1016/j.biortech.2026.135600 | Algal-bacterial granular sludge MBR for liquor wastewater | 2026-12-28 | rejected: wastewater engineering; sdhC bacterial gene only |
