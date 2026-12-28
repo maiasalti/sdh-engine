@@ -683,3 +683,14 @@ A running record of every paper this scheduled agent has ever surfaced during a 
 | 42984550 | 10.3389/fmed.2026.1992514 | Wang B et al. Pneumovesicoscopic en bloc resection of multifocal bladder paraganglioma: a case report. Front Med 2026. | 2026-12-26 | rejected: surgical case report, SDHB retained; no mechanistic link to SDH loss |
 | 42938834 | 10.3390/cancers18203298 | Mazurenko NN et al. Molecular Characteristics and Survival Rates in the Patients with Gastrointestinal Stromal Tumors: A Retrospective Single-Center Study. Cancers 2026. | 2026-12-26 | rejected: general GIST genotyping cohort (14 SDHB-deficient cases, non-significant OS difference); no SDH-specific mechanistic or treatment insight |
 | 42885132 | 10.17116/neiro20269005190 | Akhmedov AD et al. Paragangliomas of the head and neck. Epidemiology and diagnosis (Russian). Zh Vopr Neirokhir 2026. | 2026-12-26 | rejected: general H&N paraganglioma diagnostic review, no new SDH-specific content |
+| 42492877 | 10.1016/j.cca.2026.121245 | Pheochromocytoma as a manifestation of NF1 (case report) | 2026-12-27 | rejected: NF1 kinase-driven PPGL, no SDH link |
+| 43045206 | 10.1016/j.thorsurg.2026.07.004 | Surgery for Middle Mediastinal Masses | 2026-12-27 | rejected: general thoracic surgery review, no SDH link |
+| 43014978 | 10.1016/j.nic.2026.07.012 | Hybrid Imaging in the Head and Neck: SSTR imaging with DOTATATE | 2026-12-27 | rejected: generic imaging review, no SDH-specific content |
+| 43241266 | 10.1111/acel.70907 | Aging-Associated Decline in Macrophage STAT6-OXPHOS Programs Promotes Tumor-Like Multinucleated Syncytia | 2026-12-27 | rejected: SDHB only an OXPHOS marker, not SDH-deficient tumour |
+| 43050738 | 10.1016/j.jmir.2026.102622 | 18F-AlF-NOTA-octreotide PET/CT in recurrent carotid body paraganglioma (case report) | 2026-12-27 | rejected: no SDH genotype reported |
+| 42604640 | 10.1016/j.jvs.2026.08.009 | Synchronous carotid body and glomus jugulare paragangliomas | 2026-12-27 | rejected: surgical note, no abstract, no SDH link |
+| 42509199 | 10.1002/hed.70406 | Swallowing-Related QoL After Carotid Body Tumor Resection | 2026-12-27 | rejected: surgical QoL study, no SDH link |
+| 41162217 | 10.1016/j.jfma.2025.09.005 | Defect closure with overStitch Sx after endoscopic resection of subepithelial lesions | 2026-12-27 | rejected: endoscopic technique, no SDH link |
+| 42896046 | 10.1080/16078454.2026.2749300 | Pacak-Zhuang syndrome with EPAS1 p.Pro531Leu somatic variant | 2026-12-27 | rejected: EPAS1/HIF-2α-driven, not SDH-deficient |
+| 43242063 | 10.4103/aam.aam_1364_26 | Hyalinizing Trabecular Adenoma - rare thyroid neoplasm | 2026-12-27 | rejected: thyroid tumour, paraganglioma only a differential |
+| 42464758 | 10.1210/clinem/dgag288 | Identifying TMEM127-deficient PPGLs via RET IHC | 2026-12-27 | rejected: TMEM127/RET cluster 2, not SDH |

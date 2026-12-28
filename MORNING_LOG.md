@@ -5113,3 +5113,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers rejected (logged to tracker.md):** 4 (PMIDs 42910784, 42984550, 42938834, 42885132)
 **Summary:** PubMed scan (entry date since 2026-09-26, SDHx/SDH-deficient × GIST/PPGL/RCC/pituitary) returned 41 records; 37 were already tracked or in papers.ts. The four new ones were an RCC GATA3 IHC study, a bladder PGL surgical case report, a general GIST genotyping cohort and a Russian-language H&N paraganglioma diagnostic review; none have SDH-specific mechanistic or treatment content. No drug, pathway or scoring changes. Candidate directions for the owner: (1) DepMap/CRISPR dependency cross-check of top-ranked drugs against SDHB-low lines; (2) ClinicalTrials.gov phase-match refresh of clinical_trial_ids for existing drugs; (3) audit of evidence_score consistency across the ~160 existing mechanisms.
 **PR:** morning/2026-12-26-none
+
+## 2026-12-27
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 11
+**Summary:** PubMed scan since 2026-09-20 returned 11 untracked PMIDs; none had SDH-deficiency relevance (NF1, EPAS1/Pacak-Zhuang, TMEM127 PPGL, surgical/imaging items), so none were added. No new pathway-relevant drug direction cleared the gate against the 5000-line log. Candidate directions for the owner: (1) a DepMap/CRISPR dependency enrichment for SDHx-mutant lines; (2) re-ranking by ClinicalTrials.gov phase-match for currently recruiting SDH trials; (3) an audit pass of older theoretical entries for citation accuracy.
+**PR:** morning/2026-12-27-none
