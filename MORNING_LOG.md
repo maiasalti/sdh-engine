@@ -5122,3 +5122,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers rejected (logged to tracker.md):** 11
 **Summary:** PubMed scan since 2026-09-20 returned 11 untracked PMIDs; none had SDH-deficiency relevance (NF1, EPAS1/Pacak-Zhuang, TMEM127 PPGL, surgical/imaging items), so none were added. No new pathway-relevant drug direction cleared the gate against the 5000-line log. Candidate directions for the owner: (1) a DepMap/CRISPR dependency enrichment for SDHx-mutant lines; (2) re-ranking by ClinicalTrials.gov phase-match for currently recruiting SDH trials; (3) an audit pass of older theoretical entries for citation accuracy.
 **PR:** morning/2026-12-27-none
+
+## 2026-12-28
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 6 (PMIDs 43198213, 43238491, 42880513, 43223855, 43117899, 42575477)
+**Summary:** PubMed scans (publication date 2026-09-28 to 2026-12-28; SDH-deficient × GIST/PPGL/RCC/pituitary, and SDHx gene terms) surfaced six untracked records, all keyword false positives (diabetic monocytes, plant fungicide resistance, septic lung injury, sarcopenia in a Complex II mouse, a social-determinants study, wastewater bioreactor). None concerns SDH-deficient tumours. No drug, pathway, or scoring change; nothing new cleared the gate. Candidate directions for the owner: (1) DepMap/CRISPR dependency enrichment for SDHx-mutant lines; (2) ClinicalTrials.gov phase-match re-ranking for recruiting SDH trials; (3) audit of older theoretical entries whose scores outrun their evidence.
+**PR:** morning/2026-12-28-none
