@@ -5122,3 +5122,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers rejected (logged to tracker.md):** 11
 **Summary:** PubMed scan since 2026-09-20 returned 11 untracked PMIDs; none had SDH-deficiency relevance (NF1, EPAS1/Pacak-Zhuang, TMEM127 PPGL, surgical/imaging items), so none were added. No new pathway-relevant drug direction cleared the gate against the 5000-line log. Candidate directions for the owner: (1) a DepMap/CRISPR dependency enrichment for SDHx-mutant lines; (2) re-ranking by ClinicalTrials.gov phase-match for currently recruiting SDH trials; (3) an audit pass of older theoretical entries for citation accuracy.
 **PR:** morning/2026-12-27-none
+
+## 2026-12-29
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 1 (PMID 43246575)
+**Summary:** PubMed scan (entry date since 2026-09-29, SDH-deficient/SDHx × GIST/PPGL/RCC/pituitary) returned 40 records; 39 were already tracked or in papers.ts. The one new record, a Karolinska single-centre metastatic PPGL cohort, is a general prognostic study (Ki-67, tumour size) with SDHx only as a covariate, so it was not curated. No new pathway-relevant drug or scoring direction cleared the gate, so nothing was padded. Candidate directions for the owner: (1) DepMap/CRISPR dependency cross-check of top-ranked drugs against SDHB-low lines; (2) ClinicalTrials.gov status-drift audit of `clinical_trial_ids`; (3) evidence_score weight sensitivity analysis to flag fragile rankings.
+**PR:** morning/2026-12-29-none
