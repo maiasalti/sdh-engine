@@ -687,4 +687,17 @@ export const PAPERS: CuratedPaper[] = [
     pmid: "43229890",
     date: "2026-12",
   },
+  {
+    title:
+      "Intense 18F-FDG Uptake in an SDH-deficient Gastrointestinal Stromal Tumor With a Germline Pathogenic Variant in SDHA.",
+    authors: "Yoshimi H, Koyasu S, Okumura S, et al.",
+    journal: "Clin Nucl Med",
+    year: 2026,
+    doi: "10.1097/RLU.0000000000006904",
+    topic: "Case Reports",
+    description:
+      "Case report of a 23-year-old woman with a 10-cm gastric SDH-deficient GIST (SDHB-negative, KIT-positive, germline SDHA variant) that showed very intense FDG uptake (SUVmax 30.5) and was initially biopsied as adenocarcinoma. The authors suggest a multinodular gastric mass with intense FDG uptake may prompt suspicion of SDH-deficient GIST; this is a single case.",
+    pmid: "43257917",
+    date: "2026-12",
+  },
 ];
