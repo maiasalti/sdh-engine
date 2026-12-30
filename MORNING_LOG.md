@@ -5122,3 +5122,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers rejected (logged to tracker.md):** 11
 **Summary:** PubMed scan since 2026-09-20 returned 11 untracked PMIDs; none had SDH-deficiency relevance (NF1, EPAS1/Pacak-Zhuang, TMEM127 PPGL, surgical/imaging items), so none were added. No new pathway-relevant drug direction cleared the gate against the 5000-line log. Candidate directions for the owner: (1) a DepMap/CRISPR dependency enrichment for SDHx-mutant lines; (2) re-ranking by ClinicalTrials.gov phase-match for currently recruiting SDH trials; (3) an audit pass of older theoretical entries for citation accuracy.
 **PR:** morning/2026-12-27-none
+
+## 2026-12-30
+
+**Direction:** papers-only
+**Angle:** -
+**Papers added:** 1 (PMID 43257917)
+**Papers rejected (logged to tracker.md):** 0
+**Summary:** PubMed scan (entry date December 2026, SDHx/SDH-deficient x GIST/PPGL/RCC/pituitary) returned 16 records; 15 were already tracked. The one new record is a verified case report of a germline-SDHA SDH-deficient GIST with intense FDG uptake, added under Case Reports (single case, no treatment implication). No drug, pathway or scoring changes: no new pathway-relevant direction cleared the gate. Candidate directions for the owner: (1) DepMap/CRISPR dependency cross-check of top-ranked drugs against SDHB-low lines; (2) ClinicalTrials.gov status refresh of clinical_trial_ids; (3) audit of older theoretical entries for citation accuracy.
+**PR:** morning/2026-12-30-fdg-sdha-gist-case
