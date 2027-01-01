@@ -694,3 +694,5 @@ A running record of every paper this scheduled agent has ever surfaced during a 
 | 42896046 | 10.1080/16078454.2026.2749300 | Pacak-Zhuang syndrome with EPAS1 p.Pro531Leu somatic variant | 2026-12-27 | rejected: EPAS1/HIF-2α-driven, not SDH-deficient |
 | 43242063 | 10.4103/aam.aam_1364_26 | Hyalinizing Trabecular Adenoma - rare thyroid neoplasm | 2026-12-27 | rejected: thyroid tumour, paraganglioma only a differential |
 | 42464758 | 10.1210/clinem/dgag288 | Identifying TMEM127-deficient PPGLs via RET IHC | 2026-12-27 | rejected: TMEM127/RET cluster 2, not SDH |
+| 43264992 | 10.1093/jscr/rjag957 | Complex reoperation for late recurrence of intrapericardial paraganglioma with coronary sinus invasion: a case report | 2027-01-01 | rejected: surgical case; SDHB expression preserved, no SDH-deficiency content |
+| 43070990 | 10.1007/s00259-026-08213-6 | Comparison of [68Ga]Ga-DOTATATE and [18F]MFBG PET/CT in SDHD-associated paraganglioma | 2027-01-01 | rejected: diagnostic imaging comparison, no abstract available to verify, no mechanistic or treatment content |

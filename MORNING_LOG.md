@@ -5122,3 +5122,12 @@ No changes to `src/data/papers.ts` or `src/data/seed/*.ts`.
 **Papers rejected (logged to tracker.md):** 11
 **Summary:** PubMed scan since 2026-09-20 returned 11 untracked PMIDs; none had SDH-deficiency relevance (NF1, EPAS1/Pacak-Zhuang, TMEM127 PPGL, surgical/imaging items), so none were added. No new pathway-relevant drug direction cleared the gate against the 5000-line log. Candidate directions for the owner: (1) a DepMap/CRISPR dependency enrichment for SDHx-mutant lines; (2) re-ranking by ClinicalTrials.gov phase-match for currently recruiting SDH trials; (3) an audit pass of older theoretical entries for citation accuracy.
 **PR:** morning/2026-12-27-none
+
+## 2027-01-01
+
+**Direction:** none
+**Angle:** -
+**Papers added:** 0
+**Papers rejected (logged to tracker.md):** 2 (PMIDs 43264992, 43070990)
+**Summary:** PubMed scan (publication date since 2026-10-01, SDHx/SDH-deficient × GIST/PPGL/RCC/pituitary) returned 60 records; 58 were already tracked, in papers.ts, or tracked on the unmerged 2026-12-28 to 2026-12-31 morning branches. The two new ones were a surgical paraganglioma case with preserved SDHB and an SDHD-PGL PET tracer comparison (no abstract); neither was curated. No drug, pathway or scoring change. Candidate directions for the owner: (1) DepMap/CRISPR dependency cross-check of top-ranked drugs against SDHB-low lines; (2) ClinicalTrials.gov phase-match refresh of recruiting SDH trials; (3) citation-accuracy audit of older theoretical entries. Note: branches morning/2026-12-28..31 are unmerged, so this log and tracker.md lack their entries until merged.
+**PR:** claude/clever-lovelace-2k7bpf
